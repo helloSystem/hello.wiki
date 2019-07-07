@@ -1,0 +1,27 @@
+# Welcome to the probonOS wiki!
+
+This repository is currently just a placeholder for this wiki, where ideas are collected on probonOS
+
+## Objectives
+
+* Build a modern, elegant desktop operating system that matches the simplicity of Macintosh System 1
+
+## Design principles
+
+* Simplicity wins
+* Make it no more complicated than Macintosh System 1
+
+## Technology
+
+* Debian or Ubuntu based
+* The operating system is contained inside a single read-only image that the user cannot mess with (think of it as the "System" file in Macintosh System 1). This is booted using SystemImageKit
+* AppImages are used for the applications
+* A custom or customized desktop environment is used that uses concepts (not: copies the look and feel of) Macintosh System 1 and Mac OS X around 10.4, e.g., global menus, application bundles, no launcher, no applications menu, no app store, just drag-and-drop in the file manager
+
+## What to do
+
+* Stand on the shoulders of giants
+
+## What NOT to do
+
+* Build another "Linux distribution"
