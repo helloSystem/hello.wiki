@@ -84,5 +84,6 @@ NeXTSTEP 1.0 filesystem in Terminal vs. Directory Browser GUI
 
 When Mac OS X was created around 2000, Application Packaging and Document Typing merged the simplicity of Classic Mac OS single-file applications with the benefits of NeXT-style application directories, and introduced a new bundle format and Launch Services. This is explained in detail in
 
-* Apple WWDC 2000 Session 144 - Mac OS X: Application Packaging and Document Typing
-* Apple WWDC 2001 Session 114 - Application Packaging and Document Binding
+
+* Apple WWDC 2000 Session 144 - Mac OS X: Application Packaging and Document Typing https://www.youtube.com/watch?v=qQsnqWJ8D2c
+* Apple WWDC 2001 Session 114 - Application Packaging and Document Binding https://www.youtube.com/watch?v=e7TOAsL-CPY
