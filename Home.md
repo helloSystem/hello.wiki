@@ -95,4 +95,5 @@ When Mac OS X was created around 2000, Application Packaging and Document Typing
 
 * __hello Desktop__: What draws the global menu bar, windows etc. ("desktop environment" including "window manager" in Linux terminology?)
 * __hello Filer__: File manager (Finder replacement, "Filer"?), e.g., based on https://github.com/rodlie/qtfm with support for AppDir and AppImage and SystemImageKit so that you can manage the system and the apps by drag-and-drop in the file manager ("File manager" in Linux terminology?)
+* __hello Launch Services__: The equivalent of https://developer.apple.com/documentation/coreservices/launch_services (has no Linux equivalent as of yet?)
 * __hello System Chooser__: Lets you choose which OS to boot from
