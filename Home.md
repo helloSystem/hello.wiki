@@ -5,6 +5,7 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 ## Objectives
 
 * Build a modern, elegant desktop operating system that matches the simplicity of Macintosh System 1
+* Binary compatibility (newer apps always must run on older versions of the OS)
 
 ## Must read
 
@@ -27,6 +28,7 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 * The operating system is contained inside a single read-only image that the user cannot mess with (think of it as the "System" file in Macintosh System 1). This is booted using SystemImageKit
 * AppImages are used for the applications
 * A custom or customized desktop environment is used that uses concepts (not: copies the look and feel of) Macintosh System 1 and Mac OS X around 10.4, e.g., global menus, application bundles, no launcher, no applications menu, no app store, just drag-and-drop in the file manager
+* (At least) the ABI guarantees and lifecycle of RHEL/CentOS
 
 ## What to do
 
