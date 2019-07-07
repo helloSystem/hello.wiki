@@ -29,7 +29,7 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 
 ## What NOT to do
 
-* Build another "Linux distribution"
+* Build another "Linux distribution" (use an existing one "under the hood")
 
 ## Design
 
