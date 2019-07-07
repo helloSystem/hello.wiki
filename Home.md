@@ -11,6 +11,11 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 * Oral History of Andy Hertzfeld and Bill Atkinson, https://archive.computerhistory.org/resources/access/text/2013/05/102658007-05-01-acc.pdf
 * Learn from Mac OS X how to suck less at system integration https://github.com/AppImage/appimaged/issues/30
 
+## Must watch
+
+* Apple WWDC 2000 Session 144 - Mac OS X: Application Packaging and Document Typing https://www.youtube.com/watch?v=qQsnqWJ8D2c
+* Apple WWDC 2001 Session 114 - Application Packaging and Document Binding https://www.youtube.com/watch?v=e7TOAsL-CPY
+
 ## Design principles
 
 * Simplicity wins
