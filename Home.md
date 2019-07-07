@@ -25,6 +25,7 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 ## What to do
 
 * Stand on the shoulders of giants
+* Change the world
 
 ## What NOT to do
 
