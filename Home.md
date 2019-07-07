@@ -11,6 +11,7 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 
 * Oral History of Andy Hertzfeld and Bill Atkinson, https://archive.computerhistory.org/resources/access/text/2013/05/102658007-05-01-acc.pdf
 * Learn from Mac OS X how to suck less at system integration https://github.com/AppImage/appimaged/issues/30
+* My six-part series about #LinuxUsability https://medium.com/@probonopd/make-it-simple-linux-desktop-usability-part-1-5fa0fb369b42
 
 ## Must watch
 
