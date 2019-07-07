@@ -6,6 +6,10 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 
 * Build a modern, elegant desktop operating system that matches the simplicity of Macintosh System 1
 
+## Must read
+
+* Oral History of Andy Hertzfeld and Bill Atkinson, https://archive.computerhistory.org/resources/access/text/2013/05/102658007-05-01-acc.pdf
+
 ## Design principles
 
 * Simplicity wins
