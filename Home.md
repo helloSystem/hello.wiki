@@ -21,6 +21,7 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 
 * Simplicity wins
 * Make it no more complicated than Macintosh System 1
+* https://github.com/AppImage/AppImageKit/wiki/Design-principles
 
 ## Technology
 
