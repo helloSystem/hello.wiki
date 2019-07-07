@@ -9,6 +9,7 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 ## Must read
 
 * Oral History of Andy Hertzfeld and Bill Atkinson, https://archive.computerhistory.org/resources/access/text/2013/05/102658007-05-01-acc.pdf
+* Learn from Mac OS X how to suck less at system integration https://github.com/AppImage/appimaged/issues/30
 
 ## Design principles
 
