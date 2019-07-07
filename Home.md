@@ -1,6 +1,6 @@
 # Welcome to the probonOS wiki!
 
-This repository is currently just a placeholder for this wiki, where ideas are collected on probonOS
+This repository is currently just a placeholder for this wiki, where ideas are collected on probonOS. Partly inspired by my [six-part series about #LinuxUsability](https://medium.com/@probonopd/make-it-simple-linux-desktop-usability-part-1-5fa0fb369b42).
 
 ## Objectives
 
