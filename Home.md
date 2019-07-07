@@ -25,3 +25,7 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 ## What NOT to do
 
 * Build another "Linux distribution"
+
+## Design
+
+* Screen is a rounded rect, https://manytricks.com/displaperture/displaperture.png
