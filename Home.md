@@ -90,3 +90,9 @@ When Mac OS X was created around 2000, Application Packaging and Document Typing
 
 * Apple WWDC 2000 Session 144 - Mac OS X: Application Packaging and Document Typing https://www.youtube.com/watch?v=qQsnqWJ8D2c
 * Apple WWDC 2001 Session 114 - Application Packaging and Document Binding https://www.youtube.com/watch?v=e7TOAsL-CPY
+
+## What needs to be built
+
+* __hello Desktop__: What draws the global menu bar, windows etc. ("desktop environment" including "window manager" in Linux terminology?)
+* __hello Filer__: File manager (Finder replacement, "Filer"?), e.g., based on https://github.com/rodlie/qtfm with support for AppDir and AppImage and SystemImageKit so that you can manage the system and the apps by drag-and-drop in the file manager ("File manager" in Linux terminology?)
+* __hello System Chooser__: Lets you choose which OS to boot from
