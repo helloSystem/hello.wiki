@@ -35,3 +35,21 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 ## Design
 
 * Screen is a [rounded rect](https://www.folklore.org/StoryView.py?story=Round_Rects_Are_Everywhere.txt), https://manytricks.com/displaperture/displaperture.png
+
+## Prior Art
+
+### Other systems
+
+#### Classic MacOS
+
+In the original 1984 Macintosh desktop, every application was a single file that could be freely moved around in the file system. No installation was necessary. The system used a desktop database that automatically associated files with the applications that had created them (using the type and creator resrouces).  The desktop information was stored in two files, `Desktop DB` and `Desktop DF`).
+
+![apple_macintosh_desktop](https://user-images.githubusercontent.com/2480569/48966839-08857480-efd0-11e8-9eba-48da3dcd625c.png)
+
+Source: Wikipedia
+
+Note that when after the merger with NeXT, Apple went on to create Mac OS X, they explicitly stated in 2000 (16 years after Classic Mac OS) that it was their objective to match that level of simplicity for modern applications.
+
+![screenshot_2018-11-24_11-04-27](https://user-images.githubusercontent.com/2480569/48966871-6d40cf00-efd0-11e8-93aa-6fdea6c46759.png)
+
+(Source: [Apple WWDC 2000 Session 144](https://www.youtube.com/watch?v=qQsnqWJ8D2c) - Mac OS X: Application Packaging and Document Typing, 3:22)
