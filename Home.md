@@ -13,6 +13,7 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 * Learn from Mac OS X how to suck less at system integration https://github.com/AppImage/appimaged/issues/30
 * My six-part series about #LinuxUsability https://medium.com/@probonopd/make-it-simple-linux-desktop-usability-part-1-5fa0fb369b42
 * History of GNOME and Eazel https://en.wikipedia.org/wiki/Eazel
+* Launch Services https://developer.apple.com/documentation/coreservices/launch_services
 
 ## Must watch
 
