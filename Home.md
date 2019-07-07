@@ -53,3 +53,28 @@ Note that when after the merger with NeXT, Apple went on to create Mac OS X, the
 ![screenshot_2018-11-24_11-04-27](https://user-images.githubusercontent.com/2480569/48966871-6d40cf00-efd0-11e8-93aa-6fdea6c46759.png)
 
 (Source: [Apple WWDC 2000 Session 144](https://www.youtube.com/watch?v=qQsnqWJ8D2c) - Mac OS X: Application Packaging and Document Typing, 3:22)
+
+#### NeXTStep, NeXTSTEP, OPENSTEP
+
+NeXTSTEP was an operating system launched by Steve Jobs' NeXT Computer in the late 1980s and is the predecessor to today's macOS. It had a concise concept application system integration. Let's the system describe itself:
+
+![next1](https://user-images.githubusercontent.com/2480569/48966709-dcb5bf00-efce-11e8-990e-c2d0e09e74d6.png)
+
+Source: https://medium.com/@probonopd/make-it-simple-linux-desktop-usability-part-6-1c03de7c00a9
+
+This is how NeXT Workspace Manager (in 1989) automatically handled file associations using the Apps directory. Note that no files (other than the application itself) have to be copied around, no databases have to be manually triggered.
+
+The applications themselves were directories that the file manager showed like files, but the terminal showed like directories:
+
+![filesys](https://user-images.githubusercontent.com/2480569/48966751-5baaf780-efcf-11e8-830a-288ebe52a772.png)
+
+Source: https://medium.com/@probonopd/make-it-simple-linux-desktop-usability-part-6-1c03de7c00a9
+
+NeXTSTEP 1.0 filesystem in Terminal vs. Directory Browser GUI
+
+#### Mac OS X
+
+When Mac OS X was created around 2000, Application Packaging and Document Typing merged the simplicity of Classic Mac OS single-file applications with the benefits of NeXT-style application directories, and introduced a new bundle format and Launch Services. This is explained in detail in
+
+* Apple WWDC 2000 Session 144 - Mac OS X: Application Packaging and Document Typing
+* Apple WWDC 2001 Session 114 - Application Packaging and Document Binding
