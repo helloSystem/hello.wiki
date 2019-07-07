@@ -28,4 +28,4 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 
 ## Design
 
-* Screen is a rounded rect, https://manytricks.com/displaperture/displaperture.png
+* Screen is a [rounded rect](https://www.folklore.org/StoryView.py?story=Round_Rects_Are_Everywhere.txt), https://manytricks.com/displaperture/displaperture.png
