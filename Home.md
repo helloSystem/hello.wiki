@@ -112,3 +112,7 @@ When Mac OS X was created around 2000, Application Packaging and Document Typing
 * __hello Filer__: File manager (Finder replacement, "Filer"?), e.g., based on https://github.com/rodlie/qtfm with support for AppDir and AppImage and SystemImageKit so that you can manage the system and the apps by drag-and-drop in the file manager ("File manager" in Linux terminology?)
 * __hello Launch Services__: The equivalent of https://developer.apple.com/documentation/coreservices/launch_services (has no Linux equivalent as of yet?)
 * __hello System__: Live ISO image containing the above components, e.g., based on CentOS (known for its ABI stability guarantees)
+
+## Branding
+
+* Some variation of a handwritten "hello" that fits into the series of existing ones but does not 1:1 copy them. The original one from 1984 had a loop in the "h" and a dot at the end. The iMac one had no loop and no dot. Original Mac icon designer Susan D. Kare is [selling](https://kareprints.com/hello-on-blue/) a pixelated version from 2012 with no loop but a dot
