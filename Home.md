@@ -115,4 +115,4 @@ When Mac OS X was created around 2000, Application Packaging and Document Typing
 
 ## Branding
 
-* Some variation of a handwritten "hello" that fits into the series of existing ones but does not 1:1 copy them. The original one from 1984 had a loop in the "h" and a dot at the end. The iMac one had no loop and no dot. Original Mac icon designer Susan D. Kare is [selling](https://kareprints.com/hello-on-blue/) a pixelated version from 2012 with no loop but a dot
+* Some variation of a handwritten "hello" that fits into the series of existing ones but does not 1:1 copy them. The original one from 1984 had a loop in the "h" and a dot at the end and looks a bit quirky, as if it was really drawn with the mouse. The iMac one had no loop and no dot and is much more slick, as if it was drawn with a tablet. Original Mac icon designer Susan D. Kare is [selling](https://kareprints.com/hello-on-blue/) a pixelated version from 2012 with no loop but a dot
