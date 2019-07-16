@@ -1,5 +1,7 @@
 # Welcome to the hello wiki!
 
+[![](https://cdn.dribbble.com/users/2735/screenshots/119648/shot_1298549023.png)](https://dribbble.com/shots/119648-Hello-Mac-)
+
 This repository is currently just a placeholder for this wiki, where ideas are collected on hello. Partly inspired by my [six-part series about #LinuxUsability](https://medium.com/@probonopd/make-it-simple-linux-desktop-usability-part-1-5fa0fb369b42).
 
 ## Objectives
