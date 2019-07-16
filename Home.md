@@ -4,8 +4,9 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 
 ## Objectives
 
-* Build a modern, elegant desktop operating system that matches the simplicity of Macintosh System 1
+* Build a modern, elegant desktop operating system that conceptually matches the simplicity of Macintosh System 1
 * Binary compatibility (newer apps always must run on older versions of the OS)
+* Elegance (check out the work of people like https://alexanderustinov.tumblr.com/... let's collect some more here)
 
 ## Must read
 
