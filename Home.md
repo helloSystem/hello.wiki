@@ -6,7 +6,9 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 
 * Build a modern, elegant desktop operating system that conceptually matches the simplicity of Macintosh System 1
 * Binary compatibility (newer apps always must run on older versions of the OS)
-* Elegance (check out the work of people like https://alexanderustinov.tumblr.com/... let's collect some more here)
+* Visual elegance matching the conceptual elegance (check out the work of people like https://alexanderustinov.tumblr.com/... let's collect some more here)
+* Lots of polish
+* Dedicated to personal computer desktops with as little complications as possible (no server stuff, no mobile stuff)
 
 ## Must read
 
