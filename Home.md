@@ -50,11 +50,12 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 
 ## What NOT to do
 
-* Build another "Linux distribution" (use an existing one "under the hood")
+* Build yet another "Linux distribution" with a Mac theme
 
-## Design
+## Visual Design
 
 * Screen is a [rounded rect](https://www.folklore.org/StoryView.py?story=Round_Rects_Are_Everywhere.txt), https://manytricks.com/displaperture/displaperture.png
+* Use animations to make easy to understand what is going on (not as a mere "bling" factor) https://uxdesign.cc/my-attempt-at-redesigning-the-desktop-experience-macos-case-study-99f5f2fb3b10
 
 ## Prior Art
 
@@ -96,9 +97,12 @@ NeXTSTEP 1.0 filesystem in Terminal vs. Directory Browser GUI
 
 When Mac OS X was created around 2000, Application Packaging and Document Typing merged the simplicity of Classic Mac OS single-file applications with the benefits of NeXT-style application directories, and introduced a new bundle format and Launch Services. This is explained in detail in
 
-
 * Apple WWDC 2000 Session 144 - Mac OS X: Application Packaging and Document Typing https://www.youtube.com/watch?v=qQsnqWJ8D2c
 * Apple WWDC 2001 Session 114 - Application Packaging and Document Binding https://www.youtube.com/watch?v=e7TOAsL-CPY
+
+#### BeOS
+
+* https://en.wikipedia.org/wiki/BeOS
 
 ## What needs to be built
 
