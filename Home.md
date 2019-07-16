@@ -18,6 +18,7 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 
 ## Must watch
 
+* Poma Ads: Apple Macintosh "Hello 1" (1984) https://www.youtube.com/watch?v=YaFTLrULHwg
 * Apple WWDC 2000 Session 144 - Mac OS X: Application Packaging and Document Typing https://www.youtube.com/watch?v=qQsnqWJ8D2c
 * Apple WWDC 2001 Session 114 - Application Packaging and Document Binding https://www.youtube.com/watch?v=e7TOAsL-CPY
 * 2018 Desktop Linux Platform Issues https://media.ccc.de/v/ASG2018-174-2018_desktop_linux_platform_issues#
@@ -33,6 +34,7 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 ## Technology
 
 * Debian or Ubuntu based
+* Or [Haiku](https://www.haiku-os.org/)? Is Haiku actually "hello" done consequently (whole stack)?
 * The operating system is contained inside a single read-only image that the user cannot mess with (think of it as the "System" file in Macintosh System 1). This is booted using SystemImageKit
 * AppImages are used for the applications
 * A custom or customized desktop environment is used that uses concepts (not: copies the look and feel of) Macintosh System 1 and Mac OS X around 10.4, e.g., global menus, application bundles, no launcher, no applications menu, no app store, just drag-and-drop in the file manager
