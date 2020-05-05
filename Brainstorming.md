@@ -1,6 +1,6 @@
 # Brainstorming
 
-Some brainstorming to be further worked
+Some brainstorming to be further worked with. Happy to hear your thoughts.
 
 Why is it that it is so hard to copy that mp3 from your iPhone to your set top box? Why is it that Windows and Android are annoying you all the time, notifying you about stuff that takes your attention away from what it is that you are trying to focus on? Why do fonts on Linux look so bad by default? Why is it that you have to install and configure stuff in Linux and it doesn't "just work"? Why is it that you have to sign in with Google, leaving your metadata, each time you want to get a new app for Android, and it is so hard to just distribute apps locally from device to device?
 
