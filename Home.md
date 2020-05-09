@@ -12,7 +12,7 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 * Lots of polish
 * Dedicated to personal computer desktops with as little complications as possible (no server stuff, no mobile stuff)
 * Be able to run the ["Libre Graphics Suite"](https://github.com/AppImage/AppImageKit/wiki/Libre-Graphics-Suite)
-* Be able to run on inexpensive devices (e.g., "TV boxes")
+* Be able to run on inexpensive devices (e.g., ARM-based embedded systems)
 
 ## Must read
 
