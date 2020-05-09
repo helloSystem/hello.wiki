@@ -1,6 +1,6 @@
 We are not building a "Linux distribution". In fact, we are building the opposite of a "Linux distribution". We are building minimalistic end-user appliances (embedded systems for the desktop, possibly for media consumption devices and other form factors) that happen to use a Linux kernel as its hardware abstraction layer, but otherwise has not much in common with a "Linux distribution".
 
-Some technologies are not wanted because they are too complex or deemed aesthetically unpleasant.
+Some technologies are not wanted in this project because they are too complex or deemed aesthetically unpleasant. __This does NOT mean that they are generally "bad", they just are not a good match with the design intentions of this project.__
 
 * **Gnome:** While nicely designed on the surface, it is too complex technologically and seems to follow a design philosophy different from the original Macintosh desktop. KDE: Can do many things, but everything can (and needs to) be configured, while we want to keep configurability at the bare minimum. --> Use something much simpler instead, e.g., a tiny Qt-based desktop environment
 * **Gtk:** Not really focused on cross-platform, code increasingly entangled with the Gnome ecosystem --> Use Qt instead
