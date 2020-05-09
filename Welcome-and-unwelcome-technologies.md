@@ -1,4 +1,4 @@
-We are not building a "Linux distribution". In fact, we are building the opposite of a "Linux distribution". We are building end-user appliances (embedded systems for the desktop, possibly for media consumption devices and other form factors) that happen to use a Linux kernel as its hardware abstraction layer, but otherwise has not much in common with a "Linux distribution".
+We are not building a "Linux distribution". In fact, we are building the opposite of a "Linux distribution". We are building minimalistic end-user appliances (embedded systems for the desktop, possibly for media consumption devices and other form factors) that happen to use a Linux kernel as its hardware abstraction layer, but otherwise has not much in common with a "Linux distribution".
 
 Some technologies are not wanted because they are too complex or deemed aesthetically unpleasant.
 
