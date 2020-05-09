@@ -1,3 +1,5 @@
+We are not building a "Linux distribution". In fact, we are building the opposite of a "Linux distribution". We are building end-user appliances (embedded systems for the desktop, possibly for media consumption devices and other form factors) that happen to use a Linux kernel as its hardware abstraction layer, but otherwise has not much in common with a "Linux distribution".
+
 Some technologies are not wanted because they are too complex or deemed aesthetically unpleasant.
 
 * **Gnome:** While nicely designed on the surface, it is too complex technologically and seems to follow a design philosophy different from the original Macintosh desktop. KDE: Can do many things, but everything can (and needs to) be configured, while we want to keep configurability at the bare minimum. --> Use something much simpler instead, e.g., a tiny Qt-based desktop environment
@@ -6,3 +8,4 @@ Some technologies are not wanted because they are too complex or deemed aestheti
 * **XDG Desktop spec:** Does not take into account the dynamic nature of applications being able to come and go on removable media, is clearly inferior to LaunchServices on the Mac --> Develop AppImage/appimaged into something that can match Mac System 1 and/or Mac LaunchServices functionality
 * Fonts that are metrically compatible to, but make no attempt at being visually similar to, original typefaces. Especially: **Fonts designed by Ascender Corporation.** We have had to look at those subjectively unaesthetic surrogates for way to long. --> Use fonts visually similar to the original 35 PostScript fonts, and/or new original typeface designs not metrically compatible to anything
 * **Package managers**: Those are aimed at "managing the system", whereas everything that is to be managed on our system can be managed in the file manager and/or other GUI elements. --> Use package managers to produce a system image, which is considered immutable for the end user (like on almost every embedded system/software appliance)
+* **Configuration files, IP addresses**: The user should not have to configure anything. --> Use Zeroconf to find devices and services on the network throughout the whole system
