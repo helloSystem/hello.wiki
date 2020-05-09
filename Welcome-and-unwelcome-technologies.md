@@ -1,0 +1,7 @@
+Some technologies are not wanted because they are too complex or deemed aesthetically unpleasant.
+
+* **Gnome:** While nicely designed on the surface, it is too complex technologically and seems to follow a design philosophy different from the original Macintosh desktop. KDE: Can do many things, but everything can (and needs to) be configured, while we want to keep configurability at the bare minimum. --> Use something much simpler instead, e.g., a tiny Qt-based desktop environment
+* **Gtk:** Not really focused on cross-platform, code increasingly entangled with the Gnome ecosystem --> Use Qt instead
+* **Wayland:** Under development since a long time, it offers no clear advantage over Xorg while it makes things more complicated (e.g, breaks screen recording) --> Use Xorg instead, or (maybe even better) no X server at all but pure framebuffer (like *ELEC does for media centers)
+* **XDG Desktop spec:** Does not take into account the dynamic nature of applications being able to come and go on removable media, is clearly inferior to LaunchServices on the Mac --> Develop AppImage/appimaged into something that can match Mac System 1 and/or Mac LaunchServices functionality
+* Fonts that are metrically compatible to, but make no attempt at being visually similar to, original typefaces. Especially: **Fonts designed by Ascender Corporation.** --> Use fonts visually similar to the original 35 PostScript fonts, and/or new original typeface designs not metrically compatible to anything
