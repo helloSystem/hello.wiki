@@ -1,4 +1,4 @@
-This checksheet should help in testing a system in determining whether it meets our standards
+This checksheet should help in testing a system in determining whether it meets our design goals.
 
 By __default__ (= the user may be able to change this),...
 * the system does not print techno-bubble on the screen
@@ -13,4 +13,15 @@ By __default__ (= the user may be able to change this),...
 * fonts look good
 * system administrators dislike the system because there is nothing to see or do here ;-)
 
-Feel free to add
+Look and feel:
+* Icons on the desktop are ordered on the right-hand side and visually clearly accented
+* Start menu merged with current Alt-F2 functionality and invoked with Alt-Spacebar
+* Menubar at the top of the screen, ideally we move the application menus up there (like Ubuntu Unity could do)
+* What is currently in the bottom right of the screen moves to the upper right
+* Clock in the upper right
+* Default (OK) buttons on the right in dialog boxes
+* Zeroconf everywhere (e.g., show servers in the file manager)
+* Keyboard shortcuts: Alt key for commands, Alt-W to close things
+* Window close/minimize/maximize at the left-hand side of the title bar
+
+Feel free to add.
