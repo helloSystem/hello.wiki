@@ -230,3 +230,7 @@ Examples:
 Great procucts are timeless. Great products are "completely developed". (Know when your product is "ready", and then don't constantly change it just for the sake of change.)
 
 We should make the same for software. This would be "progress" for me.
+
+## Inspiring videos
+
+* William Lidwell: Becoming Leonardo, How Great Designers Think https://www.youtube.com/watch?v=rdH8Kuku9tA
