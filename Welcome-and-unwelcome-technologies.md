@@ -1,5 +1,10 @@
 We are not building a "Linux distribution". In fact, we are building the opposite of a "Linux distribution". We are building minimalistic end-user appliances (embedded systems for the desktop, possibly for media consumption devices and other form factors) that happen to use a Linux kernel as its hardware abstraction layer, but otherwise has not much in common with a "Linux distribution".
 
+Some technologies are wanted in this project because they make life easy and elegant. 
+
+* **Qt**: May not be perfect but as long as GNUstep doesn't reall leap forward in the present time, Qt is probably the most pragmatic cross-platform GUI toolkit available right now
+* **mDNSResponder**: https://cmcenroe.me/2017/01/08/freebsd-macos-file-sharing.html
+
 Some technologies are not wanted in this project because they are too complex or deemed aesthetically unpleasant. __This does NOT mean that they are generally "bad", they just are not a good match with the design intentions of this project.__
 
 * **Gnome:** While nicely designed on the surface, it is too complex technologically and seems to follow a design philosophy different from the original Macintosh desktop. KDE: Can do many things, but everything can (and needs to) be configured, while we want to keep configurability at the bare minimum. --> Use something much simpler instead, e.g., a tiny Qt-based desktop environment
