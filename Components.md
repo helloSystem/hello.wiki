@@ -12,8 +12,24 @@ This is a work-in progress description of which components could be used to put 
 
 ## Desktop environment
 
-* LxQt - Lightweight and based on Qt 5. **Possible alternatives:** Trident, Xfce (Gtk would bring in Gnome-related dependencies), KDE (would violate the "software minimalism" principle)
+* LxQt or Lumina - Lightweight and based on Qt 5. **Possible alternatives:** Xfce (Gtk would bring in Gnome-related dependencies), KDE (would violate the "software minimalism" principle)
 
 ## File manager
 
-* https://github.com/probonopd/filer/ - Very lightweight. Opinionated fork of PCManFM supporting AppDir. Can render the desktop, too. __Current issues:__ Dependency on glib through libfm, limited Drag and Drop so far. **Possible alternatives:** https://github.com/probonopd/dfilemanager (more powerful, but does not build on FreeBSD yet)
+* https://github.com/probonopd/filer/ - Very lightweight. Opinionated fork of PCManFM supporting AppDir. Can render the desktop, too. __Current issues:__ Dependency on glib through libfm, limited Drag and Drop so far. **Possible alternatives:** lumina-fm (minimal, no glib dependency), https://github.com/probonopd/dfilemanager (more powerful, but does not build on FreeBSD yet)
+
+## Utilities
+
+* lumina-archiver
+* lumina-calculator
+* lumina-config
+* lumina-fileinfo
+* lumina-info
+* lumina-mediaplayer
+* lumina-open
+* lumina-pdf
+* lumina-photo
+* lumina-screenshot
+* lumina-search
+* lumina-textedit
+* lumina-xconfig
