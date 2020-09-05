@@ -68,6 +68,13 @@ This is a work-in progress description of which components could be used to put 
 * UI font to be decided. Candidates: URW Nimbus Sans (not L) from e.g., https://github.com/ArtifexSoftware/urw-base35-fonts/ (similar to Helvetica); 
 * `pkg install google-fonts`
 
+
+## Application delivery format
+
+* Think about merging the best aspects of AppDir, AppImage, ZFS deduplication, and PBI https://2011.eurobsdcon.org/papers/moore/eurobsdcon2011-pbi9-kpm.pdf.
+* port install - it's FreeBSD after all.
+* Linux AppImages - May be useful for applications that have not been ported to FreeBSD yet.
+
 ## Application Suites
 
 ### Libre Graphics Suite
