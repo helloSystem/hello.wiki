@@ -20,7 +20,11 @@ This is a work-in progress description of which components could be used to put 
 
 ## Window manager
 
-* To be defined - No pure Qt solution known so far. 
+* To be defined - No pure Qt solution known so far. Lumina uses fluxbox (window decorations don't look native), NomadBSD uses openbox (window decorations don't look native).
+
+## Compositor
+
+* compton - Drop shadows. **Possible alternatives:** Compiz
 
 ## File manager
 
