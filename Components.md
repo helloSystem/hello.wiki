@@ -20,7 +20,7 @@ This is a work-in progress description of which components could be used to put 
 
 ## Window manager
 
-* To be defined - No pure Qt solution known so far. Lumina uses fluxbox (window decorations don't look native and there is no window snap), NomadBSD uses openbox (window decorations don't look native and there is no window snap). kwin_x11 draws in many Kf5 dependencies and may be resource hungry (to be verified) and lacks Alt-Tab application switching but it can do animations, window snap, Exposé,  and has compositing features built in.
+* To be defined - No pure Qt solution known so far. Lumina uses fluxbox (window decorations don't look native and there is no window snap), NomadBSD uses openbox (window decorations don't look native and there is no window snap). kwin_x11 draws in many Kf5 dependencies and may be resource hungry (seemingly so, I see very high CPU loads on FreeBSD; to be verified with Linux) and lacks Alt-Tab application switching but it can do animations, window snap, Exposé, and has compositing features built in.
 
 ## Compositor
 
@@ -32,11 +32,11 @@ This is a work-in progress description of which components could be used to put 
 
 ## Global menubar
 
-* To be written? - No pure Qt solution known so far. Maybe port over the KDE appmenu Plasmoid as a standalone application? **Possible alternatives:** Launch KED Plasma just for the global menubar (would violate the "software minimalism" principle).
+* To be written? - No pure Qt solution known so far. Maybe port over the KDE appmenu Plasmoid as a standalone application? **Possible alternatives:** Launch KDE Plasma just for the global menubar (would violate the "software minimalism" principle).
 
 ## Dock
 
-* To be defined. No pure Qt solution known so far.
+* To be defined. No pure Qt solution known so far. Latte Dock performance not good in FreeBSD.
 
 ## Search and application launcher
 
