@@ -20,7 +20,7 @@ This is a work-in progress description of which components could be used to put 
 
 ## Window manager
 
-* To be defined - No pure Qt solution known so far. Lumina uses fluxbox (window decorations don't look native), NomadBSD uses openbox (window decorations don't look native).
+* To be defined - No pure Qt solution known so far. Lumina uses fluxbox (window decorations don't look native and there is no window snap), NomadBSD uses openbox (window decorations don't look native and there is no window snap). kwin_x11 draws in many Kf5 dependencies and may be resource hungry (to be verified) and lacks Alt-Tab application switching but it can do window snap and has compositing features built in.
 
 ## Compositor
 
