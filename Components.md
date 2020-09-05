@@ -12,7 +12,7 @@ This is a work-in progress description of which components could be used to put 
 
 ## Desktop environment
 
-* LxQt. - Lightweight and based on Qt 5. **Possible alternatives:** Trident, Xfce (Gtk would bring in Gnome-related dependencies), KDE (would violate the "software minimalism" principle)
+* LxQt - Lightweight and based on Qt 5. **Possible alternatives:** Trident, Xfce (Gtk would bring in Gnome-related dependencies), KDE (would violate the "software minimalism" principle)
 
 ## File manager
 
