@@ -18,6 +18,22 @@ This is a work-in progress description of which components could be used to put 
 
 * https://github.com/probonopd/filer/ - Very lightweight. Opinionated fork of PCManFM supporting AppDir. Can render the desktop, too. __Current issues:__ Dependency on glib through libfm, limited Drag and Drop so far. **Possible alternatives:** lumina-fm (minimal, no glib dependency), https://github.com/probonopd/dfilemanager (more powerful, but does not build on FreeBSD yet)
 
+## Global menubar
+
+* To be written? - No pure Qt solution known so far. Maybe port over the KDE appmenu Plasmoid as a standalone application? **Possible alternatives:** Launch KED Plasma just for the global menubar (would violate the "software minimalism" principle).
+
+## Dock
+
+* To be defined. No pure Qt solution known so far.
+
+## Search and application launcher
+
+* Qt version of Drill to be written? - **Possible alternatives:** Drill (would look non-native since not written in Qt)
+
+## Browser
+
+* Chromium or Falkon
+
 ## Utilities
 
 * lumina-archiver
@@ -33,3 +49,43 @@ This is a work-in progress description of which components could be used to put 
 * lumina-search
 * lumina-textedit
 * lumina-xconfig
+
+## Fonts
+
+* UI font to be decided. Candidates: URW Nimbus Sans (not L) from e.g., https://github.com/ArtifexSoftware/urw-base35-fonts/ (similar to Helvetica); 
+* `pkg install google-fonts`
+
+## Application Suites
+
+### Libre Graphics Suite
+
+Complete application suites (additional ISO)
+
+https://github.com/AppImage/AppImageKit/wiki/Libre-Graphics-Suite
+
+* Scribus
+* Inkscape (despite Gtk)
+* Krita
+* Possibly Gimp (despite Gtk; has overlap with Krita, do we still need it?)
+
+## Libre Video Suite
+
+* OBS
+* Kdenlive
+
+### Libre Office Suite
+
+* LibreOffice
+
+### 3D Printing Suite
+
+* FreeCAD
+* Cura
+* Possibly PrusaSlicer
+
+### Development Suite
+
+* Qt Creator
+* Arduino IDE
+* Golang
+* LiteIDE
