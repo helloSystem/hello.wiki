@@ -7,7 +7,7 @@ This is a work-in progress description of which components could be used to put 
 
 ## GUI toolkit
 
-* Qt 5 - Most cross-platform applications are written in it. Unlike Gtk, it is also not tied to Gnome. 
+* Qt 5 - Most cross-platform applications are written in it. Unlike Gtk, it is also not tied to many of the unwelcome technologies. 
 * lthemeengine - `export QT_QPA_PLATFORMTHEME=lthemeengine` to be able to get OK/Cancel buttons in the preferred order and to set custom colors for the Qt theme. **Possible alternatives:** Kvantum (allows themes to be made using SVG)
 
 ## Desktop environment
