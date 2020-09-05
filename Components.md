@@ -14,6 +14,14 @@ This is a work-in progress description of which components could be used to put 
 
 * LxQt or Lumina - Lightweight and based on Qt 5. **Possible alternatives:** Xfce (Gtk would bring in Gnome-related dependencies), KDE (would violate the "software minimalism" principle)
 
+## Display manager ("login box")
+
+* sddm - Qt based.
+
+## Window manager
+
+* To be defined - No pure Qt solution known so far. 
+
 ## File manager
 
 * https://github.com/probonopd/filer/ - Very lightweight. Opinionated fork of PCManFM supporting AppDir. Can render the desktop, too. __Current issues:__ Dependency on glib through libfm, limited Drag and Drop so far. **Possible alternatives:** lumina-fm (minimal, no glib dependency), https://github.com/probonopd/dfilemanager (more powerful, but does not build on FreeBSD yet)
