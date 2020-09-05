@@ -2,7 +2,7 @@ This is a work-in progress description of which components could be used to put 
 
 ## Core OS
 
-* FreeBSD - Liberal license, great ZFS experience, slowly-changing, complete operating system system, no different competing distributions. **Possible alternatives:** NetBSD?
+* FreeBSD - Liberal license, great ZFS experience, slowly-changing, complete operating system system, no different competing distributions. Big advantage: There is __one__ way how things are done (e.g., set the keyboard language), __one__ location in which files are. Not different ones like with different Linux distributions. This makes the job of writing that sits on top __much__ easier. **Possible alternatives:** NetBSD?
 * https://github.com/furybsd/furybsd-livecd - Builds Live ISOs for FreeBSD, is customizable. Live system can be booted from ISO file using https://www.ventoy.net/ which allows one to have multiple Live ISOs in parallel. Live system optionally can be installed to disk. __Current issues:__ Without Ventoy, copies the whole ISO to RAM before booting. **Possible alternatives:** NomadBSD, GhostBSD?
 
 ## GUI toolkit
