@@ -36,6 +36,7 @@ This is a work-in progress description of which components could be used to put 
 
 ## Utilities
 
+* qterminal
 * lumina-archiver
 * lumina-calculator
 * lumina-config
