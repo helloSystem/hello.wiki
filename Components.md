@@ -68,7 +68,7 @@ https://github.com/AppImage/AppImageKit/wiki/Libre-Graphics-Suite
 * Krita
 * Possibly Gimp (despite Gtk; has overlap with Krita, do we still need it?)
 
-## Libre Video Suite
+### Libre Video Suite
 
 * OBS
 * Kdenlive
