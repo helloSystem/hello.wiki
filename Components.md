@@ -32,7 +32,8 @@ This is a work-in progress description of which components could be used to put 
 
 ## Global menubar
 
-* To be written? - No pure Qt solution known so far. Maybe port over the KDE appmenu Plasmoid as a standalone application? **Possible alternatives:** Launch KDE Plasma just for the global menubar (would violate the "software minimalism" principle).
+* To be written? - No pure Qt solution known so far. Maybe port over the KDE appmenu Plasmoid as a standalone application? **Possible alternatives:** Launch KDE Plasma just for the global menubar (would violate the "software minimalism" principle). https://github.com/rilian-la-te/vala-panel-appmenu (Gtk, so not really wanted).
+* Search in menus - This needs to be invokable from the command line, effectively allowing for a very efficient operation of application menus through the keyboard ("HUD"). UX should be discoverable (visible search box).
 
 ## Dock
 
