@@ -12,7 +12,7 @@ This is a work-in progress description of which components could be used to put 
 
 ## Desktop environment
 
-* LxQt or Lumina - Lightweight and based on Qt 5. **Possible alternatives:** Xfce (Gtk would bring in Gnome-related dependencies), KDE (would violate the "software minimalism" principle)
+* A custom shell script that launches a few services and that keeps running as long as the desktop session is running. Advantage: Very lightweight, easy to understand what is going on. **Possible alternatives:** LxQt or Lumina (Lightweight and based on Qt 5), Xfce (Gtk would bring in Gnome-related dependencies), KDE (would violate the "software minimalism" principle)
 
 ## Display manager ("login box")
 
@@ -109,3 +109,7 @@ https://github.com/AppImage/AppImageKit/wiki/Libre-Graphics-Suite
 * Arduino IDE
 * Golang
 * LiteIDE
+
+## To be considered
+
+https://www.deepin.org/en/developer-community/architectural-design/
