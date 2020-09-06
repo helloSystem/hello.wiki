@@ -36,7 +36,7 @@ This is a work-in progress description of which components could be used to put 
 
 ## Dock
 
-* To be defined. No pure Qt solution known so far. Latte Dock performance not good in FreeBSD.
+* To be defined. No pure Qt solution known so far. Latte Dock performance not good in FreeBSD. Deepin's dock (probably depends on dde dependencies)?
 
 ## Search and application launcher
 
