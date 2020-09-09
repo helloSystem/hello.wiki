@@ -40,7 +40,7 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 
 ## Technology
 
-* Debian or Ubuntu based
+* FreeBSD based (not Debian or Ubuntu because the "Linux Desktop" is a mess beyond repair)
 * Or [Haiku](https://www.haiku-os.org/)? Is Haiku actually "hello" done consequently (whole stack)?
 * The operating system is contained inside a single read-only image that the user cannot mess with (think of it as the "System" file in Macintosh System 1). This is booted using SystemImageKit
 * AppImages are used for the applications
