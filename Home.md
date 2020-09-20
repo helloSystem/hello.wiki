@@ -54,7 +54,9 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 
 ## What NOT to do
 
-* Build yet another "Linux distribution" with a Mac theme
+* Build yet another "Linux distribution" with a Mac theme on an existing desktop environment
+
+> "As a Mac user that went FOSS I can say, I am tired of the other DEs putting liptstick on the pig. All the changes are just superficial. - @dszidi"
 
 ## Visual Design
 
