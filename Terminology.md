@@ -8,3 +8,5 @@ This page lists the terminology we want to use for hello. it should be welcoming
 |(Re)boot (the computer)|(Re)start (the computer)|
 |Partition|Volume|
 |Unmount|Eject|
+
+Please feel free to append to the list.
