@@ -32,12 +32,16 @@ This is a work-in progress description of which components could be used to put 
 
 ## Global menubar
 
-* https://github.com/probonopd/panda-statusbar - Almost pure Qt solution similar to the KDE appmenu Plasmoid but as a standalone application. Needs https://github.com/probonopd/panda-qt5-plugin or another Qt plugin that supports `_KDE_NET_WM_APPMENU_SERVICE_NAME` and `_KDE_NET_WM_APPMENU_OBJECT_PATH`. Additionally needs https://github.com/probonopd/dde-globalmenu-service/tree/fix-xcb for Gtk applications. Background information: https://blog.broulik.de/2016/10/global-menus-returning/. https://github.com/rilian-la-te/vala-panel-appmenu (Gtk, so not really wanted). https://github.com/justforlxz/deepin-topbar (has Deepin-specific dependencies and the Global menubar aspect seems not yet implemented).
+* https://github.com/probonopd/panda-statusbar - Almost pure Qt solution similar to the KDE appmenu Plasmoid but as a standalone application. Needs https://github.com/probonopd/panda-qt5-plugin or another Qt plugin that supports `_KDE_NET_WM_APPMENU_SERVICE_NAME` and `_KDE_NET_WM_APPMENU_OBJECT_PATH`. Additionally needs https://github.com/probonopd/dde-globalmenu-service/tree/fix-xcb for Gtk applications. Background information: https://blog.broulik.de/2016/10/global-menus-returning/. **Possible alternatives:** https://github.com/SeptemberHX/dde-top-panel (possibly DDE dependencies?), https://github.com/rilian-la-te/vala-panel-appmenu (Gtk, so not really wanted).
 * Search in menus - This needs to be invokable from the command line, effectively allowing for a very efficient operation of application menus through the keyboard ("HUD"). UX should be discoverable (visible search box).
 
 ## Dock
 
 * https://github.com/probonopd/cyber-dock - Almost pure Qt/Qml solution. Latte Dock performance not good in FreeBSD. Deepin's dock (probably depends on dde dependencies)?
+
+## Folders in the Dock
+
+* https://github.com/SeptemberHX/dde-smart-dir/issues/3
 
 ## Search and application launcher
 
