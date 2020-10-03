@@ -68,6 +68,8 @@ This is a work-in progress description of which components could be used to put 
 * lumina-textedit
 * lumina-xconfig
 
+Also check the Deepin tools. They depend on dde, however.
+
 ## Fonts
 
 * UI font to be decided. Candidates: URW Nimbus Sans (not L) from e.g., https://github.com/ArtifexSoftware/urw-base35-fonts/ (similar to Helvetica); 
