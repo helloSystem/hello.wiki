@@ -32,12 +32,12 @@ This is a work-in progress description of which components could be used to put 
 
 ## Global menubar
 
-* To be written? - No pure Qt solution known so far. Maybe port over the KDE appmenu Plasmoid as a standalone application? **Possible alternatives:** Launch KDE Plasma just for the global menubar (would violate the "software minimalism" principle). Background information: https://blog.broulik.de/2016/10/global-menus-returning/. https://github.com/rilian-la-te/vala-panel-appmenu (Gtk, so not really wanted). https://github.com/justforlxz/deepin-topbar (has Deepin-specific dependencies and the Global menubar aspect seems not yet implemented).
+* https://github.com/probonopd/panda-statusbar - Almost pure Qt solution similar to the KDE appmenu Plasmoid but as a standalone application. Needs https://github.com/probonopd/panda-qt5-plugin or another Qt plugin that supports `_KDE_NET_WM_APPMENU_SERVICE_NAME` and `_KDE_NET_WM_APPMENU_OBJECT_PATH`. Additionally needs https://github.com/probonopd/dde-globalmenu-service/tree/fix-xcb for Gtk applications. Background information: https://blog.broulik.de/2016/10/global-menus-returning/. https://github.com/rilian-la-te/vala-panel-appmenu (Gtk, so not really wanted). https://github.com/justforlxz/deepin-topbar (has Deepin-specific dependencies and the Global menubar aspect seems not yet implemented).
 * Search in menus - This needs to be invokable from the command line, effectively allowing for a very efficient operation of application menus through the keyboard ("HUD"). UX should be discoverable (visible search box).
 
 ## Dock
 
-* To be defined. No pure Qt solution known so far. Latte Dock performance not good in FreeBSD. Deepin's dock (probably depends on dde dependencies)?
+* https://github.com/probonopd/cyber-dock - Almost pure Qt/Qml solution. Latte Dock performance not good in FreeBSD. Deepin's dock (probably depends on dde dependencies)?
 
 ## Search and application launcher
 
