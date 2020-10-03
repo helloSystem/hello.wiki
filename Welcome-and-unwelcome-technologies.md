@@ -4,7 +4,7 @@ In fact, we may even want to use another kernel such as FreeBSD. Which is not on
 
 Some technologies are wanted in this project because they make life easy and elegant. 
 
-* **Qt**: May not be perfect but as long as GNUstep doesn't reall leap forward in the present time, Qt is probably the most pragmatic cross-platform GUI toolkit available right now
+* **Qt**: May not be perfect (C++!) but as long as GNUstep doesn't really leap forward into the present time, Qt is probably the most pragmatic cross-platform GUI toolkit available right now
 * **mDNSResponder**: https://cmcenroe.me/2017/01/08/freebsd-macos-file-sharing.html
 
 Some technologies are not wanted in this project because they are too complex or deemed aesthetically unpleasant. __This does NOT mean that they are generally "bad", they just are not a good match with the design intentions of this project.__
