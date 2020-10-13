@@ -18,6 +18,7 @@ Any help appreciated.
 * Unification of "Computer" menu and application menus
 * Contents of `computer:///` on the desktop
 * Unmount from the file manager: Operation not permitted
+* `ksnip` screenshot tool crashes
 
 # What does not look correct yet
 
