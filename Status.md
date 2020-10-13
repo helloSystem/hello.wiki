@@ -1,4 +1,4 @@
-Untested alpha builds are available at https://github.com/helloSystem/ISO/releases/tag/continuous-hello.
+Untested alpha builds of the Live ISO are available at https://github.com/helloSystem/ISO/releases/tag/continuous-hello.
 
 ![image](https://user-images.githubusercontent.com/2480569/95922776-4e11dd00-0db4-11eb-9457-8b78e5960a91.png)
 
@@ -15,6 +15,7 @@ Untested alpha builds are available at https://github.com/helloSystem/ISO/releas
 
 Any help appreciated.
 
+* Global menu for Firefox and Chrome
 * Action Search in global menu
 * gvfs, e.g., `computer:///` and `network://`
 * Setting sound in global menu
@@ -27,3 +28,7 @@ Any help appreciated.
 
 * Qt5 style
 * All UI fonts are ~2 pixels too high; can one adjust the baseline globally?
+
+# What is not optimized yet
+
+* Space. Way to many Kf5 dependencies are currently shipped due to `gmenudbusmenuproxy`
