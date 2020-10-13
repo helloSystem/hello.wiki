@@ -1,5 +1,7 @@
 Untested alpha builds are available at https://github.com/helloSystem/ISO/releases/tag/continuous-hello.
 
+![image](https://user-images.githubusercontent.com/2480569/95922776-4e11dd00-0db4-11eb-9457-8b78e5960a91.png)
+
 # What works
 
 * Automatic Raspberry Pi keyboard language detection, sets computer language, keyboard layout, and timezone
