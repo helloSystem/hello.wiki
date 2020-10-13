@@ -1,0 +1,23 @@
+Untested alpha builds are available at https://github.com/helloSystem/ISO/releases/tag/continuous-hello.
+
+# What works
+
+* Automatic Raspberry Pi keyboard language detection, sets computer language, keyboard layout, and timezone
+* Global menu for Qt5, KDE, Gtk 3 applications
+* Filer file manager with initial `.app` and `.AppDir` support in file manager
+* Desktop icons
+
+# What does not work yet
+
+Any help appreciated.
+
+* Action Search in global menu
+* gvfs, e.g., `computer:///` and `network://`
+* Setting sound in global menu
+* Unification of "Computer" menu and application menus
+* Contents of `computer:///` on the desktop
+
+# What does not look correct yet
+
+* Qt5 style
+* All UI fonts are ~2 pixels too high; can one adjust the baseline globally?
