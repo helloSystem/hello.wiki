@@ -4,7 +4,8 @@ Untested alpha builds are available at https://github.com/helloSystem/ISO/releas
 
 * Automatic Raspberry Pi keyboard language detection, sets computer language, keyboard layout, and timezone
 * Global menu for Qt5, KDE, Gtk 3 applications
-* Filer file manager with initial `.app` and `.AppDir` support in file manager
+* Filer file manager with initial `.app` and `.AppDir` support
+* Filer window closes when medium is unmounted/removed
 * Desktop icons
 * Automount
 
