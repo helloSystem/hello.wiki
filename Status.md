@@ -6,6 +6,7 @@ Untested alpha builds are available at https://github.com/helloSystem/ISO/releas
 * Global menu for Qt5, KDE, Gtk 3 applications
 * Filer file manager with initial `.app` and `.AppDir` support in file manager
 * Desktop icons
+* Automount
 
 # What does not work yet
 
@@ -16,6 +17,7 @@ Any help appreciated.
 * Setting sound in global menu
 * Unification of "Computer" menu and application menus
 * Contents of `computer:///` on the desktop
+* Unmount from the file manager: Operation not permitted
 
 # What does not look correct yet
 
