@@ -10,6 +10,7 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 * Filer window closes when medium is unmounted/removed
 * Desktop icons
 * Automount
+* Error messages in the GUI in the case of errors while running `.app` and `.AppDir` (via the `launch` command)
 
 # What does not work yet
 
@@ -23,6 +24,7 @@ Any help appreciated.
 * Contents of `computer:///` on the desktop
 * Unmount from the file manager: Operation not permitted
 * `ksnip` screenshot tool crashes
+* Error messages in the GUI in the case of errors while running plain executables (need to find a way to also run them via the `launch` command)
 
 # What does not look correct yet
 
