@@ -7,7 +7,7 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 * Automatic Raspberry Pi keyboard language detection, sets computer language, keyboard layout, and timezone
 * Global menu for Qt5, KDE, Gtk 3 applications
 * Filer file manager with initial `.app` and `.AppDir` support
-* Filer window closes when medium is unmounted/removed
+* Filer window closes when medium is unmounted/removed (even from outside the file manager)
 * Desktop icons
 * Automount
 * Error messages in the GUI in the case of errors while running `.app` and `.AppDir` (via the `launch` command)
