@@ -25,11 +25,13 @@ Any help appreciated.
 * Unmount from the file manager: Operation not permitted
 * `ksnip` screenshot tool crashes
 * Error messages in the GUI in the case of errors while running plain executables (need to find a way to also run them via the `launch` command)
+* Launching an application using the `launch` command should put its icon bouncing in the Dock, so that the user knows the application is being launched
 
 # What does not look correct yet
 
 * Qt5 style
 * All UI fonts are ~2 pixels too high; can one adjust the baseline globally?
+* Icons in the Dock, especially for `.AppDir` directories and and `.app` bundles
 
 # What is not optimized yet
 
