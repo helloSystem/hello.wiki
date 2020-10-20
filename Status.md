@@ -5,22 +5,22 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 # What works
 
 * Automatic Raspberry Pi keyboard language detection, sets computer language, keyboard layout, and timezone
-* Global menu for Qt5, KDE, Gtk 3 applications
+* Global menu for Qt5, KDE, Gtk 3 applications (thanks __rekols__)
 * Filer file manager with initial `.app` and `.AppDir` support
 * Filer window closes when medium is unmounted/removed (even from outside the file manager)
 * Desktop icons
 * Automount
 * Error messages in the GUI in the case of errors while running `.app` and `.AppDir` (via the `launch` command)
+* Action Search in global menu (thanks __antony-jr__)
+* Unification of "Computer" menu and application menus (thanks __antony-jr__)
 
 # What does not work yet
 
 Any help appreciated.
 
 * Global menu for Firefox and Chrome
-* Action Search in global menu
 * gvfs, e.g., `computer:///` and `network://`
 * Setting sound in global menu
-* Unification of "Computer" menu and application menus
 * Contents of `computer:///` on the desktop
 * Unmount from the file manager: Operation not permitted
 * `ksnip` screenshot tool crashes
@@ -32,6 +32,7 @@ Any help appreciated.
 * Qt5 style
 * All UI fonts are ~2 pixels too high; can one adjust the baseline globally?
 * Icons in the Dock, especially for `.AppDir` directories and and `.app` bundles
+* If a window without global menus is foremost, then the Menu bar, when clicked into, shows menu items of already-gone last application
 
 # What is not optimized yet
 
