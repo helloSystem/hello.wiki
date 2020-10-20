@@ -11,7 +11,7 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 * Desktop icons
 * Automount
 * Error messages in the GUI in the case of errors while running `.app` and `.AppDir` (via the `launch` command)
-* Action Search in global menu (thanks __antony-jr__)
+* Action Search in global menu (thanks __aoloe__ and __antony-jr__)
 * Unification of "Computer" menu and application menus (thanks __antony-jr__)
 
 # What does not work yet
