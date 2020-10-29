@@ -13,6 +13,7 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 * Error messages in the GUI in the case of errors while running `.app` and `.AppDir` (via the `launch` command)
 * Action Search in global menu (thanks __aoloe__ and __antony-jr__)
 * Unification of "Computer" menu and application menus (thanks __antony-jr__)
+* GUI for OpenZFS Boot Environments
 
 # What does not work yet
 
