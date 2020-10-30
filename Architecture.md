@@ -62,7 +62,7 @@ Minimal requirements:
 ```
 
 For proper functionality, additional metadata may be required (such as localized application name, version, supported file formats, etc.)
-### Simplified GNUstep-style `.AppDir` bundles
+### Simplified GNUstep-style `.AppDir` bundles. Possibly the ROX AppDir specification is not sufficient for this and may need to be amended (to be determined).
 
 Minimal requirements:
 
@@ -72,4 +72,4 @@ Minimal requirements:
 ./Application.AppDir/.DirIcon <-- the application icon (png format)
 ```
 
-For proper functionality, additional metadata may be required (such as localized application name, version, supported file formats, etc.)
+For proper functionality, additional metadata may be required (such as localized application name, version, supported file formats, etc.). Possibly the GNUstep metadata format is sufficient for this.
