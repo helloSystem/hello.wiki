@@ -1,4 +1,4 @@
-The hello desktop is designed with simplicity in mind. Less, but better. This page describes key elements of the hello desktop.
+The hello desktop is designed with simplicity in mind. Less, but better. This page describes key elements of the hello desktop. As a general rule, everything should be welcoming for Mac users but 10x as simple.
 
 # Desktop components
 
