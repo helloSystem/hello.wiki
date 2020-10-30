@@ -61,8 +61,9 @@ Minimal requirements:
 ./Application.app/Resources/Application.png <-- the application icon (png format)
 ```
 
-For proper functionality, additional metadata may be required (such as localized application name, version, supported file formats, etc.)
-### Simplified GNUstep-style `.AppDir` bundles. Possibly the ROX AppDir specification is not sufficient for this and may need to be amended (to be determined).
+For proper functionality, additional metadata may be required (such as localized application name, version, supported file formats, etc.). Possibly the ROX AppDir specification is not sufficient for this and may need to be amended (to be determined).
+
+### Simplified GNUstep-style `.AppDir` bundles
 
 Minimal requirements:
 
