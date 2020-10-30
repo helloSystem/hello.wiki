@@ -1,5 +1,7 @@
 # Desktop components
 
+The minimum number of components viable to produce an efficient desktop should be used. Each component should be as simple as possible, and have as few dependencies as possible (besides the ones that are central to the hello Desktop, such as Qt and PyQt). Outside dependencies that are closely tied to other outside components should be avoided. XDG specifications are considered overly complex but insufficient and should be avoided, but may be acceptable as legacy technology for compatibility reasons.
+
 ## Filer
 
 File manager that can handle (simplified) `.app` and `.AppDir` bundles
