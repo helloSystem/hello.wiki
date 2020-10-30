@@ -31,6 +31,8 @@ A very simple IPC mechanism should be introduced for the desktop components to t
 
 ## Applications
 
+Applications must not need to be installed. Simply downloading them, attaching an external drive containing them, or connecting to a network share containing them must be sufficient. Mutliple versions of the same application must be able to co-exist. The `launch` command is resposible to determine which one to use in cases where the user did not explicitly launch a specific instance by double-clicking it.
+
 Custom-written applications should come as Appplication bundles whenever possible. It is accaptable for pre-existing applications to come with legacy XDG desktop files instead.
 
 ## Utilities
