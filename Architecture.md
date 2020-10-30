@@ -23,6 +23,22 @@ Filer is supposed to launch all applications through the `launch` command. Shell
 If an application cannot be launched, the `launch` command shall give a localized, understandable clear-text error message and offer a solution if possible; fall back to the console output of the application that could not be launched.
 When beginning to launch an application, the `launch` command shall notify the Dock via some IPC mechanism (ideally something _much_ simpler than the convoluted D-Bus) about the icon and name of the application about to be launched, so that the Dock can start a launch animation until the application is showing its first window).
 
+## IPC mechanism for the desktop
+
+A very simple IPC mechanism should be introduced for the desktop components to talk to each other. A lightweight, standard publish/subscribe mechanism should be identified; _possibly_ something like MQTT. (D-Bus is considered obscure, convoluted, and closely linked with various other Red Hat technologies.)
+
+## Applications
+
+Custom-written applications should come as Appplication bundles whenever possible. It is accaptable for pre-existing applications to come with legacy XDG desktop files instead.
+
+## Utilities
+
+The system should come with some commonly used utilities, such as a Terminal application, a Process Monitor application, etc. These are just regular applications inside a "Utilities" subdirectory. It is accaptable for pre-existing applications, preferably written in Qt.
+
+## Preferences
+
+The system should come with some commonly used preference panels, such as for configuring the system language, OpenZFS Boot Environments, etc. These are just regular applications inside a "Preferences" subdirectory. These should be super simple, "minimal viable" applications. It is expected that many will need to be written from scratch, but it is accaptable to re-use pre-existing applications, preferably written in Qt.
+
 # Specifications
 
 ## Appplication bundles
