@@ -16,7 +16,7 @@ A Dock that shows icons for running and pinned applications. (In the future it s
 
 ## Appplication bundles
 
-Whenever possible, `.app` or `.AppDir` bundles shall be used. XDG-style `.desktop` files are considered legacy.
+Whenever possible, `.app` or `.AppDir` bundles shall be used. XDG-style `.desktop` files are considered legacy and should be avoided.
 
 ### Simplified ROX-style `.app` bundles
 
@@ -40,3 +40,7 @@ Minimal requirements:
 ```
 
 For proper functionality, additional metadata may be required (such as localized application name, version, supported file formats, etc.)
+
+## `launch` command
+
+The `launch` command is used to launch applications without specifying a path to them. The `launch` command is expceted to determine the preferred instance of an application with the given name. (The `launch` command is supposed to find the _preferred_ instance, e.g., the one with the highest version, the one last put onto the system, etc.) Eventually the `launch` command should also get knowledge which application to open a file with.
