@@ -6,6 +6,7 @@ In order of preference:
 * PyQt
 * Qml
 * Qt
+* Kf5 components where absolutely needed
 * Everything else
 * Gtk
 
