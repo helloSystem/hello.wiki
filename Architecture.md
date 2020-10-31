@@ -1,5 +1,16 @@
 The hello desktop is designed with simplicity in mind. Less, but better. This page describes key elements of the hello desktop. As a general rule, everything should be welcoming for Mac users but 10x as simple.
 
+# Frameworks
+
+In order of preference:
+* PyQt
+* Qml
+* Qt
+* Everything else
+* Gtk
+
+Rationale: Most cross real-world productivity applications are written cross-platform and this often means Qt. Hence, to provide the best possible environment for those applications, we choose Qt for now. Philosophically, we would prefer to use something BSD licensed (or similar), such as FyneDesk, but in its current state it cannot yet provide the same truly native experience for existing Qt applications. (Maybe it helps to think of Qt as the "Carbon of hello", whereas something else will eventually become the "Cocoa of hello".)
+
 # Desktop components
 
 The minimum number of components viable to produce an efficient desktop should be used. Each component should be as simple as possible, and have as few dependencies as possible (besides the ones that are central to the hello Desktop, such as Qt and PyQt). Outside dependencies that are closely tied to other outside components should be avoided. XDG specifications are considered overly complex but insufficient and should be avoided, but may be acceptable as legacy technology for compatibility reasons.
