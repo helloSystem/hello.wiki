@@ -110,9 +110,9 @@ When Mac OS X was created around 2000, Application Packaging and Document Typing
 
 * https://en.wikipedia.org/wiki/BeOS
 
-## What needs to be built
+## What is being built
 
-* __hello Menu: What draws the global menu bar. Prototype: https://github.com/helloSystem/Menu/
+* __hello Menu__: What draws the global menu bar. Prototype: https://github.com/helloSystem/Menu/
 * __hello Filer__: File manager (Finder replacement, "Filer") with support for application bundles so that you can manage the system and the apps by drag-and-drop in the file manager ("File manager" in Linux terminology). Also renders the icons on the desktop. Prototype: https://github.com/helloSystem/Filer/
 * __hello Launch Services__: The equivalent of https://developer.apple.com/documentation/coreservices/launch_services (has no Linux equivalent as of yet?)
 * __hello Live ISO builder__: Live ISO image builder that builds a system containing the above components. Prototype: https://github.com/helloSystem/ISO/
