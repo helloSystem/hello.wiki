@@ -4,7 +4,6 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 
 # What works
 
-* Automatic Raspberry Pi keyboard language detection, sets computer language, keyboard layout, and timezone
 * Global menu for Qt5, KDE, Gtk 3 applications (thanks __rekols__)
 * Filer file manager with initial `.app` and `.AppDir` support
 * Filer window closes when medium is unmounted/removed (even from outside the file manager)
@@ -14,6 +13,8 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 * Action Search in global menu (thanks __aoloe__ and __antony-jr__)
 * Unification of "Computer" menu and application menus (thanks __antony-jr__)
 * GUI for OpenZFS Boot Environments
+* Automatic Raspberry Pi keyboard language detection, sets computer language, keyboard layout, and timezone
+* Apple 'prev-lang:kbd' EFI variable sets computer language, keyboard layout, and timezone
 
 # What does not work yet
 
