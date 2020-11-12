@@ -14,14 +14,14 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 * Unification of "Computer" menu and application menus (thanks __antony-jr__)
 * GUI for OpenZFS Boot Environments
 * Automatic Raspberry Pi keyboard language detection, sets computer language, keyboard layout, and timezone
-* Apple 'prev-lang:kbd' EFI variable sets computer language, keyboard layout, and timezone
+* Set keyboard layout and system language based on Apple 'prev-lang:kbd' EFI variable
+* gvfs, e.g., `computer:///` and `network://`
 
 # What does not work yet
 
 Any help appreciated.
 
 * Global menu for Firefox and Chrome
-* gvfs, e.g., `computer:///` and `network://`
 * Setting sound in global menu
 * Contents of `computer:///` on the desktop
 * Unmount from the file manager: Operation not permitted
@@ -32,9 +32,8 @@ Any help appreciated.
 # What does not look correct yet
 
 * Qt5 style
-* All UI fonts are ~2 pixels too high; can one adjust the baseline globally?
+* UI fonts are ~2 pixels too high; can one adjust the baseline globally?
 * Icons in the Dock, especially for `.AppDir` directories and and `.app` bundles
-* If a window without global menus is foremost, then the Menu bar, when clicked into, shows menu items of already-gone last application
 
 # What is not optimized yet
 
