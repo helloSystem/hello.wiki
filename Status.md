@@ -16,6 +16,7 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 * Automatic Raspberry Pi keyboard language detection, sets computer language, keyboard layout, and timezone
 * Set keyboard layout and system language based on Apple 'prev-lang:kbd' EFI variable
 * gvfs, e.g., `computer:///` and `network://`
+* Chrome extensions uBlock Origin and I Don't Care About Cookies preinstalled
 
 # What does not work yet
 
