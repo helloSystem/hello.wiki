@@ -177,7 +177,7 @@ Shall we call it "software minimalism"? This only captures part of the "less, bu
 
 Think about how the user wants to handle the objects on a machine.
 * The system is made for the (=one) user, does not want to ever run into "permissions" restrictions
-* No passwords, user is root all the time (maybe gets a warning before dangerous operations)
+* No passwords, user is root all the time (maybe gets a warning before dangerous operations) [currently the user is in the wheel group by default and can use sudo, but the original Mac was even easier than that - a single user system...]
 * System is not busy with itself and does not draw the user's attention to it (does not have to be "managed")
 * "The system" = one file
 * "An application" = one file
