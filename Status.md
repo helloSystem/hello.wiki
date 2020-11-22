@@ -11,7 +11,7 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 * Automount
 * Error messages in the GUI in the case of errors while running `.app` and `.AppDir` (via the `launch` command)
 * Action Search in global menu (thanks __aoloe__ and __antony-jr__)
-* Unification of "Computer" menu and application menus (thanks __antony-jr__)
+* 'System' menu (thanks __antony-jr__)
 * GUI for OpenZFS Boot Environments
 * Automatic Raspberry Pi keyboard language detection, sets computer language, keyboard layout, and timezone
 * Set keyboard layout and system language based on Apple 'prev-lang:kbd' EFI variable
@@ -21,6 +21,8 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 * Action Search in global menu can now also launch applications (thanks to the above)
 * Alt-Q in addition to Alt-F4 for Quitting applications [Openbox]
 * `launch` command can now also launch `.app` and `.AppDir` using a given path; this is used by Menu to launch applications
+* Contents of 'System' menu are populated based on the directory structure on disk: `/Applications`, `$HOME`, and the downloads directory are searched, including their subdirectories (if there is at least one `.app` or `.AppDir` application in the parent directory)
+* Applications in the menu can be launched from the Action Search ('Search in Menu')
 
 # What does not work yet
 
