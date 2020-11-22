@@ -17,6 +17,10 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 * Set keyboard layout and system language based on Apple 'prev-lang:kbd' EFI variable
 * gvfs, e.g., `computer:///` and `network://`
 * Chrome extensions uBlock Origin and I Don't Care About Cookies preinstalled
+* Dynamic submenus in System menu for applications
+* Action Search in global menu can now also launch applications (thanks to the above)
+* Alt-Q in addition to Alt-F4 for Quitting applications [Openbox]
+* `launch` command can now also launch `.app` and `.AppDir` using a given path; this is used by Menu to launch applications
 
 # What does not work yet
 
