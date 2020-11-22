@@ -17,7 +17,7 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 * Action Search in global menu (thanks __aoloe__ and __antony-jr__)
 * 'System' menu (thanks __antony-jr__)
 * GUI for OpenZFS Boot Environments
-* Automatic Raspberry Pi keyboard language detection, sets computer language, keyboard layout, and timezone
+* Automatic Raspberry Pi keyboard language detection, sets computer language, keyboard layout, and timezone (thanks __spl237__, [details](https://gist.github.com/probonopd/9646c69f876ff2b4b879aeb1c1cbc532)]
 * Set keyboard layout and system language based on Apple 'prev-lang:kbd' EFI variable
 * gvfs, e.g., `computer:///` and `network://`
 * Chrome extensions uBlock Origin and I Don't Care About Cookies preinstalled
