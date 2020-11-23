@@ -110,6 +110,10 @@ When Mac OS X was created around 2000, Application Packaging and Document Typing
 
 * https://en.wikipedia.org/wiki/BeOS
 
+## Comparative screenshots of prior art
+
+https://guidebookgallery.org/screenshots/
+
 ## What is being built
 
 * __hello Menu__: What draws the global menu bar. Prototype: https://github.com/helloSystem/Menu/
