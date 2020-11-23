@@ -8,7 +8,7 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 * Booting the Live ISO from DVD (thanks __malco2001__)
 * Installing the system to hard disk using the 'Install FreeBSD' utility (thanks __FreeBSD Foundation__ for permission to use the trademarks), including automatic hostname setting and automatic `sshd` setup
 * Browsing the network using the 'Zeroconf' utility
-* Global menu for Qt5, KDE, Gtk 3 applications (thanks __rekols__)
+* Global menu for Qt5, KDE, Gtk 2, Gtk 3 applications (thanks __rekols__)
 * Filer file manager with initial `.app` and `.AppDir` support
 * Filer window closes when medium is unmounted/removed (even from outside the file manager)
 * Desktop icons
@@ -29,6 +29,8 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 * Applications in the menu can be launched from the Action Search ('Search in Menu')
 * Take screenshots by pressing the PrtScn key (if you have it) or the Alt-Shift-3 key combination
 * Forcefully quit applications by pressing Ctrl-Alt-esc and clicking on the application
+* Open new windows in a top-left location (window placement)
+* Printing to IPP printers on the local network with zero need for configuration
 
 # What does not work yet
 
