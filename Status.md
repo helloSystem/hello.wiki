@@ -31,6 +31,8 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 * Forcefully quit applications by pressing Ctrl-Alt-esc and clicking on the application
 * Open new windows in a top-left location (window placement)
 * Printing to IPP printers on the local network with zero need for configuration
+* Tapping and two-finger scrolling on Synaptics and Elan touchpads
+* Search in the menu using Alt+Space, cancel the search using the Esc key
 
 # What does not work yet
 
