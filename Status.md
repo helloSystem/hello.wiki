@@ -28,7 +28,7 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 * Contents of 'System' menu are populated based on the directory structure on disk: `/Applications`, `$HOME`, and the downloads directory are searched, including their subdirectories (if there is at least one `.app` or `.AppDir` application in the parent directory)
 * Applications in the menu can be launched from the Action Search ('Search in Menu')
 * Take screenshots by pressing the PrtScn key (if you have it) or the Alt-Shift-3 key combination
-* Forcefully quit applications by pressing Ctrl-Alt-esc and clicking on the application
+* Forcefully quit applications by pressing Ctrl+Alt+Esc and clicking on the application
 * Open new windows in a top-left location (window placement)
 * Printing to IPP printers on the local network with zero need for configuration
 * Tapping and two-finger scrolling on Synaptics and Elan touchpads
