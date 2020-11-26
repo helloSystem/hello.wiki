@@ -48,7 +48,7 @@ Any help appreciated.
 
 # What does not look correct yet
 
-* Qt5 style
+* Qt5 style is lacking design fine-tuning
 * UI fonts are ~2 pixels too high; can one adjust the baseline globally?
 * Icons in the Dock, especially for `.AppDir` directories and and `.app` bundles
 
