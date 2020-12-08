@@ -2,7 +2,19 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 
 ![image](https://user-images.githubusercontent.com/2480569/95922776-4e11dd00-0db4-11eb-9457-8b78e5960a91.png)
 
-# What works
+# Changelog
+
+## Experimental 0.3.0
+
+* Bootsplash with no text unless verbosity is explicitly requested by the user
+
+## 0.2.0
+
+* Variants based on FreeBSD 12.2-RELEASE and 13.0-CURRENT
+* Search more prominent in the menu bar
+* Search result gets selected automatically once only one is left
+
+## 0.1.0
 
 * Booting the Live ISO from USB (thanks __malco2001__)
 * Booting the Live ISO from DVD (thanks __malco2001__)
