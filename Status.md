@@ -13,6 +13,7 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 * Variants based on FreeBSD 12.2-RELEASE and 13.0-CURRENT
 * Search more prominent in the menu bar
 * Search result gets selected automatically once only one is left
+* Calculator, Sticky Notes, and BuildNotify utilities
 
 ## 0.1.0
 
