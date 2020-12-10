@@ -7,7 +7,7 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 ## Experimental 0.3.0
 
 * Bootsplash with no text unless verbosity is explicitly requested by the user
-* Automatic graphics hardware configuration (tested with Intel and Nvidia GPUs) using `initgfx`
+* Automatic graphics hardware configuration (tested with Intel and Nvidia GPUs) using `initgfx` (thanks __mrclksr__)
 
 ## 0.2.0
 
