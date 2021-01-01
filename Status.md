@@ -49,17 +49,14 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 * Tapping and two-finger scrolling on Synaptics and Elan touchpads
 * Search in the menu using Alt+Space, cancel the search using the Esc key
 
-# What does not work yet
+# What does not work yet (priorities)
 
 Any help appreciated.
 
-* Global menu for Firefox and Chrome
-* Setting sound in global menu
 * Contents of `computer:///` on the desktop
-* Unmount from the file manager: Operation not permitted
-* `ksnip` screenshot tool crashes
 * Error messages in the GUI in the case of errors while running plain executables (need to find a way to also run them via the `launch` command)
 * Launching an application using the `launch` command should put its icon bouncing in the Dock, so that the user knows the application is being launched
+* Setting sound in global menu
 
 # What does not look correct yet
 
