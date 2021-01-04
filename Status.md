@@ -1,14 +1,25 @@
 Untested alpha builds of the Live ISO are available at https://github.com/helloSystem/ISO/releases/tag/continuous-hello.
 
-![image](https://user-images.githubusercontent.com/2480569/95922776-4e11dd00-0db4-11eb-9457-8b78e5960a91.png)
-
 # Changelog
 
 ## Experimental 0.3.0
 
+![Experimental build in 0.3.0 series](https://github.com/helloSystem/hello/blob/master/screenshots/20201229-desktop.png?raw=true)
+
 * Bootsplash with no text unless verbosity is explicitly requested by the user
 * Automatic graphics hardware configuration (tested with Intel and Nvidia GPUs) using `initgfx` (thanks __mrclksr__)
 * Rounded window corners
+* ...
+* Versioning scheme with version numbers (0.3.x) and build numbers (0Cxxx)
+* Improved automatic mounting of disks
+* Users can unmout disks in the Filer
+* Log utility
+* Hardware Probe utility with the optional ability to upload Hardware Probes to a database
+* Automatic detection of Apple keyboards and configurable Key swapping for handling the ⌘ key
+* Initial HiDPI support
+* Developer Tools which get downloaded on demand
+* Improved documentation
+* IRC channel `#helloSystem`, bridged to Matrix room 
 
 ## 0.2.0
 
@@ -18,6 +29,8 @@ Untested alpha builds of the Live ISO are available at https://github.com/helloS
 * Calculator, Sticky Notes, and BuildNotify utilities
 
 ## 0.1.0
+
+![image](https://user-images.githubusercontent.com/2480569/95922776-4e11dd00-0db4-11eb-9457-8b78e5960a91.png)
 
 * Booting the Live ISO from USB (thanks __malco2001__)
 * Booting the Live ISO from DVD (thanks __malco2001__)
