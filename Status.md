@@ -1,4 +1,4 @@
-Experimental and release builds of the Live ISO are available at https://github.com/helloSystem/ISO/releases/tag/continuous-hello.
+Experimental and release builds of the Live ISO are available at https://github.com/helloSystem/ISO/releases.
 
 # Changelog
 
