@@ -1,8 +1,10 @@
-Untested alpha builds of the Live ISO are available at https://github.com/helloSystem/ISO/releases/tag/continuous-hello.
+Experimental and release builds of the Live ISO are available at https://github.com/helloSystem/ISO/releases/tag/continuous-hello.
 
 # Changelog
 
-## Experimental 0.3.0
+## Experimental 0.4.x
+
+## 0.3.0
 
 ![Experimental build in 0.3.0 series](https://github.com/helloSystem/hello/blob/master/screenshots/20201229-desktop.png?raw=true)
 
