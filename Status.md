@@ -4,6 +4,9 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ## Experimental 0.4.x
 
+* Mouse preferences application
+* Rudimentary screencast recording tool on <keys>Ctrl</keys>+<keys>Alt</keys>+<keys>R</keys>
+
 ## 0.3.0
 
 ![Experimental build in 0.3.0 series](https://github.com/helloSystem/hello/blob/master/screenshots/20201229-desktop.png?raw=true)
@@ -19,9 +22,13 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Hardware Probe utility with the optional ability to upload Hardware Probes to a database
 * Automatic detection of Apple keyboards and configurable Key swapping for handling the ⌘ key
 * Initial HiDPI support
-* Developer Tools which get downloaded on demand
+* Falkon browser with [preconfigured search shortcuts](https://hellosystem.github.io/docs/user/components/applications/falkon.html#search-shortcuts) (e.g., `man ls`)
+* Developer Tools and curated applications which get downloaded on demand
+* URW Nimbus font family default Sans and Serif fonts
+* Adobe Source Code Pro font default monospaced font
+* Welcome animation and wizard
 * Improved documentation
-* IRC channel `#helloSystem`, bridged to Matrix room 
+* IRC channel `#helloSystem`, bridged to Matrix room
 
 ## 0.2.0
 
