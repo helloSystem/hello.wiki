@@ -7,6 +7,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Mouse preferences application
 * Rudimentary screencast recording tool on <keys>Ctrl</keys>+<keys>Alt</keys>+<keys>R</keys>
 * `mountarchive` tool for mounting file types supported by libarchive (this removes the need for extracting archives just to open a file in them)
+* Application icons in the System menu
 
 ## 0.3.0
 
