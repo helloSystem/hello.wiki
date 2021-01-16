@@ -9,6 +9,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * `mountarchive` tool for mounting file types supported by libarchive (this removes the need for extracting archives just to open a file in them)
 * Application icons in the System menu
 * Dock becomes `.app` bundle and `.AppDir` aware, showing their icons and allowing them to be kept in Dock
+* 'Open' animation in Dock
 
 ## 0.3.0
 
