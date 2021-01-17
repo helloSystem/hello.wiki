@@ -56,33 +56,3 @@ The system should come with some commonly used utilities, such as a Terminal app
 ## Preferences
 
 The system should come with some commonly used preference panels, such as for configuring the system language, OpenZFS Boot Environments, etc. These are just regular applications inside a 'Preferences' subdirectory. These should be super simple, "minimal viable" applications. It is expected that many will need to be written from scratch, but it is accaptable to re-use pre-existing applications, preferably written in Qt.
-
-# Specifications
-
-## Appplication bundles
-
-Whenever possible, `.app` or `.AppDir` bundles shall be used. XDG-style `.desktop` files are considered legacy and should be avoided.
-
-### Simplified ROX-style `.app` bundles
-
-Minimal requirements:
-
-```
-./Application.app
-./Application.app/Application <-- (link to) the executable to be launched when Application.app is double clicked
-./Application.app/Resources/Application.png <-- the application icon (png format)
-```
-
-For proper functionality, additional metadata may be required (such as localized application name, version, supported file formats, etc.). Possibly the ROX AppDir specification is not sufficient for this and may need to be amended (to be determined).
-
-### Simplified GNUstep-style `.AppDir` bundles
-
-Minimal requirements:
-
-```
-./Application.AppDir
-./Application.AppDir/AppRun <-- (link to) the executable to be launched when Application.app is double clicked
-./Application.AppDir/.DirIcon <-- the application icon (png format)
-```
-
-For proper functionality, additional metadata may be required (such as localized application name, version, supported file formats, etc.). Possibly the GNUstep metadata format is sufficient for this.
