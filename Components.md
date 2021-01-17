@@ -84,7 +84,7 @@ Also check the Deepin tools. They depend on dde, however.
 
 ## Application Suites
 
-:arrow_right: Depending on space available within 2 GB, those will be separate downloads
+:arrow_right: These are "light-installed" which means that they appear in the Menu and have icons but need to be downloaded upon first use.
 
 ### Libre Graphics Suite
 
