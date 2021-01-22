@@ -8,7 +8,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Rudimentary screencast recording tool on <keys>Ctrl</keys>+<keys>Alt</keys>+<keys>R</keys>
 * `mountarchive` tool for mounting file types supported by libarchive (this removes the need for extracting archives just to open a file in them)
 * Application icons in the System menu
-* Dock becomes `.app` bundle and `.AppDir` aware, showing their icons and allowing them to be kept in Dock
+* Dock is now `.app` bundle and `.AppDir` aware, showing their icons and allowing them to be kept in Dock
 * 'Open' animation in Dock
 * Volume utility that resides in the upper-right hand corner of the global menu bar
 * Logs utility highlights errors in red and sends a notification upon errors (while the application is running)
