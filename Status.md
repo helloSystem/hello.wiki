@@ -4,8 +4,8 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ## Experimental 0.4.x
 
-* Mouse preferences application
-* Rudimentary screencast recording tool on <keys>Ctrl</keys>+<keys>Alt</keys>+<keys>R</keys>
+* __Mouse__ preferences application
+* Rudimentary `screencast` recording tool on <keys>Ctrl</keys>+<keys>Alt</keys>+<keys>R</keys>
 * `mountarchive` tool for mounting file types supported by libarchive (this removes the need for extracting archives just to open a file in them)
 * Application icons in the System menu
 * Dock is now `.app` bundle and `.AppDir` aware, showing their icons and allowing them to be kept in Dock
