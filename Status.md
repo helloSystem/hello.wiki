@@ -10,8 +10,9 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Application icons in the System menu
 * Dock is now `.app` bundle and `.AppDir` aware, showing their icons and allowing them to be kept in Dock
 * 'Open' animation in Dock
-* Volume utility that resides in the upper-right hand corner of the global menu bar
-* Logs utility highlights errors in red and sends a notification upon errors (while the application is running)
+* __Volume__ utility that resides in the upper-right hand corner of the global menu bar
+* __Logs__ utility highlights errors in red and sends a notification upon errors (while the application is running)
+* Bare-bones __Users__ preferences application to add new users to the system
 
 ## 0.3.0
 
