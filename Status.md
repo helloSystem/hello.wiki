@@ -14,6 +14,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * __Logs__ utility highlights errors in red and sends a notification upon errors (while the application is running)
 * Bare-bones __Users__ preferences application to add new users to the system
 * Home is now the first icon in the Dock
+* HiDPI cursors
 
 ## 0.3.0
 
