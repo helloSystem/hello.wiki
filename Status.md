@@ -13,6 +13,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * __Volume__ utility that resides in the upper-right hand corner of the global menu bar
 * __Logs__ utility highlights errors in red and sends a notification upon errors (while the application is running)
 * Bare-bones __Users__ preferences application to add new users to the system
+* Home is now the first icon in the Dock
 
 ## 0.3.0
 
