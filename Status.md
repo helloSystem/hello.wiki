@@ -21,7 +21,7 @@ Experimental and release builds of the Live ISO are available at https://github.
   * Energy Saving
   * Network
   * Screencast
-  * Colume
+  * Volume
 
 ## 0.3.0
 
