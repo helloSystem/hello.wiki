@@ -10,18 +10,17 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Application icons in the System menu
 * Dock is now `.app` bundle and `.AppDir` aware, showing their icons and allowing them to be kept in Dock
 * 'Open' animation in Dock
-* __Volume__ utility that resides in the upper-right hand corner of the global menu bar
 * __Logs__ utility highlights errors in red and sends a notification upon errors (while the application is running)
 * Bare-bones __Users__ preferences application to add new users to the system
 * Home is now the first icon in the Dock
 * HiDPI cursors
-* __Developer Preview__ versions of applications you can help us develop
-  * Disk First Aid
-  * Disk Utility
-  * Energy Saving
-  * Network
-  * Screencast
-  * Volume
+* __Developer Preview__ versions of applications you could help make
+  * __Disk First Aid__ utility to recover data from ZFS pools
+  * __Disk Utility__
+  * __Energy Saving__ preferences application
+  * __Network__ utility that resides in the upper-right hand corner of the global menu bar
+  * __Screencast__ utility that resides in the upper-right hand corner of the global menu bar
+  * __Volume__ utility that resides in the upper-right hand corner of the global menu bar
 
 ## 0.3.0
 
