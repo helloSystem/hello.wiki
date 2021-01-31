@@ -20,6 +20,8 @@ Experimental and release builds of the Live ISO are available at https://github.
   * __Energy Saving__ preferences application
   * __Network__ utility that resides in the upper-right hand corner of the global menu bar
   * __Screencast__ utility that resides in the upper-right hand corner of the global menu bar
+  * __Simple Browser__
+  * __Start Disk__ to select the UEFI start disk 
   * __Volume__ utility that resides in the upper-right hand corner of the global menu bar
 
 ## 0.3.0
