@@ -4,7 +4,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ## Experimental 0.5.x
 
-* Rebuild the System menu by sending SIGUSR1 to the `menubar` process, thanks __@PreyK__
+* Rebuild the System menu automatically, thanks __@PreyK__
 
 Bugfixes
 * Fix Turkish name of "Turkish", thanks __@bitigchi__
