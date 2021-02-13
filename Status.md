@@ -2,6 +2,16 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 # Changelog
 
+## Experimental 0.5.x
+
+* Rebuild the System menu by sending SIGUSR1 to the `menubar` process, thanks __@PreyK__
+
+Bugfixes
+* Fix Turkish name of "Turkish", thanks __@bitigchi__
+* Fix 100% CPU usage in Zeroconf application, thanks __@PreyK__
+* Add license for `xubuntu-icon-theme`, thanks __@mbullington__
+* Fix typos in welcome wizard, thanks __@KaiTheCEO__
+
 ## Experimental 0.4.x
 
 * __Mouse__ preferences application
