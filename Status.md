@@ -12,7 +12,7 @@ Bugfixes
 * Add license for `xubuntu-icon-theme`, thanks __@mbullington__
 * Fix typos in welcome wizard, thanks __@KaiTheCEO__
 
-## Experimental 0.4.x
+## 0.4.0
 
 * __Mouse__ preferences application
 * Rudimentary `screencast` recording tool on <keys>Ctrl</keys>+<keys>Alt</keys>+<keys>R</keys>
