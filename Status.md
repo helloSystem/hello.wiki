@@ -11,6 +11,7 @@ Bugfixes
 * Fix 100% CPU usage in Zeroconf application, thanks __@PreyK__
 * Add license for `xubuntu-icon-theme`, thanks __@mbullington__
 * Fix typos in welcome wizard, thanks __@KaiTheCEO__
+* Fix Menu and desktop on multi-monitor setups, thanks __@PreyK__
 
 ## 0.4.0
 
