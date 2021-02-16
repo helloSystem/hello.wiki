@@ -13,6 +13,7 @@ Bugfixes
 * Add license for `xubuntu-icon-theme`, thanks __@mbullington__
 * Fix typos in welcome wizard, thanks __@KaiTheCEO__
 * Fix Menu and desktop on multi-monitor setups, thanks __@PreyK__
+* Fix missing tabs in Terminal application, thanks __@grahamperrin__
 
 ## 0.4.0
 
