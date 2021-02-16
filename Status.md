@@ -4,7 +4,8 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ## Experimental 0.5.x
 
-* Rebuild the System menu automatically, thanks __@PreyK__
+* Rebuild the System menu automatically (e.g., when (sub)folders or applications are added, moved, or deleted), thanks __@PreyK__
+* Variants of keyboard layouts can now be selected in the __Keyboard__ preferences application
 
 Bugfixes
 * Fix Turkish name of "Turkish", thanks __@bitigchi__
