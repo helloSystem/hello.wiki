@@ -4,11 +4,11 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ## Experimental 0.5.x
 
-* Rebuild the System menu automatically (e.g., when (sub)folders or applications are added, moved, or deleted), thanks __@PreyK__
-* Variants of keyboard layouts can now be selected in the __Keyboard__ preferences application
+* The System menu is now upadted automatically (e.g., when (sub)folders or applications are added, moved, or deleted), thanks __@PreyK__
+* Variants of keyboard layouts can now be selected in the __Keyboard__ preferences application, feature request by __@nonetrix__
 
 Bugfixes
-* Fix Turkish name of "Turkish", thanks __@bitigchi__
+* Fix Turkish name of "Turkish", thanks __@bitigchi__, fix Japanese name of "Japanese", thanks __@jatin-cbs__
 * Fix 100% CPU usage in Zeroconf application, thanks __@PreyK__
 * Add license for `xubuntu-icon-theme`, thanks __@mbullington__
 * Fix typos in welcome wizard, thanks __@KaiTheCEO__
