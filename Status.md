@@ -7,6 +7,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * The System menu is now updated automatically (e.g., when (sub)folders or applications are added, moved, or deleted), thanks __@PreyK__
 * Variants of keyboard layouts can now be selected in the __Keyboard__ preferences application, feature request by __@nonetrix__
 * __QHexEdit__ application by __@Simsys__ comes preinstalled in `/Applications/Developer`
+* AMD Radeon HD 6630M/6650M/6750M/7670M/7690M (Whistler/Turks) family GPUs found in 2011 Macs might now be supported (pending verification)
 
 Bugfixes
 * Fix Turkish name of "Turkish", thanks __@bitigchi__, fix Japanese name of "Japanese", thanks __@jatin-cbs__
@@ -15,6 +16,8 @@ Bugfixes
 * Fix typos in welcome wizard, thanks __@KaiTheCEO__
 * Fix Menu and desktop on multi-monitor setups, thanks __@PreyK__
 * Fix missing tabs in Terminal application, thanks __@grahamperrin__
+* Notifications are now styled correctly
+* Autostart is now working
 
 ## 0.4.0
 
