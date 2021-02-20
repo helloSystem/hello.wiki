@@ -8,7 +8,8 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Variants of keyboard layouts can now be selected in the __Keyboard__ preferences application, feature request by __@nonetrix__
 * __QHexEdit__ application by __@Simsys__ comes preinstalled in `/Applications/Developer`
 * AMD Radeon HD 6630M/6650M/6750M/7670M/7690M (Whistler/Turks) family GPUs found in 2011 Macs might now be supported (pending verification)
-* Add initial 'spatial mode' option for Filer, thanks __@moochris__
+* Inital __spatial mode__ option for Filer (each folder opens in its own window), thanks __@moochris__
+* Filer brings already-open windows to the front rather than opening multiple windows for the same folder, thanks __@moochris__
 
 Bugfixes
 * Fix Turkish name of "Turkish", thanks __@bitigchi__, fix Japanese name of "Japanese", thanks __@jatin-cbs__
