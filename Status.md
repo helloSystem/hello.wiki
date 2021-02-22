@@ -10,6 +10,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * AMD Radeon HD 6630M/6650M/6750M/7670M/7690M (Whistler/Turks) family GPUs found in 2011 Macs might now be supported (pending verification)
 * Inital __spatial mode__ option for Filer (each folder opens in its own window), thanks __@moochris__
 * Filer brings already-open windows to the front rather than opening multiple windows for the same folder, thanks __@moochris__
+* __Android File Transfer (MTP)__ utility
 
 Bugfixes
 * Fix Turkish name of "Turkish", thanks __@bitigchi__, fix Japanese name of "Japanese", thanks __@jatin-cbs__
