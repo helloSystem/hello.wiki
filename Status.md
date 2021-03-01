@@ -21,6 +21,7 @@ Bugfixes
 * Fix missing tabs in Terminal application, thanks __@grahamperrin__
 * Notifications are now styled correctly
 * Autostart is now working
+* Startup Disk size is now correctly shown in the About This Computer dialog, thanks @LouiIPSW
 
 ## 0.4.0
 
