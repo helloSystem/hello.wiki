@@ -11,6 +11,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Inital __spatial mode__ option for Filer (each folder opens in its own window), thanks __@moochris__
 * Filer brings already-open windows to the front rather than opening multiple windows for the same folder, thanks __@moochris__
 * __Android File Transfer (MTP)__ utility
+* __Windowshading__: Double-click title bar to hide all but the title bar, thanks __Bruce Tognazzini__ for [popularizing](https://www.asktog.com/columns/060MonsterMac.html) the idea
 
 Bugfixes
 * Fix Turkish name of "Turkish", thanks __@bitigchi__, fix Japanese name of "Japanese", thanks __@jatin-cbs__
