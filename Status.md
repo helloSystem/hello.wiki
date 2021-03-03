@@ -13,6 +13,10 @@ Experimental and release builds of the Live ISO are available at https://github.
 * __Android File Transfer (MTP)__ utility
 * __Windowshading__: Double-click title bar to hide all but the title bar, thanks __Bruce Tognazzini__ for [popularizing](https://www.asktog.com/columns/060MonsterMac.html) the idea
 
+Infrastructure
+* The ISO build system can now use private packages, such as to provide a workaround for the broken Intel graphics driver in FreeBSD 12.2, thanks __@crees__
+* It is now possible to [translate](https://hosted.weblate.org/projects/hellosystem/) helloSystem components into different languages, thanks __weblate.org__ (pending verification)
+
 Bugfixes
 * Fix Turkish name of "Turkish", thanks __@bitigchi__, fix Japanese name of "Japanese", thanks __@jatin-cbs__
 * Fix 100% CPU usage in Zeroconf application, thanks __@PreyK__
