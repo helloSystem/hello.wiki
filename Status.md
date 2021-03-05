@@ -27,6 +27,7 @@ Bugfixes
 * Notifications are now styled correctly
 * Autostart is now working
 * Startup Disk size is now correctly shown in the About This Computer dialog, thanks __@LouiIPSW__
+* It is now possible to save (persist across reboots) custom keyboard preferences
 
 ## 0.4.0
 
