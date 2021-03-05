@@ -12,6 +12,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Filer brings already-open windows to the front rather than opening multiple windows for the same folder, thanks __@moochris__
 * __Android File Transfer (MTP)__ utility
 * __Windowshading__: Double-click title bar to hide all but the title bar, thanks __Bruce Tognazzini__ for [popularizing](https://www.asktog.com/columns/060MonsterMac.html) the idea
+* It is now possible to save (persist across reboots) custom keyboard preferences
 
 Infrastructure
 * The ISO build system can now use private packages, such as to provide a workaround for the broken Intel graphics driver in FreeBSD 12.2, thanks __@crees__
@@ -27,7 +28,6 @@ Bugfixes
 * Notifications are now styled correctly
 * Autostart is now working
 * Startup Disk size is now correctly shown in the About This Computer dialog, thanks __@LouiIPSW__
-* It is now possible to save (persist across reboots) custom keyboard preferences
 
 ## 0.4.0
 
