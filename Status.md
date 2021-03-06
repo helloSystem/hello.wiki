@@ -28,6 +28,7 @@ Bugfixes
 * Notifications are now styled correctly
 * Autostart is now working
 * Startup Disk size is now correctly shown in the About This Computer dialog, thanks __@LouiIPSW__
+* `.app` bundles within mounted archives are now recognized
 
 ## 0.4.0
 
