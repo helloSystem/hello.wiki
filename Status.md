@@ -14,7 +14,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * __Windowshading__: Double-click title bar to hide all but the title bar, thanks __Bruce Tognazzini__ for [popularizing](https://www.asktog.com/columns/060MonsterMac.html) the idea
 * It is now possible to save (persist across reboots) custom keyboard preferences
 * Non-root users now can run `truss` for debugging, thanks __@crees__
-* Create placeholder `.app` bundles (and thereby menu entries) for applications installed with `pkg`
+* Placeholder `.app` bundles (and thereby menu entries) are automatically created for applications installed with `pkg`
 
 Infrastructure
 * The ISO build system can now use private packages, such as to provide a workaround for the broken Intel graphics driver in FreeBSD 12.2, thanks __@crees__
@@ -30,8 +30,9 @@ Bugfixes
 * Notifications are now styled correctly
 * Autostart is now working
 * Startup Disk size is now correctly shown in the About This Computer dialog, thanks __@LouiIPSW__
-* `.app` bundles within mounted archives are now recognized
+* `.app` bundles within mounted archives are now recognized in Filer
 * `sudo su` works now, thanks __@crees__
+* Symlinked `.app` and `.AppDir` bundles are now recognized by Filer, Menu, and the `launch` command
 
 ## 0.4.0
 
