@@ -7,7 +7,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * The System menu is now updated automatically (e.g., when (sub)folders or applications are added, moved, or deleted), thanks __@PreyK__
 * Variants of keyboard layouts can now be selected in the __Keyboard__ preferences application, feature request by __@nonetrix__
 * __QHexEdit__ application by __@Simsys__ comes preinstalled in `/Applications/Developer`
-* AMD Radeon HD 6630M/6650M/6750M/7670M/7690M (Whistler/Turks) family GPUs found in 2011 Macs might now be supported (pending verification)
+* Updated `initgfx`, more GPUs such as the AMD Radeon HD 6630M/6650M/6750M/7670M/7690M (Whistler/Turks) family GPUs found in 2011 Macs might now be supported (pending verification), thanks __@mrclksr__ and __@crees__
 * Inital __spatial mode__ option for Filer (each folder opens in its own window), thanks __@moochris__
 * Filer brings already-open windows to the front rather than opening multiple windows for the same folder, thanks __@moochris__
 * __Android File Transfer (MTP)__ utility
