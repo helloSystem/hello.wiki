@@ -15,6 +15,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * It is now possible to save (persist across reboots) custom keyboard preferences
 * Non-root users now can run `truss` for debugging, thanks __@crees__
 * Placeholder `.app` bundles (and thereby menu entries) are automatically created for applications installed with `pkg`
+* Audio __Volume__ can now be set from the global menu bar (right-click to change the audio device for newly started applications)
 
 Infrastructure
 * The ISO build system can now use private packages, such as to provide a workaround for the broken Intel graphics driver in FreeBSD 12.2, thanks __@crees__
