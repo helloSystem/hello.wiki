@@ -24,3 +24,4 @@ Some technologies are not wanted in this project because they are too complex or
 * **Configuration files, IP addresses**: The user should not have to configure anything. --> Use Zeroconf to find devices and services on the network throughout the whole system
 * **D-Bus**: IPC, but complicated. Why do we need XML schema files, why is there sometimes `/` notation and sometimes `.`, and so on. IPC is a good thing, but this implementation is too complicated!
 * **Security that restricts what the user or applications can do**: If you need this, this is not the system for you. Trying to build in "security" only makes the system much, much more complex, cumbersome, and less fun to use, while the benefit is questionable in many cases. --> Run as root the whole time; or, at the bare minimum, have root-equal rights for the user
+* **polkit**: Similar to `sudo` but much more complicated
