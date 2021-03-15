@@ -4,7 +4,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ## Experimental 0.5.x
 
-* This release is based on FreeBSD 12.2
+* This release is based on __FreeBSD 12.2__
 * The System menu is now updated automatically (e.g., when (sub)folders or applications are added, moved, or deleted), thanks __@PreyK__
 * Variants of keyboard layouts can now be selected in the __Keyboard__ preferences application, feature request by __@nonetrix__
 * __QHexEdit__ application by __@Simsys__ comes preinstalled in `/Applications/Developer`
