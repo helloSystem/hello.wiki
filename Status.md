@@ -17,6 +17,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Non-root users now can run `truss` for debugging, thanks __@crees__
 * Placeholder `.app` bundles (and thereby menu entries) are automatically created for applications installed with `pkg`
 * Audio __Volume__ can now be set from the global menu bar (right-click to change the audio device for newly started applications)
+* Closing the notebook lid triggers __ACPI S3 sleep__ by default
 
 Infrastructure
 * The ISO build system can now use private packages, such as to provide a workaround for the broken Intel graphics driver in FreeBSD 12.2, thanks __@crees__
@@ -35,6 +36,7 @@ Bugfixes
 * `.app` bundles within mounted archives are now recognized in Filer
 * `sudo su` works now, thanks __@crees__
 * Symlinked `.app` and `.AppDir` bundles are now recognized by Filer, Menu, and the `launch` command
+* Touchpad continues to work smoothly after ACPI S3 sleep
 
 ## 0.4.0
 
