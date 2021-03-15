@@ -38,6 +38,9 @@ Bugfixes
 * Symlinked `.app` and `.AppDir` bundles are now recognized by Filer, Menu, and the `launch` command
 * Touchpad continues to work smoothly after ACPI S3 sleep
 
+Known regressions
+* Releasing the mouse over a menu does not work, https://github.com/helloSystem/ISO/issues/10
+
 ## 0.4.0
 
 * __Mouse__ preferences application
