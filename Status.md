@@ -19,11 +19,6 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Audio __Volume__ can now be set from the global menu bar (right-click to change the audio device for newly started applications)
 * Closing the notebook lid triggers __ACPI S3 sleep__ by default
 * The __Create Live Media__ utility now only shows release versions by default
-* Clicking on the Trash in the Dock works
-
-Infrastructure
-* The ISO build system can now use private packages, such as to provide a workaround for the broken Intel graphics driver in FreeBSD 12.2, thanks __@crees__
-* It is now possible to [translate](https://hosted.weblate.org/projects/hellosystem/) helloSystem components into different languages, thanks __weblate.org__ (pending verification)
 
 Bugfixes
 * Fix Turkish name of "Turkish", thanks __@bitigchi__, fix Japanese name of "Japanese", thanks __@jatin-cbs__
@@ -39,6 +34,11 @@ Bugfixes
 * `sudo su` works now, thanks __@crees__
 * Symlinked `.app` and `.AppDir` bundles are now recognized by Filer, Menu, and the `launch` command
 * Touchpad continues to work smoothly after ACPI S3 sleep
+* Clicking on the Trash in the Dock works
+
+Infrastructure
+* The ISO build system can now use private packages, such as to provide a workaround for the broken Intel graphics driver in FreeBSD 12.2, thanks __@crees__
+* It is now possible to [translate](https://hosted.weblate.org/projects/hellosystem/) helloSystem components into different languages, thanks __weblate.org__ (pending verification)
 
 Known regressions
 * Releasing the mouse over a menu does not work, https://github.com/helloSystem/ISO/issues/10
