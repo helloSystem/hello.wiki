@@ -19,6 +19,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Audio __Volume__ can now be set from the global menu bar (right-click to change the audio device for newly started applications)
 * Closing the notebook lid triggers __ACPI S3 sleep__ by default
 * The __Create Live Media__ utility now only shows release versions by default
+* Clicking on the Trash in the Dock works
 
 Infrastructure
 * The ISO build system can now use private packages, such as to provide a workaround for the broken Intel graphics driver in FreeBSD 12.2, thanks __@crees__
