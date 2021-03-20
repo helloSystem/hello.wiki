@@ -1,4 +1,6 @@
-This is a work-in progress description of which components could be used to put together the hello system.
+This is a work-in progress description of which components could be used to put together helloSystem.
+
+Note: This page reflects brainstorming of potential components for helloSystem. The components that have been decided on are marked with  :arrow_right:.
 
 ## Core OS
 
