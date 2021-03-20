@@ -8,7 +8,7 @@ This is a work-in progress description of which components could be used to put 
 ## GUI toolkit
 
 * Qt 5 - Most cross-platform applications are written in it. Unlike Gtk, it is also not tied to many of the unwelcome technologies. 
-* lthemeengine - `export QT_QPA_PLATFORMTHEME=lthemeengine` to be able to get OK/Cancel buttons in the preferred order and to set custom colors for the Qt theme. **Possible alternatives:** Kvantum (allows themes to be made using SVG) :arrow_right: Qt5 was chosen, with PyQt5 for small applications and utilities so that the source code can directly be edited
+* [QtPlugin](https://github.com/helloSystem/QtPlugin/) - A custom Qt plugin that makes the global menu work and allows us to set our own theme, which largely just applies a user-editable QSS style sheet
 
 ## Desktop environment
 
