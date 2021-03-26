@@ -20,6 +20,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Closing the notebook lid triggers __ACPI S3 sleep__ by default
 * The __Create Live Media__ utility now only shows release versions by default
 * Context menu in Filer for opening text files and folders as root
+* Context menu for ejecting volumes
 
 Bugfixes
 * Fix Turkish name of "Turkish", thanks __@bitigchi__, fix Japanese name of "Japanese", thanks __@jatin-cbs__
