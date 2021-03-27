@@ -10,6 +10,9 @@ Experimental and release builds of the Live ISO are available at https://github.
 * __QHexEdit__ application by __@Simsys__ comes preinstalled in `/Applications/Developer`
 * Updated `initgfx`, more GPUs such as the AMD Radeon HD 6630M/6650M/6750M/7670M/7690M (Whistler/Turks) family GPUs found in 2011 Macs might now be supported (pending verification), thanks __@mrclksr__ and __@crees__
 * Inital __spatial mode__ option for Filer (each folder opens in its own window), thanks __@moochris__
+* "Go to..." menu in Filer, Command+Shift+G
+* Go up to parent folder in Filer using Command+Up
+* Get Info in Filer using Command+I
 * Filer brings already-open windows to the front rather than opening multiple windows for the same folder, thanks __@moochris__
 * __Android File Transfer (MTP)__ utility
 * __Windowshading__: Double-click title bar to hide all but the title bar, thanks __Bruce Tognazzini__ for [popularizing](https://www.asktog.com/columns/060MonsterMac.html) the idea
