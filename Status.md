@@ -42,6 +42,7 @@ Bugfixes
 * Touchpad continues to work smoothly after ACPI S3 sleep
 * Clicking on the Trash in the Dock works
 * Terminal can now handle drag-and-drop of paths with spaces in them
+* FAT media (MS-DOS volumes) are now accessible and files on them can be executed by everyone
 
 Infrastructure
 * The ISO build system can now use private packages, such as to provide a workaround for the broken Intel graphics driver in FreeBSD 12.2, thanks __@crees__
