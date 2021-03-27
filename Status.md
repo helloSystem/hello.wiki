@@ -34,7 +34,7 @@ Bugfixes
 * Autostart is now working
 * Startup Disk size is now correctly shown in the About This Computer dialog, thanks __@LouiIPSW__
 * `.app` bundles within mounted archives are now recognized in Filer
-* `sudo su` works now, thanks __@crees__
+* `sudo su` [works](https://github.com/helloSystem/ISO/pull/176/files) now, thanks __@crees__
 * Symlinked `.app` and `.AppDir` bundles are now recognized by Filer, Menu, and the `launch` command
 * Touchpad continues to work smoothly after ACPI S3 sleep
 * Clicking on the Trash in the Dock works
