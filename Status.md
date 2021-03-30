@@ -27,6 +27,8 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Context menu for ejecting volumes
 * Filer now shows __volumes on the desktop__, thanks __@moochris__
 * Filer now shows the correct names for volumes ("volume labels")
+* Adjusted icon grid size in Filer
+* Filer now shows volumes first in the sidebar
 
 Bugfixes
 * Fix Turkish name of "Turkish", thanks __@bitigchi__, fix Japanese name of "Japanese", thanks __@jatin-cbs__
@@ -45,6 +47,7 @@ Bugfixes
 * Clicking on the Trash in the Dock works
 * Terminal can now handle drag-and-drop of paths with spaces in them
 * FAT media (MS-DOS volumes) are now accessible and files on them can be executed by everyone
+* Filer now shows filename extensions for files with long names
 
 Infrastructure
 * The ISO build system can now use private packages, such as to provide a workaround for the broken Intel graphics driver in FreeBSD 12.2, thanks __@crees__
