@@ -26,6 +26,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Context menu in Filer for opening text files and folders as root
 * Context menu for ejecting volumes
 * Filer now shows __volumes on the desktop__, thanks __@moochris__
+* Filer now shows the correct names for volumes ("volume labels")
 
 Bugfixes
 * Fix Turkish name of "Turkish", thanks __@bitigchi__, fix Japanese name of "Japanese", thanks __@jatin-cbs__
