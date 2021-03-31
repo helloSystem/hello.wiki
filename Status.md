@@ -51,6 +51,7 @@ Bugfixes
 * The _Logs_ utility now also shows `/var/log/messages` (also known as dmesg output), thanks __@grahamperrin__
 
 Infrastructure
+* The download size of the ISO has been significantly decreased
 * The ISO build system can now use private packages, such as to provide a workaround for the broken Intel graphics driver in FreeBSD 12.2, thanks __@crees__
 * It is now possible to [translate](https://hosted.weblate.org/projects/hellosystem/) helloSystem components into different languages, thanks __weblate.org__ (pending verification)
 
