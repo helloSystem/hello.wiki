@@ -49,6 +49,7 @@ Bugfixes
 * FAT media (MS-DOS volumes) are now accessible and files on them can be executed by everyone
 * Filer now shows filename extensions for files with long names
 * The _Logs_ utility now also shows `/var/log/messages` (also known as dmesg output), thanks __@grahamperrin__
+* Fix wrong font sizes, especially in virtual machines
 
 Infrastructure
 * The download size of the ISO has been significantly decreased
