@@ -57,7 +57,10 @@ Infrastructure
 * It is now possible to [translate](https://hosted.weblate.org/projects/hellosystem/) helloSystem components into different languages, thanks __weblate.org__ (pending verification)
 
 Known regressions
-* Releasing the mouse over a menu does not work, https://github.com/helloSystem/ISO/issues/10
+* 12.1 based builds: Releasing the mouse over a menu does not work, https://github.com/helloSystem/ISO/issues/10
+
+Showstoppers
+* 12.1 based builds: Installation to disk does not work, https://github.com/helloSystem/ISO/issues/200
 
 ## 0.4.0
 
