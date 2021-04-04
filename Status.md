@@ -50,7 +50,6 @@ Bugfixes
 * Filer now shows filename extensions for files with long names
 * The _Logs_ utility now also shows `/var/log/messages` (also known as dmesg output), thanks __@grahamperrin__
 * Fix wrong font sizes, especially in virtual machines
-* Filer now respects the system stylesheet
 
 Infrastructure
 * The download size of the ISO has been significantly decreased
