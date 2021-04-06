@@ -56,11 +56,12 @@ Infrastructure
 * The ISO build system can now use private packages, such as to provide a workaround for the broken Intel graphics driver in FreeBSD 12.2, thanks __@crees__
 * It is now possible to [translate](https://hosted.weblate.org/projects/hellosystem/) helloSystem components into different languages, thanks __weblate.org__ (pending verification)
 
-Known regressions
-* 12.1 based builds: Releasing the mouse over a menu does not work, https://github.com/helloSystem/ISO/issues/10
-
-Showstoppers
-* 12.1 based builds: Installation to disk does not work, https://github.com/helloSystem/ISO/issues/200
+Known issues
+* We currrently need to use `quarterly` rather than `release_X` packages because
+  * On 12.2 installation fails with `release_2` packages
+  * On 12.2 releasing the mouse over a menu does not work `release_2` packages
+  * `appmenu-gtk-module` is not available in `release_2` packages and installation from GH Releases can fail with SSH Authentication Error
+* Using `quarterly` packages is not ideal because unlike the name suggests, they can change and even disappear throughout the quarter, preventing builds from succeeding. As soon as `release_3` packages are available, we should switch to those
 
 ## 0.4.0
 
