@@ -51,11 +51,14 @@ Bugfixes
 * Filer now shows filename extensions for files with long names
 * The _Logs_ utility now also shows `/var/log/messages` (also known as dmesg output), thanks __@grahamperrin__
 * Fix wrong font sizes, especially in virtual machines
+* The global menu now respects the vertical size of menu items as set by the Qt theme
 
 Infrastructure
 * The download size of the ISO has been significantly decreased
 * The ISO build system can now use private packages, such as to provide a workaround for the broken Intel graphics driver in FreeBSD 12.2, thanks __@crees__
 * It is now possible to [translate](https://hosted.weblate.org/projects/hellosystem/) helloSystem components into different languages, thanks __weblate.org__ (pending verification)
+* All helloDesktop core components build on Linux now (although not all functionality may be present on that platform)
+* helloDesktop can now be used with KWin instead of Openbox (although the user needs to set this up manually for now)
 
 Known issues
 * We currrently need to use `quarterly` rather than `release_X` packages because
@@ -63,6 +66,10 @@ Known issues
   * On 12.2 releasing the mouse over a menu does not work `release_2` packages
   * `appmenu-gtk-module` is not available in `release_2` packages and installation from GH Releases can fail with SSH Authentication Error
 * Using `quarterly` packages is not ideal because unlike the name suggests, they can change and even disappear throughout the quarter, preventing builds from succeeding. As soon as `release_3` packages are available, we should switch to those
+
+Showstoppers
+* Installation to hard disk is broken https://github.com/helloSystem/ISO/issues/200
+* Cannot type into global menu search box https://github.com/helloSystem/Menu/issues/65
 
 ## 0.4.0
 
