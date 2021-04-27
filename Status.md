@@ -30,6 +30,8 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Adjusted icon grid size in Filer
 * Filer now shows volumes first in the sidebar
 * Menus are now available if only the desktop is showing and no Filer windows are open, thanks __@moochris__
+* Theme has been slightly improved. Further improvements welcome!
+* Filer now shows alternating row colors in detail view
 
 Bugfixes
 * Fix Turkish name of "Turkish", thanks __@bitigchi__, fix Japanese name of "Japanese", thanks __@jatin-cbs__
