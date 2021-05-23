@@ -32,6 +32,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Menus are now available if only the desktop is showing and no Filer windows are open, thanks __@moochris__
 * Theme has been slightly improved. Further improvements welcome!
 * Filer now shows alternating row colors in detail view
+* Added `open` command
 
 Bugfixes
 * Fix Turkish name of "Turkish", thanks __@bitigchi__, fix Japanese name of "Japanese", thanks __@jatin-cbs__
