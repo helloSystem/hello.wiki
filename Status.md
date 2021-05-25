@@ -71,8 +71,7 @@ Known issues
 * Using `quarterly` packages is not ideal because unlike the name suggests, they can change and even disappear throughout the quarter, preventing builds from succeeding. As soon as `release_3` packages are available, we should switch to those
 
 Showstoppers
-* Installation to hard disk is broken https://github.com/helloSystem/ISO/issues/200
-* Cannot type into global menu search box https://github.com/helloSystem/Menu/issues/65
+* Installation to USB devices is broken https://github.com/helloSystem/ISO/issues/200
 
 ## 0.4.0
 
