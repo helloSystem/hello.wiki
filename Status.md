@@ -5,6 +5,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 ## Experimental 0.5.x
 
 * This release is based on __FreeBSD 12.2__
+* The download size of the ISO has been significantly decreased
 * The System menu is now updated automatically (e.g., when (sub)folders or applications are added, moved, or deleted), thanks __@PreyK__
 * Variants of keyboard layouts can now be selected in the __Keyboard__ preferences application, feature request by __@nonetrix__
 * __QHexEdit__ application by __@Simsys__ comes preinstalled in `/Applications/Developer`
@@ -57,7 +58,6 @@ Bugfixes
 * The global menu now respects the vertical size of menu items as set by the Qt theme
 
 Infrastructure
-* The download size of the ISO has been significantly decreased
 * The ISO build system can now use private packages, such as to provide a workaround for the broken Intel graphics driver in FreeBSD 12.2, thanks __@crees__
 * It is now possible to [translate](https://hosted.weblate.org/projects/hellosystem/) helloSystem components into different languages, thanks __weblate.org__ (pending verification)
 * All helloDesktop core components build on Linux now (although not all functionality may be present on that platform)
