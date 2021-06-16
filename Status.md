@@ -28,7 +28,7 @@ Known issues
 * The ISO size is too large (any help appreciated)
   * Many Plasma desktop specific dependencies of the KWin window manager
 
-## 0.5.x
+## 0.5.0
 
 * This release is based on __FreeBSD 12.2__
 * The download size of the ISO has been significantly decreased
