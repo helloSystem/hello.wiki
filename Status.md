@@ -5,16 +5,15 @@ Experimental and release builds of the Live ISO are available at https://github.
 ## Experimental 0.6.x
 
 * Windows snap to certain sizes when dragged to the edge of the screen, similar to "Aero Snap"
-* Resizable windows (at all edges)
+* Windows are now resizable at all edges
 * Resize icon in the bottom right
-* Properly centered titles
+* Properly centered window titles
 * Drop shadow rendering that does not appear before the rest of the window
 * Animations on window resize
 * Animation when minimizing and un-minimizing windows
 * Animated overview of all open windows by moving the mouse in the upper-left corner
-* Stacked initial window placement `Cascade` = staircase-by-title
-* ...while respecting centered Application splash screens
-* Rounded corners at the top and sharp corners at the bottom (as we want)
+* Stacked initial window placement `Cascade` = staircase-by-title (while respecting centered Application splash screens)
+* Rounded corners at the top and sharp corners at the bottom
 * Rounded corners at the top disappear if windows are maximized or snapped to the top
 
 Bugfixes
