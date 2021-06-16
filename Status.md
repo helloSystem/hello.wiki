@@ -9,7 +9,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Resize icon in the bottom right
 * Properly centered titles
 * Drop shadow rendering that does not appear before the rest of the window
-* Nice animations on window resize
+* Animations on window resize
 * "Magic lamp" effect when minimizing and un-minimizing windows
 * "Exposé" overview of all open windows by moving the mouse in the upper-left corner
 * Stacked initial window placement `Cascade` = staircase-by-title
