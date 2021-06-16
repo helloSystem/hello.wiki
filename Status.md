@@ -4,6 +4,32 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ## Experimental 0.5.x
 
+* Windows snap to certain sizes when dragged to the edge of the screen, similar to "Aero Snap"
+* Resizable windows (at all edges)
+* Resize icon in the bottom right
+* Properly centered titles
+* Qt theming
+* Drop shadow rendering that does not appear before the rest of the window
+* Nice animations on window resize
+* "Magic lamp" effect when minimizing and un-minimizing windows
+* "Exposé" overview of all open windows by moving the mouse in the upper-left corner
+* Stacked initial window placement `Cascade` = staircase-by-title
+* ...while respecting centered Application splash screens
+* Rounded corners at the top and sharp corners at the bottom (as we want)
+* Rounded corners at the top disappear if windows are maximized or snapped to the top
+
+Bugfixes
+* Applications in `.app` bundles that have paths with whitespaces can now be pinned to the Dock
+
+Infrastructure
+* Switched from Openbox to the KWin window manager
+
+Known issues
+* The ISO size is too large (any help appreciated)
+  * Many Plasma desktop specific dependencies of the KWin window manager
+
+## 0.5.x
+
 * This release is based on __FreeBSD 12.2__
 * The download size of the ISO has been significantly decreased
 * The System menu is now updated automatically (e.g., when (sub)folders or applications are added, moved, or deleted), thanks __@PreyK__
