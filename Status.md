@@ -28,6 +28,9 @@ Known issues
 * The ISO size is too large (any help appreciated)
   * Many Plasma desktop specific dependencies of the KWin window manager
 
+Showstoppers
+* Alt-Tab does not work yet on the ISO
+
 ## 0.5.0
 
 * This release is based on __FreeBSD 12.2__
