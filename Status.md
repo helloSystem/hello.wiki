@@ -31,6 +31,8 @@ Known issues
 
 Showstoppers
 * Alt-Tab does not work yet on the ISO
+* Windowshading  does not work yet
+* First thin-installed application installation crashes the GUI
 
 ## 0.5.0
 
