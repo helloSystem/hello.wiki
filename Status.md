@@ -15,6 +15,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Stacked initial window placement `Cascade` = staircase-by-title (while respecting centered Application splash screens)
 * Rounded corners at the top and sharp corners at the bottom
 * Rounded corners at the top disappear if windows are maximized or snapped to the top
+* Tuned kernel configuration for [optimized sound](https://meka.rs/blog/2017/01/25/sing-beastie-sing/), thanks __@mekanix__
 
 Bugfixes
 * Applications in `.app` bundles that have paths with whitespaces can now be pinned to the Dock
