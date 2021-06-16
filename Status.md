@@ -2,7 +2,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 # Changelog
 
-## Experimental 0.5.x
+## Experimental 0.6.x
 
 * Windows snap to certain sizes when dragged to the edge of the screen, similar to "Aero Snap"
 * Resizable windows (at all edges)
