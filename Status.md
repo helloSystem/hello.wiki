@@ -8,7 +8,6 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Resizable windows (at all edges)
 * Resize icon in the bottom right
 * Properly centered titles
-* Qt theming
 * Drop shadow rendering that does not appear before the rest of the window
 * Nice animations on window resize
 * "Magic lamp" effect when minimizing and un-minimizing windows
