@@ -10,8 +10,8 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Properly centered titles
 * Drop shadow rendering that does not appear before the rest of the window
 * Animations on window resize
-* "Magic lamp" effect when minimizing and un-minimizing windows
-* "Exposé" overview of all open windows by moving the mouse in the upper-left corner
+* Animation when minimizing and un-minimizing windows
+* Animated overview of all open windows by moving the mouse in the upper-left corner
 * Stacked initial window placement `Cascade` = staircase-by-title
 * ...while respecting centered Application splash screens
 * Rounded corners at the top and sharp corners at the bottom (as we want)
