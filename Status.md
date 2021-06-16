@@ -27,6 +27,7 @@ Infrastructure
 Known issues
 * The ISO size is too large (any help appreciated)
   * Many Plasma desktop specific dependencies of the KWin window manager
+* We are currently using `latest` rather than `quarterly` packages in the hope that KWin dependencies will be fewer there
 
 Showstoppers
 * Alt-Tab does not work yet on the ISO
