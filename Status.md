@@ -17,6 +17,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Rounded corners at the top disappear if windows are maximized or snapped to the top
 * Tuned kernel configuration for [optimized sound](https://meka.rs/blog/2017/01/25/sing-beastie-sing/), thanks __@mekanix__
 * `open` command now supports `-e` to open files in the FeatherPad text editor. This is useful, e.g., when editing scripts
+* Hover over a window title with the mouse that was collapsed with Windowshading to temporarily unshade it
 
 Bugfixes
 * Applications in `.app` bundles that have paths with whitespaces can now be pinned to the Dock
@@ -31,7 +32,6 @@ Known issues
 
 Showstoppers
 * Alt-Tab does not work yet on the ISO
-* Windowshading  does not work yet
 * First thin-installed application installation crashes the GUI
 
 ## 0.5.0
