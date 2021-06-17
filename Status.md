@@ -16,6 +16,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Rounded corners at the top and sharp corners at the bottom
 * Rounded corners at the top disappear if windows are maximized or snapped to the top
 * Tuned kernel configuration for [optimized sound](https://meka.rs/blog/2017/01/25/sing-beastie-sing/), thanks __@mekanix__
+* `open` command now supports `-e` to open files in the FeatherPad text editor. This is useful, e.g., when editing scripts
 
 Bugfixes
 * Applications in `.app` bundles that have paths with whitespaces can now be pinned to the Dock
