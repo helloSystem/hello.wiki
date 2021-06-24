@@ -27,7 +27,7 @@ Infrastructure
 * Switched from Openbox to the KWin window manager
 
 Known issues
-* Windows do not snap to certain sizes when dragged to the edge of the screen, similar to "Aero Snap" (likely an issue with the `KWin.app` application bundle)
+* Windows do not snap to certain sizes when dragged to the edge of the screen, similar to "Aero Snap" (likely an issue with the `KWin.app` application bundle that contains stubs for many unwanted dependency libraries)
 * The ISO size is too large (any help appreciated)
   * Many Plasma desktop specific dependencies of the KWin window manager
 * We are currently using `latest` rather than `quarterly` packages in the hope that KWin dependencies will be fewer there
