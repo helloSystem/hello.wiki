@@ -4,7 +4,6 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ## Experimental 0.6.x
 
-* Windows snap to certain sizes when dragged to the edge of the screen, similar to "Aero Snap"
 * Windows are now resizable at all edges
 * Resize icon in the bottom right
 * Properly centered window titles
@@ -18,6 +17,8 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Tuned kernel configuration for [optimized sound](https://meka.rs/blog/2017/01/25/sing-beastie-sing/), thanks __@mekanix__
 * `open` command now supports `-e` to open files in the FeatherPad text editor. This is useful, e.g., when editing scripts
 * Hover over a window title with the mouse that was collapsed with Windowshading to temporarily unshade it
+* "Open" command in File menu; __Command-O__ and __Command-ArrowDown__ to open files and folders in Filer
+* __Command-Backspace__ to put files and folders into the Trash
 
 Bugfixes
 * Applications in `.app` bundles that have paths with whitespaces can now be pinned to the Dock
@@ -26,6 +27,7 @@ Infrastructure
 * Switched from Openbox to the KWin window manager
 
 Known issues
+* Windows do not snap to certain sizes when dragged to the edge of the screen, similar to "Aero Snap" (likely an issue with the `KWin.app` application bundle)
 * The ISO size is too large (any help appreciated)
   * Many Plasma desktop specific dependencies of the KWin window manager
 * We are currently using `latest` rather than `quarterly` packages in the hope that KWin dependencies will be fewer there
