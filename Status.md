@@ -22,6 +22,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 Bugfixes
 * Applications in `.app` bundles that have paths with whitespaces can now be pinned to the Dock
+* `launch Filer --set-wallpaper /some.jpg` no longer garbles icons
 
 Infrastructure
 * Switched from Openbox to the KWin window manager
