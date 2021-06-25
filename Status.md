@@ -19,6 +19,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Hover over a window title with the mouse that was collapsed with Windowshading to temporarily unshade it
 * "Open" command in File menu; __Command-O__ and __Command-ArrowDown__ to open files and folders in Filer
 * __Command-Backspace__ to put files and folders into the Trash
+* Simplified user interface for Desktop Settings; changes are now applied immediately
 
 Bugfixes
 * Applications in `.app` bundles that have paths with whitespaces can now be pinned to the Dock
