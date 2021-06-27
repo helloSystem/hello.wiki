@@ -20,6 +20,8 @@ Experimental and release builds of the Live ISO are available at https://github.
 * "Open" command in File menu; __Command-O__ and __Command-ArrowDown__ to open files and folders in Filer
 * __Command-Backspace__ to put files and folders into the Trash
 * Simplified user interface for Desktop Settings; changes are now applied immediately
+* Graphical overhaul of Filer: Fewer unneeded pixels on the screen
+* Removed "Thumbnail View" from Filer
 
 Bugfixes
 * Applications in `.app` bundles that have paths with whitespaces can now be pinned to the Dock
