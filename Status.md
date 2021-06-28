@@ -25,6 +25,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Desktop: The wallpaper now can be set to "Transparent"
 * Filer: The `--desktop` option has been deprecated (to restart Filer, press Command+Ctrl+Esc, click on the desktop or a Filer window, and simply launch Filer again, e.g., from the Dock)
 * Filer: The file operation dialog (e.g., for copying) has been simplified
+* Filer: Add __Duplicate__ menu item
 
 Bugfixes
 * Applications in `.app` bundles that have paths with whitespaces can now be pinned to the Dock
