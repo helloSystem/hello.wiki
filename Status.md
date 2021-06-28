@@ -20,13 +20,19 @@ Experimental and release builds of the Live ISO are available at https://github.
 * "Open" command in File menu; __Command-O__ and __Command-ArrowDown__ to open files and folders in Filer
 * __Command-Backspace__ to put files and folders into the Trash
 * Simplified user interface for Desktop Settings; changes are now applied immediately
-* Graphical overhaul of Filer: Fewer unneeded pixels on the screen
-* Removed "Thumbnail View" from Filer
+* Filer: Windows have been simplified, fewer unneeded pixels on the screen
+* Filer: "Thumbnail View" has been removed
+* Desktop: The wallpaper now can be set to "Transparent"
+* Filer: The `--desktop` option has been deprecated (to restart Filer, press Command+Ctrl+Esc, click on the desktop or a Filer window, and simply launch Filer again, e.g., from the Dock)
+* Filer: The file operation dialog (e.g., for copying) has been simplified
 
 Bugfixes
 * Applications in `.app` bundles that have paths with whitespaces can now be pinned to the Dock
 * `launch Filer --set-wallpaper /some.jpg` no longer garbles icons
 * Certain Filer menu items are now disabled when no files or folders have been selected
+* Filer: Do not attempt to copy or move items in the filesystem if source and destination paths are identical
+* Filer: Fix "Ambiguous shortcut overload" errors, make shortcuts work properly
+* Filer: Make file operation progress dialog appear only after any question/error dialogs
 
 Infrastructure
 * Switched from Openbox to the KWin window manager
