@@ -26,6 +26,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Filer: The `--desktop` option has been deprecated (to restart Filer, press Command+Ctrl+Esc, click on the desktop or a Filer window, and simply launch Filer again, e.g., from the Dock)
 * Filer: The file operation dialog (e.g., for copying) has been simplified
 * Filer: __Duplicate__ menu item, __Command-D__
+* Filer: Command+Shift+Backspace for deleting immediately (without using Trash)
 
 Bugfixes
 * Applications in `.app` bundles that have paths with whitespaces can now be pinned to the Dock
