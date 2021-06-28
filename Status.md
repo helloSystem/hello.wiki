@@ -35,6 +35,10 @@ Bugfixes
 * Filer: Do not attempt to copy or move items in the filesystem if source and destination paths are identical
 * Filer: Fix "Ambiguous shortcut overload" errors, make shortcuts work properly
 * Filer: Make file operation progress dialog appear only after any question/error dialogs
+* Filer: "Move to Trash" is now correctly labeled in the menu
+
+To be verified
+* Non-networked HP printers should now work out of the box thanks to the `hplip` package
 
 Infrastructure
 * Switched from Openbox to the KWin window manager
