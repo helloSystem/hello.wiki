@@ -27,7 +27,9 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Filer: The file operation dialog (e.g., for copying) has been simplified
 * Filer: __Duplicate__ menu item, __Command-D__
 * Filer: Command+Shift+Backspace for deleting immediately (without using Trash)
-* Filer: An __Empty Trash__ menu item was added to the Edit menu
+* Filer: An __Empty Trash__ menu item was added to the Edit menu and to the context menu of the Trash icon on the Desktop
+* Desktop: The wallpaper is now shown earlier (before constructing the icons on the Desktop)
+* Filer: Simplified "Get Info" dialog
 
 Bugfixes
 * Applications in `.app` bundles that have paths with whitespaces can now be pinned to the Dock
@@ -37,6 +39,7 @@ Bugfixes
 * Filer: Fix "Ambiguous shortcut overload" errors, make shortcuts work properly
 * Filer: Make file operation progress dialog appear only after any question/error dialogs
 * Filer: "Move to Trash" is now correctly labeled in the menu
+* Filer: The Trash icon on the Desktop no longer has a "Move to Trash" context menu item
 
 To be verified
 * Non-networked HP printers should now work out of the box thanks to the `hplip` package
