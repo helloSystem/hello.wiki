@@ -30,6 +30,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Filer: An __Empty Trash__ menu item was added to the Edit menu and to the context menu of the Trash icon on the Desktop
 * Desktop: The wallpaper is now shown earlier (before constructing the icons on the Desktop)
 * Filer: Simplified "Get Info" dialog
+* Developer Preview: New __Battery__ applet for the Menu to show the battery fill level, thanks __@linuxkettle__
 
 Bugfixes
 * Applications in `.app` bundles that have paths with whitespaces can now be pinned to the Dock
