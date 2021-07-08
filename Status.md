@@ -55,6 +55,7 @@ Known issues
 * We are currently using `latest` rather than `quarterly` packages in the hope that KWin dependencies will be fewer there
 
 Showstoppers
+* Search does not work with KWin.app
 * Alt-Tab does not work yet on the ISO
 * First thin-installed application installation crashes the GUI
 
