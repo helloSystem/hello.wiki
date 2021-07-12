@@ -41,6 +41,7 @@ Bugfixes
 * Filer: Make file operation progress dialog appear only after any question/error dialogs
 * Filer: "Move to Trash" is now correctly labeled in the menu
 * Filer: The Trash icon on the Desktop no longer has a "Move to Trash" context menu item
+* Developer Preview: __Network__ can now connect to encrypted and open wireless networks, thanks __@linuxkettle__ and __@jsm222__
 
 To be verified
 * Non-networked HP printers should now work out of the box thanks to the `hplip` package
