@@ -1,6 +1,4 @@
-We are not building a "Linux distribution". In fact, we are building the opposite of a "Linux distribution". We are building minimalistic end-user appliances (embedded systems for the desktop, possibly for media consumption devices and other form factors) that happen to use a Linux kernel as its hardware abstraction layer, but otherwise has not much in common with a "Linux distribution".
-
-In fact, we may even want to use another kernel such as FreeBSD. Which is not only a kernel but a complete operating system - big difference!
+We are not building a "Linux distribution". In fact, we are building the opposite of a "Linux distribution". We are building minimalistic end-user appliances (embedded systems for the desktop, possibly for media consumption devices and other form factors). In fact, we may even want to use another kernel such as FreeBSD. Which is not only a kernel but a complete operating system - big difference!
 
 Some technologies are wanted in this project because they make life easy and elegant. 
 
