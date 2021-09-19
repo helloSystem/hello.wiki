@@ -124,6 +124,7 @@ Infrastructure
 * It is now possible to [translate](https://hosted.weblate.org/projects/hellosystem/) helloSystem components into different languages, thanks __weblate.org__ (pending verification)
 * All helloDesktop core components build on Linux now (although not all functionality may be present on that platform)
 * helloDesktop can now be used with KWin instead of Openbox (although the user needs to set this up manually for now)
+* Filer now implements the `org.freedesktop.FileManager1` D-Bus API which allows applications to highlight files in the file manager, thanks __@mszoek__
 
 Known issues
 * Installation to removable devices is currently disabled due to https://github.com/helloSystem/ISO/issues/200
