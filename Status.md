@@ -5,6 +5,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 ## Experimental 0.6.x
 
 * Windows are now resizable at all edges
+* Windows snap to certain sizes when dragged to the edge of the screen, similar to "Aero Snap"
 * Resize icon in the bottom right
 * Properly centered window titles
 * Drop shadow rendering that does not appear before the rest of the window
@@ -48,17 +49,16 @@ To be verified
 
 Infrastructure
 * Switched from Openbox to the KWin window manager
+* Experimental helloDesktop ports and packages for FreeBSD are available for testing
+  * amd64: https://wiki.freebsd.org/helloDesktop (thanks __jsm222__)
+  * aarch64: xxxxxxxxxxxxxxxxxxxxxxxx (thanks __s199pwa1k9r__)
 
 Known issues
-* Windows do not snap to certain sizes when dragged to the edge of the screen, similar to "Aero Snap" (likely an issue with the `KWin.app` application bundle that contains stubs for excessive library dependencies)
 * The ISO size is too large (any help appreciated)
   * Many Plasma desktop specific dependencies of the KWin window manager
-* We are currently using `latest` rather than `quarterly` packages in the hope that KWin dependencies will be fewer there
-
-Showstoppers
-* Search does not work with KWin.app
-* Alt-Tab does not work yet on the ISO
-* First thin-installed application installation crashes the GUI
+* We are currently using `latest` rather than `quarterly` packages in the hope that KWin dependencies will be fewer there (to be revisited)
+* Alt-Tab does not work yet on the ISO (to be retested - an asset missing from KWin.app?)
+* First thin-installed application installation crashes the GUI (to be retested)
 
 ## 0.5.0
 
