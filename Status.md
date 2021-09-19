@@ -49,13 +49,17 @@ To be verified
 
 Infrastructure
 * Switched from Openbox to the KWin window manager
+* Crudely worked around many Plasma desktop specific dependencies of the KWin window manager
+
+Upstreaming efforts
+
+helloDesktop is the desktop environment used in helloSystem. We would like to get it ported to FreeBSD.
+
 * Experimental helloDesktop ports and packages for FreeBSD are available for testing
-  * amd64: https://wiki.freebsd.org/helloDesktop (thanks __jsm222__)
-  * aarch64: xxxxxxxxxxxxxxxxxxxxxxxx (thanks __s199pwa1k9r__)
+  * amd64: https://wiki.freebsd.org/helloDesktop, thanks __jsm222__
+  * aarch64: xxxxxxxxxxxxxxxxxxxxxxxx, thanks __s199pwa1k9r__
 
 Known issues
-* The ISO size is too large (any help appreciated)
-  * Many Plasma desktop specific dependencies of the KWin window manager
 * We are currently using `latest` rather than `quarterly` packages in the hope that KWin dependencies will be fewer there (to be revisited)
 * Alt-Tab does not work yet on the ISO (to be retested - an asset missing from KWin.app?)
 * First thin-installed application installation crashes the GUI (to be retested)
