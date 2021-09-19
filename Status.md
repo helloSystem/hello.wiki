@@ -31,6 +31,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Filer: An __Empty Trash__ menu item was added to the Edit menu and to the context menu of the Trash icon on the Desktop
 * Desktop: The wallpaper is now shown earlier (before constructing the icons on the Desktop)
 * Filer: Simplified "Get Info" dialog
+* Filer: Implements the `org.freedesktop.FileManager1` D-Bus API which allows applications to highlight files in the file manager, thanks __@mszoek__
 * Developer Preview: New __Battery__ applet for the Menu to show the battery fill level, thanks __@linuxkettle__
 
 Bugfixes
@@ -124,7 +125,6 @@ Infrastructure
 * It is now possible to [translate](https://hosted.weblate.org/projects/hellosystem/) helloSystem components into different languages, thanks __weblate.org__ (pending verification)
 * All helloDesktop core components build on Linux now (although not all functionality may be present on that platform)
 * helloDesktop can now be used with KWin instead of Openbox (although the user needs to set this up manually for now)
-* Filer now implements the `org.freedesktop.FileManager1` D-Bus API which allows applications to highlight files in the file manager, thanks __@mszoek__
 
 Known issues
 * Installation to removable devices is currently disabled due to https://github.com/helloSystem/ISO/issues/200
