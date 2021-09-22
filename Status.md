@@ -32,6 +32,8 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Desktop: The wallpaper is now shown earlier (before constructing the icons on the Desktop)
 * Filer: Simplified "Get Info" dialog
 * Filer: Implements the `org.freedesktop.FileManager1` D-Bus API which allows applications to highlight files in the file manager, thanks __@mszoek__
+* Filer: "Show Contents" for [Application Bundles](https://hellosystem.github.io/docs/developer/application-bundles)
+* Filer: Remove tabs to simplify user interface
 * Developer Preview: New __Battery__ applet for the Menu to show the battery fill level, thanks __@linuxkettle__
 
 Bugfixes
