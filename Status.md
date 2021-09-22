@@ -67,6 +67,9 @@ Known issues
 * Alt-Tab does not work yet on the ISO (to be retested - an asset missing from KWin.app?)
 * First thin-installed application installation crashes the GUI (to be retested)
 
+SHOWSTOPPERS
+* https://github.com/helloSystem/Dock/pull/20
+
 ## 0.5.0
 
 * This release is based on __FreeBSD 12.2__
