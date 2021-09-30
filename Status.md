@@ -2,7 +2,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 # Changelog
 
-## Experimental 0.6.x
+## 0.6.0
 
 * Windows are now resizable at all edges
 * Windows snap to certain sizes when dragged to the edge of the screen, similar to "Aero Snap"
@@ -59,13 +59,13 @@ Upstreaming efforts
 helloDesktop is the desktop environment used in helloSystem. We would like to get it ported to FreeBSD.
 
 * Experimental helloDesktop ports and packages for FreeBSD are available for testing
-  * amd64: https://wiki.freebsd.org/helloDesktop, thanks __jsm222__
-  * aarch64: xxxxxxxxxxxxxxxxxxxxxxxx, thanks __s199pwa1k9r__
+  * amd64: [Instructions](https://wiki.freebsd.org/helloDesktop), thanks __jsm222__
+  * aarch64: [Instructions](https://gist.github.com/probonopd/04633ba719dba809fdd6e13e927e8c19), thanks __s199pwa1k9r__
 
 Known issues
-* We are currently using `latest` rather than `quarterly` packages in the hope that KWin dependencies will be fewer there (to be revisited)
-* Alt-Tab does not work yet on the ISO (to be retested - an asset missing from KWin.app?)
-* First thin-installed application installation crashes the GUI (to be retested)
+* We are currently using `latest` rather than `quarterly` packages in the hope that Kf5 dependencies will be fewer there (to be revisited and likely reverted in the future)
+* Mouse cursor is too small when the mouse hovers over KWin window decorations on HiDPI screens
+* Live mode boot slow, needs 4GB+ RAM ([Details](https://github.com/helloSystem/ISO/issues/4))
 
 ## 0.5.0
 
