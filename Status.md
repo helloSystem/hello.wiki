@@ -5,7 +5,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 ## Work toward 0.7.x
 
 * Disks are mounted at mount points relecting their name ("volume label")
-* `sudo diskutil rename` for renaming disks ("volume label")
+* New `sudo diskutil rename` command line tool for renaming disks ("volume label") in an easy way
 
 ## 0.6.0
 
