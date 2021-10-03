@@ -2,6 +2,11 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 # Changelog
 
+## Work toward 0.7.x
+
+* Disks are mounted at mount points relecting their name ("volume label")
+* `sudo diskutil rename` for renaming disks ("volume label")
+
 ## 0.6.0
 
 * Windows are now resizable at all edges
