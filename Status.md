@@ -7,6 +7,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Filer: Disks are mounted at mount points relecting their name ("volume label"), thanks __@vermaden__
 * Filer: Can now rename disks just like it can rename files and folders
 * New `sudo diskutil rename` command line tool for renaming disks ("volume label")
+* The __Sticky Notes__ utility is no longer autostarted by default. Put a symlink of it (or any other application) into `/Applications/Autostart` if you like to autostart it
 
 ## 0.6.0
 
