@@ -4,9 +4,10 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ## Work toward 0.7.x
 
-* Filer: Disks are mounted at mount points reflecting their name ("volume label"), thanks __@vermaden__
-* Filer: Can now rename disks just like it can rename files and folders
-* New `sudo diskutil rename` command line tool for renaming disks ("volume label")
+* Filer: Volumes are mounted at mount points reflecting their name ("volume label"), thanks __@vermaden__
+* Filer: Can now rename volumes just like it can rename files and folders
+* New `sudo diskutil rename` command line tool for renaming volumes ("volume label")
+* Filer: Custom volume icons are now supported using `.VolumeIcon.icns` files (compatible to the Mac)
 * The __Sticky Notes__ utility is no longer autostarted by default. Put a symlink of it (or any other application) into `/Applications/Autostart` if you like to autostart it
 
 ## 0.6.0
