@@ -9,6 +9,17 @@ Experimental and release builds of the Live ISO are available at https://github.
 * New `sudo diskutil rename` command line tool for renaming volumes ("volume label")
 * Filer: Custom volume icons are now supported using `.VolumeIcon.icns` files (compatible to the Mac)
 * The __Sticky Notes__ utility is no longer autostarted by default. Put a symlink of it (or any other application) into `/Applications/Autostart` if you like to autostart it
+* Many applications, settings dialogs and utilities have been translated
+* __Create Live Medium__ can now also write local `.iso` and `.img` files to USB media
+
+Infrastructure
+
+<a href="https://hosted.weblate.org/engage/hellosystem/">
+<img src="https://hosted.weblate.org/widgets/hellosystem/-/287x66-grey.png" alt="Translation status" />
+</a>
+
+* Everyone can [help translate](https://hosted.weblate.org/engage/hellosystem/) helloSystem now thanks to __Hosted Weblate__. An "Automatic suggestions" button suggests automatic translations from multiple translation providers, and from various open source projects. This reduces the work to picking the most appropriate translation in many cases
+* Python-based applications are now localized without the need for compiling `.ts` strings to `.qm` files. This allows strings to be edited locally just as easily as Python source code itself
 
 ## 0.6.0
 
