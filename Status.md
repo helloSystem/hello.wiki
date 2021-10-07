@@ -10,7 +10,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Filer: Custom volume icons are now supported using `.VolumeIcon.icns` files (compatible to the Mac)
 * The __Sticky Notes__ utility is no longer autostarted by default. Put a symlink of it (or any other application) into `/Applications/Autostart` if you like to autostart it
 * Many applications, settings dialogs and utilities have been translated
-* __Create Live Medium__ can now also write local `.iso` and `.img` files to USB media
+* __Create Live Media__ can now also write local `.iso` and `.img` files to USB media
 
 Infrastructure
 
