@@ -234,3 +234,10 @@ We should make the same for software. This would be "progress" for me.
 ## Inspiring videos
 
 * William Lidwell: Becoming Leonardo, How Great Designers Think https://www.youtube.com/watch?v=rdH8Kuku9tA
+
+## Codenames
+
+* hello - Symbolizes the welcoming nature of the system
+* [Lagom](https://en.wikipedia.org/wiki/Lagom) - The word can be variously translated as "in moderation", "in balance", "perfect-simple", and "suitable" (in matter of amounts). Whereas words like sufficient and average suggest some degree of abstinence, scarcity, or failure, lagom carries the connotation of appropriateness, although not necessarily perfection. (A play on "simplicity is the ultimate perfection")
+* [Sosumi](https://en.wikipedia.org/wiki/Sosumi) - the name is obviously Japanese and has nothing to do with computers
+* Clarus, Moof! - the [Dogcow](https://en.wikipedia.org/wiki/Dogcow)
