@@ -13,6 +13,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * The __Sticky Notes__ utility is no longer autostarted by default. Put a symlink of it (or any other application) into `/Applications/Autostart` if you like to autostart it
 * Many applications, settings dialogs and utilities have been translated
 * __Create Live Media__ can now also write local `.iso` and `.img` files to USB media
+* Flash/blink selected menu items
 
 Does not work yet:
 
