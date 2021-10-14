@@ -4,6 +4,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ## Work toward 0.7.x
 
+* Keyboard shortcuts are now shown in menus with their correct graphical representation (command symbol, no more "Ctrl")
 * Filer: Volumes are mounted at mount points reflecting their name ("volume label"), thanks __@vermaden__
 * Filer: Can now rename volumes just like it can rename files and folders
 * New `sudo diskutil rename` command line tool for renaming volumes ("volume label")
@@ -12,6 +13,9 @@ Experimental and release builds of the Live ISO are available at https://github.
 * The __Sticky Notes__ utility is no longer autostarted by default. Put a symlink of it (or any other application) into `/Applications/Autostart` if you like to autostart it
 * Many applications, settings dialogs and utilities have been translated
 * __Create Live Media__ can now also write local `.iso` and `.img` files to USB media
+
+Does not work yet:
+
 * `/etc/os-release` now contains helloSystem-specific entries that allow software to correctly identify the running systen
  
 Infrastructure
