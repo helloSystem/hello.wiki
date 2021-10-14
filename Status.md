@@ -4,7 +4,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ## Work toward 0.7.x
 
-* Keyboard shortcuts are now shown in menus with their correct graphical representation (command symbol, no more "Ctrl")
+* Keyboard shortcuts are now shown in menus with symbols (no more "Ctrl")
 * Filer: Volumes are mounted at mount points reflecting their name ("volume label"), thanks __@vermaden__
 * Filer: Can now rename volumes just like it can rename files and folders
 * New `sudo diskutil rename` command line tool for renaming volumes ("volume label")
