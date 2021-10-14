@@ -14,6 +14,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Many applications, settings dialogs and utilities have been translated
 * __Create Live Media__ can now also write local `.iso` and `.img` files to USB media
 * Flash/blink selected menu items
+* No icons in context menus unless explicitly requested using `action->setIconVisibleInMenu(true)`
 
 Does not work yet:
 
