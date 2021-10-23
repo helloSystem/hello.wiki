@@ -8,6 +8,8 @@ It's no coincidence.
 
 It has to do with the fundamental values and motivations of who made those systems.
 
+Update 23.10.2021: Here we have it in Steve Jobs' [own words](https://pbs.twimg.com/media/FCY34xLXsAICTYS?format=png&name=small).
+
 * Many commercial products are made for a reason - to make money by selling something to someone. Made by businessmen for consumers.
 * Many open source products are made to solve a technical task. Made by engineers for engineers.
 * We want to make polished products that are simple, beautiful, open. Made by designers for "mere mortals".
