@@ -15,6 +15,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * __Create Live Media__ can now also write local `.iso` and `.img` files to USB media
 * Flash/blink selected menu items
 * No icons in context menus unless explicitly requested using `action->setIconVisibleInMenu(true)`
+* Terminal: Command-C and Command-V work like in other applications (press Command-Shift-C for POSIX Ctrl-C)
 
 Does not work yet:
 
