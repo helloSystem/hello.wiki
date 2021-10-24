@@ -18,6 +18,8 @@ We want to start building "Hello" by reminding ourselves what we like, and espec
 
 ---
 
+## Feelings
+
 Here are some keywords that came to my mind when thinking about aspects of today's commercial software interfaces that I am unhappy with:
 
 * annoying
