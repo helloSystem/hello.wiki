@@ -19,6 +19,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 Does not work yet:
 
 * `/etc/os-release` now contains helloSystem-specific entries that allow software to correctly identify the running systen
+* QTerminal shortcuts get garbled if `~/.config/qterminal.org/qterminal.ini` is writable. Workaround: Close QTerminal, run `cp /usr/share/skel/dot.config/qterminal.org/qterminal.ini ~/.config/qterminal.org/qterminal.ini && sudo chown root ~/.config/qterminal.org/qterminal.ini`
  
 Infrastructure
 
@@ -28,6 +29,7 @@ Infrastructure
 
 * Everyone can [help translate](https://hosted.weblate.org/engage/hellosystem/) helloSystem now thanks to __Hosted Weblate__. An "Automatic suggestions" button suggests automatic translations from multiple translation providers, and from various open source projects. This reduces the work to picking the most appropriate translation in many cases
 * Python-based applications are now localized without the need for compiling `.ts` strings to `.qm` files. This allows strings to be edited locally just as easily as Python source code itself
+* Experimental infrastructure is in place to generate application bundles from FreeBSD packages
 
 ## 0.6.0
 
