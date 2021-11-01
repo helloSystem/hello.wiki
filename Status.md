@@ -20,7 +20,6 @@ Experimental and release builds of the Live ISO are available at https://github.
 Does not work yet:
 
 * `/etc/os-release` now contains helloSystem-specific entries that allow software to correctly identify the running systen
-* QTerminal shortcuts get garbled if `~/.config/qterminal.org/qterminal.ini` is writable. Workaround: Close QTerminal, run `cp /usr/share/skel/dot.config/qterminal.org/qterminal.ini ~/.config/qterminal.org/qterminal.ini && sudo chown root ~/.config/qterminal.org/qterminal.ini`
  
 Infrastructure
 
