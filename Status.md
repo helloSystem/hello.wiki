@@ -15,7 +15,9 @@ Experimental and release builds of the Live ISO are available at https://github.
 * __Create Live Media__ can now also write local `.iso` and `.img` files to USB media
 * Flash/blink selected menu items
 * No icons in context menus unless explicitly requested using `action->setIconVisibleInMenu(true)`
-* Terminal: Command-C and Command-V work like in other applications (press Command-Shift-C for POSIX Ctrl-C)
+* Terminal: Command-C and Command-V work like in other applications (press Command-Shift-C or Ctrl-Command-C for POSIX Ctrl-C)
+* Developer Preview: New __Update__ utility that creates a Boot Environment, updates FreeBSD without any questions asked, and updates all packages without any questions asked
+* Filer: Holding down Shift while doing Command-O, Command-Down, Command-Up in Spatial Mode closes the current window
 
 Does not work yet:
 
