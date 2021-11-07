@@ -18,9 +18,17 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Terminal: Command-C and Command-V work like in other applications (press Command-Shift-C or Ctrl-Command-C for POSIX Ctrl-C)
 * Developer Preview: New __Update__ utility that creates a Boot Environment, updates FreeBSD without any questions asked, and updates all packages without any questions asked
 * Filer: Holding down Shift while doing Command-O, Command-Down, Command-Up in Spatial Mode closes the current window
+* Menu: Global Menu support for Chrome and (patched) Firefox, thanks __@jsm222__
+
 
 Does not work yet:
 
+* Entirely new architecure for putting together the live system
+  * Boot time of the live system XXXXX seconds -> XXXXX seconds
+  * No more initial ramdisk, no more chroot or reroot
+  * No more zfs for the live system
+  * Starting graphics card autodetection earlier
+  * Starting the desktop earlier (tbd)
 * `/etc/os-release` now contains helloSystem-specific entries that allow software to correctly identify the running systen
  
 Infrastructure
