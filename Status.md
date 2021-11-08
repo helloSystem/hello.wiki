@@ -18,8 +18,8 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Terminal: Command-C and Command-V work like in other applications (press Command-Shift-C or Ctrl-Command-C for POSIX Ctrl-C)
 * Developer Preview: New __Update__ utility that creates a Boot Environment, updates FreeBSD without any questions asked, and updates all packages without any questions asked
 * Filer: Holding down Shift while doing Command-O, Command-Down, Command-Up in Spatial Mode closes the current window
-* Menu: Global Menu support for Chrome and (patched) Firefox, thanks __@jsm222__
-
+* Menu: Global Menu support for Chromium and (patched) Firefox, thanks __@jsm222__
+* If users install Chromium, it will use system window decorations, thanks __@grahamperrin__
 
 Does not work yet:
 
