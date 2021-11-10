@@ -20,15 +20,16 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Filer: Holding down Shift while doing Command-O, Command-Down, Command-Up in Spatial Mode closes the current window
 * Menu: Global Menu support for Chromium and (patched) Firefox, thanks __@jsm222__
 * If users install Chromium, it will use system window decorations, thanks __@grahamperrin__
+* Entirely new architecure for the live system
+  * Boot time of the live system XXXXX seconds -> XXXXX seconds
+  * No more copying of the entire filesystem to RAM
+  * No more initial ramdisk
+  * Using uzip compressed ufs instead of zfs for the live system
+  * Starting graphics card autodetection earlier in the boot process
+  * Starting the desktop earlier in the boot process
 
 Does not work yet:
 
-* Entirely new architecure for putting together the live system
-  * Boot time of the live system XXXXX seconds -> XXXXX seconds
-  * No more initial ramdisk, no more chroot or reroot
-  * No more zfs for the live system
-  * Starting graphics card autodetection earlier
-  * Starting the desktop earlier (tbd)
 * `/etc/os-release` now contains helloSystem-specific entries that allow software to correctly identify the running systen
  
 Infrastructure
