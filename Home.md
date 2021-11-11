@@ -2,7 +2,7 @@
 
 [![](https://cdn.dribbble.com/users/2735/screenshots/119648/shot_1298549023.png)](https://dribbble.com/shots/119648-Hello-Mac-)
 
-helloSystem was partly inspired by my [six-part series about #LinuxUsability](https://medium.com/@probonopd/make-it-simple-linux-desktop-usability-part-1-5fa0fb369b42). I started developing helloSystem mainly by removing what I don't like about other open source desktops as a switcher coming from the Mac (which is increasingly becoming like iOS, which is not a good thing).
+helloSystem was partly inspired by my [six-part series about #LinuxUsability](https://medium.com/@probonopd/make-it-simple-linux-desktop-usability-part-1-5fa0fb369b42). I started developing helloSystem mainly by removing what I don't like about other open source desktops as a early and longtime Mac user (frustrated with it becoming increasingly locked down like iOS).
 
 ## Objectives
 
