@@ -22,6 +22,7 @@ This repository is currently just a placeholder for this wiki, where ideas are c
 * My six-part series about #LinuxUsability https://medium.com/@probonopd/make-it-simple-linux-desktop-usability-part-1-5fa0fb369b42
 * History of GNOME and Eazel https://en.wikipedia.org/wiki/Eazel
 * Launch Services https://developer.apple.com/documentation/coreservices/launch_services
+* MacOS & iOS Internals 1st edition http://newosxbook.com/1stEdIsFree.html
 
 ## Must watch
 
