@@ -24,12 +24,14 @@ Experimental and release builds of the Live ISO are available at https://github.
   * Boot time of the live system XXXXX seconds -> XXXXX seconds
   * No more copying of the entire filesystem to RAM
   * No more initial ramdisk
-  * Using uzip compressed ufs instead of zfs for the live system
-  * Starting graphics card autodetection earlier in the boot process
-  * Starting the desktop earlier in the boot process
+  * Using uzip compressed ufs filesystem image instead of zfs for the live system
+  * Starting the graphical desktop early in the boot process
+* __Create Live Media__ utility can now write local `*.iso` and `*.img` files
+* __Create Live Media__ now offers __Ventoy__ Live ISOs from its menu
 
 Does not work yet:
 
+* Upgraded to __FreeBSD 13.0-RELEASE__
 * `/etc/os-release` now contains helloSystem-specific entries that allow software to correctly identify the running systen
  
 Infrastructure
