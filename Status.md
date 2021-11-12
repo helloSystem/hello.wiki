@@ -23,11 +23,12 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Entirely new architecure for the live system
   * Boot time of the live system XXXXX seconds -> XXXXX seconds
   * No more copying of the entire filesystem to RAM
-  * No more initial ramdisk
+  * No more initial ramdisk, no more reroot
   * Using uzip compressed ufs filesystem image instead of zfs for the live system
   * Starting the graphical desktop early in the boot process
 * __Create Live Media__ utility can now write local `*.iso` and `*.img` files
 * __Create Live Media__ now offers __Ventoy__ Live ISOs from its menu
+* Improved compatibility with older Nvidia graphics hardware by shipping multiple versions of Nvidia drivers
 
 Does not work yet:
 
