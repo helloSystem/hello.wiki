@@ -31,7 +31,8 @@ Experimental and release builds of the Live ISO are available at https://github.
 * __Create Live Media__ now offers __Ventoy__ Live ISOs from its menu
 * Improved compatibility with older Nvidia graphics hardware by shipping multiple versions of Nvidia drivers
 * Silent boot screen is now more friendly (grey rather than black)
-* If the desktop cannot be loaded within a certain amount of time, a "Failed to start the desktop" message appears, giving useful information for developers
+* If the desktop cannot be loaded within a certain amount of time, a "Failed to start the desktop" message appears, giving useful information, including a link to the [hardware database](https://bsd-hardware.info/?d=helloSystem&view=search)
+* The __exFAT__ filesystem is now supported
 
 Does not work yet:
 
