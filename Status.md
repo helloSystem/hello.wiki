@@ -33,6 +33,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Silent boot screen is now more friendly (grey rather than black)
 * If the desktop cannot be loaded within a certain amount of time, a "Failed to start the desktop" message appears, giving useful information, including a link to the [hardware database](https://bsd-hardware.info/?d=helloSystem&view=search)
 * The __exFAT__ filesystem is now supported
+* There is now an equalizer for sound devices, allowing users to set bass and treble from the __Sound__ preferences application
 
 Does not work yet:
 
