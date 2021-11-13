@@ -4,6 +4,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ## Work toward 0.7.x
 
+* helloSystem 0.7.0 is based on __FreeBSD 13.0-RELEASE__
 * Keyboard shortcuts are now shown in menus with symbols (no more "Ctrl")
 * Filer: Volumes are mounted at mount points reflecting their name ("volume label"), thanks __@vermaden__
 * Filer: Can now rename volumes just like it can rename files and folders
@@ -29,10 +30,10 @@ Experimental and release builds of the Live ISO are available at https://github.
 * __Create Live Media__ utility can now write local `*.iso` and `*.img` files
 * __Create Live Media__ now offers __Ventoy__ Live ISOs from its menu
 * Improved compatibility with older Nvidia graphics hardware by shipping multiple versions of Nvidia drivers
+* Silent boot screen is now more friendly (grey rather than black)
 
 Does not work yet:
 
-* Upgraded to __FreeBSD 13.0-RELEASE__
 * `/etc/os-release` now contains helloSystem-specific entries that allow software to correctly identify the running systen
  
 Infrastructure
