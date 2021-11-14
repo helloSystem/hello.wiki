@@ -34,7 +34,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * If the desktop cannot be loaded within a certain amount of time, a "Failed to start the desktop" message appears, giving useful information, including a link to the [hardware database](https://bsd-hardware.info/?d=helloSystem&view=search)
 * The __exFAT__ filesystem is now supported
 * There is now an equalizer for sound devices, allowing users to set bass and treble from the __Sound__ preferences application
-* __Chromium__, __Firefox__, and __Thunderbird__ are available as browser choices in addition to the default __Falkon__ browser
+* __Chromium__, __Firefox__, and __Thunderbird__ (with global menu support and native window decorations) are available as browser choices in addition to the default __Falkon__ browser
 
 Does not work yet:
 
