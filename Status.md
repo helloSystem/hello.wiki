@@ -36,6 +36,10 @@ Experimental and release builds of the Live ISO are available at https://github.
 * There is now an equalizer for sound devices, allowing users to set bass and treble from the __Sound__ preferences application
 * __Chromium__, __Firefox__, and __Thunderbird__ (with global menu support and native window decorations) are available as browser choices in addition to the default __Falkon__ browser
 
+Bugfixes
+* Minimum system requirements have been lowered from 4 GB to 1 GB (at least 2 GB are recommended) (XXXXXXXXXXX retest!)
+* The __Create Live Media__ utility no longer runs into a timeout when trying to download from GitHub
+
 Does not work yet:
 
 * `/etc/os-release` now contains helloSystem-specific entries that allow software to correctly identify the running systen
