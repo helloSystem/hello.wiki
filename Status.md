@@ -53,7 +53,7 @@ Infrastructure
 * Everyone can [help translate](https://hosted.weblate.org/engage/hellosystem/) helloSystem now thanks to __Hosted Weblate__. An "Automatic suggestions" button suggests automatic translations from multiple translation providers, and from various open source projects. This reduces the work to picking the most appropriate translation in many cases
 * Python-based applications are now localized without the need for compiling `.ts` strings to `.qm` files. This allows strings to be edited locally just as easily as Python source code itself
 * Experimental infrastructure is in place to generate application bundles from FreeBSD packages
-* The new [__Monkey Patch__](https://hellosystem.github.io/docs/developer/monkey-patch) feature allows developers to make changes to all aspects of an existing Live ISO without having to re-create it, dramatically improving the development-test cycle
+* The new [__Monkey Patching__](https://hellosystem.github.io/docs/developer/monkey-patch) facility allows developers to make changes to all aspects of an existing Live ISO without having to re-create it, dramatically improving the development-test cycle
 
 ## 0.6.0
 
