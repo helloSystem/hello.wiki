@@ -34,7 +34,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * The __exFAT__ filesystem is now supported
 * There is now an equalizer for sound devices, allowing users to set bass and treble from the __Sound__ preferences application
 * __Chromium__, __Firefox__, and __Thunderbird__ (with global menu support and native window decorations) are available as browser choices in addition to the default __Falkon__ browser
-* helloSystem is now __Ventoy Compatible__ which means that it can be booted from an ISO file stored alongside other ISO files on disk using [Ventoy](https://github.com/ventoy)
+* helloSystem is now __Ventoy Compatible__ which means that it can be booted from an ISO file stored alongside other ISO files on disk using [Ventoy](https://github.com/ventoy), thanks __@ventoy__
 * __Create Live Media__ now offers to write __Ventoy__ Live ISOs from its menu
 
 Bugfixes
