@@ -29,13 +29,15 @@ Experimental and release builds of the Live ISO are available at https://github.
   * Starting the graphical desktop early in the boot process
 * __Create Live Media__ utility can now write local `*.iso` and `*.img` files
 * Improved compatibility with older Nvidia graphics hardware by shipping multiple versions of Nvidia drivers
-* Silent boot screen is now more friendly (grey rather than black)
+* Friedlier boot experience (gray rather than black, native resolution)
+* No text consoles by default
 * If the desktop cannot be loaded within a certain amount of time, a "Failed to start the desktop" message appears, giving useful information, including a link to the [hardware database](https://bsd-hardware.info/?d=helloSystem&view=search)
 * The __exFAT__ filesystem is now supported
 * There is now an equalizer for sound devices, allowing users to set bass and treble from the __Sound__ preferences application
 * __Chromium__, __Firefox__, and __Thunderbird__ (with global menu support and native window decorations) are available as browser choices in addition to the default __Falkon__ browser
 * helloSystem is now __Ventoy Compatible__ which means that it can be booted from an ISO file stored alongside other ISO files on disk using [Ventoy](https://github.com/ventoy), thanks __@ventoy__
 * __Create Live Media__ now offers to write __Ventoy__ Live ISOs from its menu
+* Disk images can be opened by double-clicking (even with multiple partitions), thanks __@vermaden__
 
 Bugfixes
 * Minimum system requirements have been lowered from 4 GB to 1 GB (at least 2 GB are recommended) (XXXXXXXXXXX retest!)
