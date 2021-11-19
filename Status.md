@@ -38,6 +38,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * helloSystem is now __Ventoy Compatible__ which means that it can be booted from an ISO file stored alongside other ISO files on disk using [Ventoy](https://github.com/ventoy), thanks __@ventoy__
 * __Create Live Media__ now offers to write __Ventoy__ Live ISOs from its menu
 * Disk images can be opened by double-clicking (even with multiple partitions), thanks __@vermaden__
+* System sounds in Filer
 
 Bugfixes
 * Minimum system requirements have been lowered from 4 GB to 1 GB (at least 2 GB are recommended) (XXXXXXXXXXX retest!)
