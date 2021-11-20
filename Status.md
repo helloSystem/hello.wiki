@@ -39,7 +39,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * helloSystem is now __Ventoy Compatible__ which means that it can be booted from an ISO file stored alongside other ISO files on disk using [Ventoy](https://github.com/ventoy), thanks __@ventoy__
 * __Create Live Media__ now offers to write __Ventoy__ Live ISOs from its menu
 * Disk images can be opened by double-clicking (even with multiple partitions), thanks __@vermaden__
-* __System sounds__ in Filer and system-wide alert sounds for message dialog boxes, thanks __larshenrikoern__
+* __System sounds__ in Filer and system-wide alert sounds for message dialog boxes, thanks __larshenrikoern__ for some of the sounds
 * __Firewall__ workstation configuration enabled by default, thanks __RoboNuggie__
 
 Bugfixes
