@@ -22,7 +22,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Menu: Global Menu support for Chromium and (patched) Firefox, thanks __@jsm222__
 * If users install Chromium, it will use system window decorations, thanks __@grahamperrin__
 * Entirely new architecure for the live system
-  * Boot time of the live system XXXXX seconds -> XXXXX seconds
+  * Boot time of the live system has been improved by a factor of 3
   * No more copying of the entire filesystem to RAM
   * No more initial ramdisk, no more reroot
   * Using uzip compressed ufs filesystem image instead of zfs for the live system
