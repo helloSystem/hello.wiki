@@ -42,6 +42,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * __System sounds__ in Filer and system-wide alert sounds for message dialog boxes, thanks __larshenrikoern__ for some of the sounds
 * __Firewall__ workstation configuration enabled by default, thanks __RoboNuggie__
 * New __Burn Optical Disc__ utility (in Developer Preview)
+* The __Remote Assistance__ utility now shows a code in spelling alphabet that can easily be communicated with the person providing assistance over the phone
 
 Bugfixes
 * Minimum system requirements have been lowered from 4 GB to 1 GB (at least 2 GB are recommended) (XXXXXXXXXXX retest!)
