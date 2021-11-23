@@ -62,6 +62,7 @@ Infrastructure
 * Python-based applications are now localized without the need for compiling `.ts` strings to `.qm` files. This allows strings to be edited locally just as easily as Python source code itself
 * Experimental infrastructure is in place to generate application bundles from FreeBSD packages
 * The new [__Monkey Patching__](https://hellosystem.github.io/docs/developer/monkey-patch) facility allows developers to make changes to all aspects of an existing Live ISO without having to re-create it, dramatically improving the development-test cycle
+* __Application bundles__ for software such as Firefox (with uBlock Origin), Thunderbird, Chrome, and others are [available for download](https://github.com/helloSystem/Applications/releases)
 
 ## 0.6.0
 
