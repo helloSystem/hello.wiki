@@ -47,6 +47,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 Bugfixes
 * Minimum system requirements have been lowered from 4 GB to 1 GB (at least 2 GB are recommended) (XXXXXXXXXXX retest!)
 * The __Create Live Media__ utility no longer runs into a timeout when trying to download from GitHub
+* Backlight on Intel GPUs can now be controlled using the `backlight` command, thanks __@evadot__
 
 Does not work yet:
 
