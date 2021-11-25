@@ -23,11 +23,12 @@ Experimental and release builds of the Live ISO are available at https://github.
 * If users install Chromium, it will use system window decorations, thanks __@grahamperrin__
 * Entirely new architecure for the live system
   * Boot time of the live system has been improved by a factor of 3
+  * ISO size has been reduced to under 800 MB (fits a CD-ROM)
   * No more copying of the entire filesystem to RAM
   * No more initial ramdisk, no more reroot
   * Using uzip compressed ufs filesystem image instead of zfs for the live system
   * Starting the graphical desktop early in the boot process
-* __Developer__ files are now a separate download; this reduces the size of the ISO to ~1 GB (1/3 size reduction)
+* __Developer__ files (including compilers, headers, object code files, developer documentation, etc.) are now a separate download
 * __Create Live Media__ utility can now write local `*.iso` and `*.img` files
 * Improved compatibility with older Nvidia graphics hardware by shipping multiple versions of Nvidia drivers
 * Friedlier boot experience (gray rather than black, native resolution)
