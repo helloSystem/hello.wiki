@@ -5,7 +5,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 ## Work toward 0.7.x
 
 * helloSystem 0.7.0 is based on __FreeBSD 13.0-RELEASE__
-* Keyboard shortcuts are now shown in menus with Command key ⌘ symbols (no more "Ctrl"), kudos to __[Susan Kare]__(https://www.moma.org/audio/playlist/12/365) for picking the "place of interest" symbol for the Command key
+* Keyboard shortcuts are now shown in menus with Command key ⌘ symbols (no more "Ctrl"), kudos to [__Susan Kare__](https://www.moma.org/audio/playlist/12/365) for picking the "place of interest" symbol for the Command key
 * Filer: Volumes are mounted at mount points reflecting their name ("volume label"), thanks __@vermaden__
 * Filer: Can now rename volumes just like it can rename files and folders
 * New `sudo diskutil rename` command line tool for renaming volumes ("volume label")
