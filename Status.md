@@ -46,6 +46,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * The __Remote Assistance__ utility now shows a code in spelling alphabet that can easily be communicated with the person providing assistance over the phone
 * Screen brightness can be controlled using the brightness keys on notebooks
 * Volume can be controlled using the volume keys on notebooks
+* `makeimg` command line tool to create disk images from folders
 
 Bugfixes
 * Minimum system requirements have been lowered from 4 GB to 2 GB
