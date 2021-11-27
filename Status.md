@@ -11,7 +11,6 @@ Experimental and release builds of the Live ISO are available at https://github.
 * New `sudo diskutil rename` command line tool for renaming volumes ("volume label")
 * New __Format Disk__ utility, can be invoked from the context menus of disks on the desktop
 * Filer: Custom volume icons are now supported using `.VolumeIcon.icns` files (compatible to the Mac)
-* The __Sticky Notes__ utility is no longer autostarted by default. Put a symlink of it (or any other application) into `/Applications/Autostart` if you like to autostart it
 * Many applications, settings dialogs and utilities have been translated
 * __Create Live Media__ can now also write local `.iso` and `.img` files to USB media
 * Flash/blink selected menu items
@@ -47,6 +46,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Screen brightness can be controlled using the brightness keys on notebooks
 * Volume can be controlled using the volume keys on notebooks
 * `makeimg` command line tool to create disk images from folders
+* The __Sticky Notes__ utility is no longer autostarted
 
 Bugfixes
 * Minimum system requirements have been lowered from 4 GB to 2 GB
