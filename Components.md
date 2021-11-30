@@ -22,7 +22,7 @@ Note: This page reflects brainstorming of potential components for helloSystem. 
 
 ## Window manager
 
-* To be defined - No pure Qt solution known so far. Lumina uses fluxbox (window decorations don't look native and there is no window snap), NomadBSD uses openbox (window decorations don't look native and there is no window snap). kwin_x11 draws in many Kf5 dependencies and may be resource hungry (seemingly so, I see very high CPU loads on FreeBSD; to be verified with Linux) and lacks Alt-Tab application switching but it can do animations, window snap, Exposé, and has compositing features built in. :arrow_right: Openbox is being used for now.
+* To be defined - No pure Qt solution known so far. Lumina uses fluxbox (window decorations don't look native and there is no window snap), NomadBSD uses openbox (window decorations don't look native and there is no window snap). kwin_x11 draws in many Kf5 dependencies but can do animations, window snap, Exposé, and has compositing features built in. :arrow_right: KWin.app (with manually downstripped dependencies) is being used now.
 
 ## Compositor
 
