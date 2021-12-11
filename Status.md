@@ -16,7 +16,6 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Flash/blink selected menu items
 * No icons in context menus unless explicitly requested using `action->setIconVisibleInMenu(true)`
 * Terminal: Command-C and Command-V work like in other applications (press Command-Shift-C or Ctrl-Command-C for POSIX Ctrl-C)
-* Developer Preview: New __Update__ utility that creates a Boot Environment, updates FreeBSD without any questions asked, and updates all packages without any questions asked
 * Filer: Holding down Shift while doing Command-O, Command-Down, Command-Up in Spatial Mode closes the current window
 * Menu: Global Menu support for Chromium and (patched) Firefox, thanks __@jsm222__
 * If users install Chromium, it will use system window decorations, thanks __@grahamperrin__
@@ -41,12 +40,17 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Disk images can be opened by double-clicking (even with multiple partitions), thanks __@vermaden__
 * __System sounds__ in Filer and system-wide alert sounds for message dialog boxes, thanks __larshenrikoern__ for some of the sounds
 * __Firewall__ workstation configuration enabled by default, thanks __RoboNuggie__
-* New __Burn Optical Disc__ utility (in Developer Preview)
 * The __Remote Assistance__ utility now shows a code in spelling alphabet that can easily be communicated with the person providing assistance over the phone
 * Screen brightness can be controlled using the brightness keys on notebooks
 * Volume can be controlled using the volume keys on notebooks
 * `makeimg` command line tool to create disk images from folders
 * The __Sticky Notes__ utility is no longer autostarted
+
+Under Construction (especially welcoming your feedback and code contributions)
+* New __Update__ utility to apply FreeBSD patches without any questions asked, and to update all packages without any questions asked
+* New __Burn Optical Disc__ utility
+* New __Download Applications__ utility to download additional [application bundles](https://hellosystem.github.io/docs/developer/application-bundles)
+* New __Install Debian Runtime__ utility to prepare the system for running Linux applications
 
 Bugfixes
 * Minimum system requirements have been lowered from 4 GB to 2 GB
