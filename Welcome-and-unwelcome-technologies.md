@@ -26,3 +26,11 @@ Some technologies are not wanted in this project because they are too complex or
 * **polkit**: Similar to `sudo` but much more complicated
 * **Caps Lock** key: Has been annoying us for way too long (should be disabled by default but possible to re-enable)
 * **URIs for local files**: That is what paths are for. We don't need `file:///` outside of web browsers, and most applications don't understand it anyway
+* **ALSA**: More complicated than the FreeBSD sound system that "just works".
+
+What many of the unwelcome technologies have in common is that they originated in Linux distributions, and are not really optimized for BSD. They may run, but it is still obvious that the original authors were not embracing the Unix philosophy nor BSD. Examples:
+
+* When you run D-Bus on BSD, there is allegedly degraded security (TODO: Find details)
+* When you run ALSA on FreeBSD, it says `caps.c: Normally all extra capabilities would be dropped now, but that's impossible because PulseAudio was built without capabilities support.`
+
+So in general we should try to stay away from stack elements that were made by Linux distributions for use in Linux distributions first and foremost.
