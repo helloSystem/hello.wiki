@@ -33,4 +33,4 @@ What many of the unwelcome technologies have in common is that they originated i
 * When you run D-Bus on BSD, there is allegedly degraded security (TODO: Find details)
 * When you run ALSA on FreeBSD, it says `caps.c: Normally all extra capabilities would be dropped now, but that's impossible because PulseAudio was built without capabilities support.`
 
-So in general we should try to stay away from stack elements that were made by Linux distributions for use in Linux distributions first and foremost.
+So in general we should try to stay away from stack elements that were made by Linux distributions for use in (certain) Linux distributions first and foremost. While running them on FreeBSD may work (and may even be needed for legacy compatiblity reasons), their widespead use should be avoided.
