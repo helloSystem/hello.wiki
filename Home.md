@@ -100,6 +100,10 @@ Source: https://medium.com/@probonopd/make-it-simple-linux-desktop-usability-par
 
 NeXTSTEP 1.0 filesystem in Terminal vs. Directory Browser GUI
 
+#### GNUstep
+
+[GNUstep](http://www.gnustep.org/) is a ramework for GUI desktop applications and server applications that closely follows Apple's Cocoa APIs and is portable to a variety of platforms and architectures. According to its homepage, "the completion of a desktop environment is done by other projects like the The GNUstep Application Project or Etoile".
+
 #### Mac OS X
 
 When Mac OS X was created around 2000, Application Packaging and Document Typing merged the simplicity of Classic Mac OS single-file applications with the benefits of NeXT-style application directories, and introduced a new bundle format and Launch Services. This is explained in detail in
