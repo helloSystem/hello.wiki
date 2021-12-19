@@ -2,66 +2,76 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 # Changelog
 
-## Work toward 0.7.x
+## 0.7.0
+
+### Core system
 
 * helloSystem 0.7.0 is based on __FreeBSD 13.0-RELEASE__
-* Keyboard shortcuts are now shown in menus with Command key ⌘ symbols (no more "Ctrl"), kudos to [__Susan Kare__](https://www.moma.org/audio/playlist/12/365) for picking the "place of interest" symbol for the Command key
-* Filer: Volumes are mounted at mount points reflecting their name ("volume label"), thanks __@vermaden__
-* Filer: Can now rename volumes just like it can rename files and folders
-* New `sudo diskutil rename` command line tool for renaming volumes ("volume label")
-* New __Format Disk__ utility, can be invoked from the context menus of disks on the desktop
-* Filer: Custom volume icons are now supported using `.VolumeIcon.icns` files (compatible to the Mac)
-* Many applications, settings dialogs and utilities have been translated
-* __Create Live Media__ can now also write local `.iso` and `.img` files to USB media
-* Flash/blink selected menu items
-* No icons in context menus unless explicitly requested using `action->setIconVisibleInMenu(true)`
-* Terminal: Command-C and Command-V work like in other applications (press Command-Shift-C or Ctrl-Command-C for POSIX Ctrl-C)
-* Filer: Holding down Shift while doing Command-O, Command-Down, Command-Up in Spatial Mode closes the current window
-* Menu: Global Menu support for Chromium and (patched) Firefox, thanks __@jsm222__
-* If users install Chromium, it will use system window decorations, thanks __@grahamperrin__
-* Entirely new architecure for the live system
+* Entirely new architecture for the live system
   * Boot time of the live system has been improved by a factor of 3
   * ISO size has been reduced to under 800 MB (fits a CD-ROM)
   * No more copying of the entire filesystem to RAM
   * No more initial ramdisk, no more reroot
   * Using uzip compressed ufs filesystem image instead of zfs for the live system
   * Starting the graphical desktop early in the boot process
+* helloSystem is now __Ventoy Compatible__ which means that it can be booted from an ISO file stored alongside other ISO files on disk using [Ventoy](https://github.com/ventoy), thanks __@ventoy__
 * __Developer__ files (including compilers, headers, object code files, developer documentation, etc.) are now a separate download
-* __Create Live Media__ utility can now write local `*.iso` and `*.img` files
 * Improved compatibility with older Nvidia graphics hardware by shipping multiple versions of Nvidia drivers
+* The __exFAT__ filesystem is now supported
+
+### User interface
+
 * Friedlier boot experience (gray rather than black, native resolution)
 * No text consoles by default
-* If the desktop cannot be loaded within a certain amount of time, a "Failed to start the desktop" message appears, giving useful information, including a link to the [hardware database](https://bsd-hardware.info/?d=helloSystem&view=search)
-* The __exFAT__ filesystem is now supported
-* There is now an equalizer for sound devices, allowing users to set bass and treble from the __Sound__ preferences application
-* __Chromium__, __Firefox__, and __Thunderbird__ (with global menu support and native window decorations) are available as browser choices in addition to the default __Falkon__ browser
-* helloSystem is now __Ventoy Compatible__ which means that it can be booted from an ISO file stored alongside other ISO files on disk using [Ventoy](https://github.com/ventoy), thanks __@ventoy__
-* __Create Live Media__ now offers to write __Ventoy__ Live ISOs from its menu
-* Disk images can be opened by double-clicking (even with multiple partitions), thanks __@vermaden__
-* __System sounds__ in Filer and system-wide alert sounds for message dialog boxes, thanks __larshenrikoern__ for some of the sounds
-* __Firewall__ workstation configuration enabled by default, thanks __RoboNuggie__
-* The __Remote Assistance__ utility now shows a code in spelling alphabet that can easily be communicated with the person providing assistance over the phone
+* Many applications, settings dialogs and utilities have been translated
+* __Chromium__, __Firefox__, and __Thunderbird__ (with global menu support and native window decorations) are available as browser choices in addition to the default __Falkon__ browser thanks __@jsm222__,  __@mszoek__, and __@grahamperrin__
+* Keyboard shortcuts are now shown in menus with the Command key [⌘ symbol](https://www.moma.org/audio/playlist/12/365) (no more "Ctrl")
+* Selected menu items flash/blink
+* No icons in context menus unless explicitly requested using `action->setIconVisibleInMenu(true)`
 * Screen brightness can be controlled using the brightness keys on notebooks
 * Volume can be controlled using the volume keys on notebooks
-* `makeimg` command line tool to create disk images from folders
-* The __Sticky Notes__ utility is no longer autostarted
+* Terminal: Command-C and Command-V work like in other applications (press Command-Shift-C or Ctrl-Command-C for POSIX Ctrl-C)
+* __System sounds__ in Filer and system-wide alert sounds for message dialog boxes, thanks __larshenrikoern__ for some of the sounds
+* If the desktop cannot be loaded within a certain amount of time, a "Failed to start the desktop" message appears, giving useful information, including a link to the [hardware database](https://bsd-hardware.info/?d=helloSystem&view=search)
 
-Under Construction (especially welcoming your feedback and code contributions)
+### Filer
+
+* Volumes are mounted at mount points reflecting their name ("volume label"), thanks __@vermaden__
+* You now rename volumes (disks, partitions) just like you can rename files and folders
+* Custom volume icons are now supported using `.VolumeIcon.icns` files (compatible to the Mac)
+* Holding down Shift while doing Command-O, Command-Down, Command-Up in Spatial Mode closes the current window
+* Disk images can be opened by double-clicking (even with multiple partitions), thanks __@vermaden__
+
+### Command line tools
+
+* New `sudo diskutil rename` command line tool for renaming volumes ("volume label")
+* `makeimg` command line tool to create disk images from folders
+
+### Utilities
+
+* New __Format Disk__ utility, can be invoked from the context menus of disks on the desktop
+* __Create Live Media__ can now also write local `.iso` and `.img` files to USB media
+* __Create Live Media__ now offers to write __Ventoy__ Live ISOs from its menu
+* The __Remote Assistance__ utility now shows a code in spelling alphabet that can easily be communicated with the person providing assistance over the phone
+* The __Sticky Notes__ utility is no longer autostarted
+* There is now an equalizer for sound devices, allowing users to set bass and treble from the __Sound__ preferences application
+
+### Under Construction
+
+The "Developer Preview" folder has been renamed "Under Construction". Your feedback and code contributions are especially welcome for those applications and utilities, so that they can be moved out of "Under Construction" in due time. Have a look at the source code by right-clicking their icon in Filer and choosing "Show Contents" .
+
 * New __Update__ utility to apply FreeBSD patches without any questions asked, and to update all packages without any questions asked
 * New __Burn Optical Disc__ utility
 * New __Download Applications__ utility to download additional [application bundles](https://hellosystem.github.io/docs/developer/application-bundles)
 * New __Install Debian Runtime__ utility to prepare the system for running Linux applications
 
-Bugfixes
+### Bugfixes
+
 * Minimum system requirements have been lowered from 4 GB to 2 GB
 * The __Create Live Media__ utility no longer runs into a timeout when trying to download from GitHub
 * Backlight on Intel GPUs can now be controlled using the `backlight` command, thanks __@evadot__
 
-Does not work yet:
-
-* `/etc/os-release` now contains helloSystem-specific entries that allow software to correctly identify the running systen
- 
-Infrastructure
+### Infrastructure
 
 <a href="https://hosted.weblate.org/engage/hellosystem/">
 <img src="https://hosted.weblate.org/widgets/hellosystem/-/287x66-grey.png" alt="Translation status" />
@@ -72,6 +82,11 @@ Infrastructure
 * Experimental infrastructure is in place to generate application bundles from FreeBSD packages
 * The new [__Monkey Patching__](https://hellosystem.github.io/docs/developer/monkey-patch) facility allows developers to make changes to all aspects of an existing Live ISO without having to re-create it, dramatically improving the development-test cycle
 * __Application bundles__ for software such as Firefox (with uBlock Origin), Thunderbird, Chrome, and others are [available for download](https://github.com/helloSystem/Applications/releases)
+
+### Known issues
+
+* `/etc/os-release` helloSystem-specific entries are not applied
+* __Firewall__ workstation configuration is present, thanks __RoboNuggie__, but not enabled by default in order to not interfere with services like Zeroconf and other network device discovery protocols
 
 ## 0.6.0
 
