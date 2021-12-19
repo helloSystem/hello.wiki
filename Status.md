@@ -4,6 +4,8 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ## 0.7.0
 
+![](https://github.com/helloSystem/hello/blob/master/screenshots/20211219-desktop-0.7.png)
+
 ### Core system
 
 * helloSystem 0.7.0 is based on __FreeBSD 13.0-RELEASE__
