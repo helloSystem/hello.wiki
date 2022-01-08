@@ -2,6 +2,17 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 # Changelog
 
+## Pre-0.8.0
+
+### Core system
+
+* Updated `initgfx`, added support for GeForce RTX 3070 GPU
+
+### Applications
+
+* Now comes with the __Trojitá__ e-mail application in the menu (needs to be downloaded prior to first use)
+
+
 ## 0.7.0
 
 ![](https://github.com/helloSystem/hello/blob/master/screenshots/20211219-desktop-0.7.png)
