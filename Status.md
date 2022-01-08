@@ -8,10 +8,13 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 * Updated `initgfx`, added support for GeForce RTX 3070 GPU
 
+### User Interface
+
+* Increased contrast of the startup screen
+
 ### Applications
 
 * Now comes with the __Trojitá__ e-mail application in the menu (needs to be downloaded prior to first use)
-
 
 ## 0.7.0
 
