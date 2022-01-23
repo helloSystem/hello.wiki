@@ -26,7 +26,7 @@ Some technologies are not wanted in this project because they are too complex or
 * **polkit**: Similar to `sudo` but much more complicated
 * **Caps Lock** key: Has been annoying us for way too long (should be disabled by default but possible to re-enable)
 * **URIs for local files**: That is what paths are for. We don't need `file:///` outside of web browsers, and most applications don't understand it anyway
-* **ALSA**: More complicated than the FreeBSD sound system that "just works".
+* **ALSA**: More complicated than the FreeBSD sound system that "just works". But seemingly needed to get e.g., LMMS to work properly. So we may have to use it on FreeBSD.
 
 What many of the unwelcome technologies have in common is that they originated in Linux distributions, and are not really optimized for BSD. They may run, but it is still obvious that the original authors were not embracing the Unix philosophy nor BSD. Examples:
 
@@ -34,3 +34,15 @@ What many of the unwelcome technologies have in common is that they originated i
 * When you run ALSA on FreeBSD, it says `caps.c: Normally all extra capabilities would be dropped now, but that's impossible because PulseAudio was built without capabilities support.`
 
 So in general we should try to stay away from stack elements that were made by Linux distributions for use in (certain) Linux distributions first and foremost. While running them on FreeBSD may work (and may even be needed for legacy compatiblity reasons), their widespead use should be avoided.
+
+Also, any kind of technology that can be used to restrict the freedoms of the owner of a device or the user sitting in front of it (e.g., by allowing only signed software to run), any kind of technology that claims "security" but does so in an undocumented, proprietary way, and any kind of technology that may be used to spy upon users, and any kind of technology that limits the repairability of devices or prevents the swapping of hardware components should be considered evil and be avoided.
+* Apple T2 chips (and similar proprietary "black boxes" in "Apple Silicon")
+* Microsoft Secure Boot 
+* Trusted Platform Module
+* Intel Management Engine 
+* Intel vPRO 
+* Intel Active Management Technology
+* AMD Platform Security Processor
+* ARM TrustZone
+* Intel Software Guard Extensions (Intel SGX) [now defunct but still a pain]
+* Microsoft Pluton processor ("The security chip designed for the future of Windows PCs")
