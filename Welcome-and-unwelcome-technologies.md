@@ -7,6 +7,7 @@ Some technologies are wanted in this project because they make life easy and ele
 * **Disk images**: Can be mounted and used instantly without having to unpack the contents to disk first. Especially compressed filesystem images like `uzip` with Zstandard compression should be used in place of `.tar.gz`, `.zip`, and similar formats where possible
 * **Python** Some of the GUIs are written in Python with PyQt5 so that the source code is easily editable all the time. This is designed to invite (power) users to have a look at the code, start to experiment, and possibly eventually contribute. Especially when used in conjunction with the simplified `.app` bundle format and with an IDE with autocompletion, this makes for a _very_ accessible development environment with _very_ low barriers to entry. No source code to search and download, no compilers, just open the `.app` bundle and start hacking away. Tiny example applications like `Log.app` and `Calendar.app` are included that anyone should be able to understand in no time
 * **Go (Golang)** for daemons and more complex "business logic". Compiles down to static binaries without dependencies, can easily be cross-compiled. Code written by others is easy to read (once you know basic Go), allowing for long-term maintainability of code by teams with members changing over time. Sharing a lot of the same heritage, Go is how C would look if it was invented today
+* **ALSA**: More complicated than the native FreeBSD sound system but seemingly needed to get, e.g., LMMS to work properly with MIDI keyboards. So we may have to use it
 
 Some technologies are not wanted in this project because they are too complex or deemed aesthetically unpleasant. __This does NOT mean that they are generally "bad", they just are not a good match with the design intentions of this project.__
 
@@ -26,7 +27,7 @@ Some technologies are not wanted in this project because they are too complex or
 * **polkit**: Similar to `sudo` but much more complicated
 * **Caps Lock** key: Has been annoying us for way too long (should be disabled by default but possible to re-enable)
 * **URIs for local files**: That is what paths are for. We don't need `file:///` outside of web browsers, and most applications don't understand it anyway
-* **ALSA**: More complicated than the FreeBSD sound system that "just works". But seemingly needed to get e.g., LMMS to work properly. So we may have to use it on FreeBSD.
+* **JACK**: It never works without configuration, and only its developers know how to configure it. For example, you need to [know](https://github.com/BlokasLabs/patchbox-os-docs/issues/4) arcane technical details like the sampling rate, buffer size, and  period for each sound card to get it to work at all. It never works in a plug-and-play fashion. You always have to configure somehing, and most of the time it doesn't even start. No straightforward documentation. Been that way for [over a decade](https://forums.freebsd.org/threads/alsa-midi-is-the-key-to-serious-musicproduction.22722/#post-158077). Not usable for "mere mortals".
 
 What many of the unwelcome technologies have in common is that they originated in Linux distributions, and are not really optimized for BSD. They may run, but it is still obvious that the original authors were not embracing the Unix philosophy nor BSD. Examples:
 
