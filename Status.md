@@ -16,6 +16,10 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 * Now comes with the __Trojitá__ e-mail application in the menu (needs to be downloaded prior to first use)
 
+### Bugfixes
+
+* __Install Debian Runtime__ should now work properly (to be retested)
+
 ## 0.7.0
 
 ![](https://github.com/helloSystem/hello/blob/master/screenshots/20211219-desktop-0.7.png)
