@@ -19,6 +19,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 ### Bugfixes
 
 * __Install Debian Runtime__ should now work properly (to be retested)
+* Improved reliability and performance of mounted archives (e.g., `.zip`) by using `fuse-archive` instead of `archivemount`
 
 ## 0.7.0
 
