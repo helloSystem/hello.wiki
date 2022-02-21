@@ -20,6 +20,8 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 * __Install Debian Runtime__ should now work properly (to be retested)
 * Improved reliability and performance of mounted archives (e.g., `.zip`) by using `fuse-archive` instead of `archivemount`
+* Increased robustness of removing directories for mountpoints, thanks __@vermaden__
+* Do not automount EFI System Partitions (ESP), thanks __@vermaden__
 
 ## 0.7.0
 
