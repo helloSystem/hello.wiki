@@ -11,6 +11,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 ### User Interface
 
 * Increased contrast of the startup screen
+* Filer shows application icons for AppImage files, thanks __clefebvre__
 
 ### Applications
 
