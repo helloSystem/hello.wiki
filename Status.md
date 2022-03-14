@@ -11,8 +11,8 @@ Experimental and release builds of the Live ISO are available at https://github.
 ### User Interface
 
 * Increased contrast of the startup screen
-* Filer shows application icons for AppImage files, thanks __clefebvre__
-* Menu now shows AppImage files
+* Filer now shows application icons for **AppImage** files, thanks __clefebvre__
+* Menu now shows **AppImage** files
 
 ### Applications
 
@@ -28,7 +28,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ### TODO
 
-* MIDI controllers (e.g., keyboards) attached to the computer via USB should now be made available to ALSA MIDI supporting applications automatically
+* **MIDI controllers** (e.g., keyboards) attached to the computer via USB should now be made available to ALSA MIDI supporting applications automatically
 * Fix __Network.app__, https://github.com/helloSystem/ISO/issues/378
 
 ## 0.7.0
