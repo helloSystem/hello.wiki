@@ -29,6 +29,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 ### TODO
 
 * MIDI controllers (e.g., keyboards) attached to the computer via USB should now be made available to ALSA MIDI supporting applications automatically
+* Fix __Network.app__, https://github.com/helloSystem/ISO/issues/378
 
 ## 0.7.0
 
