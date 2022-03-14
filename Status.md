@@ -6,6 +6,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ### Core system
 
+* helloSystem is now based on **FreeBSD 13.1**
 * Updated `initgfx`, added support for GeForce RTX 3070 GPU
 
 ### User Interface
