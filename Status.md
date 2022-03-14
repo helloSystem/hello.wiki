@@ -26,6 +26,10 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Increased robustness of removing directories for mountpoints, thanks __@vermaden__
 * Do not automount EFI System Partitions (ESP), thanks __@vermaden__
 
+### TODO
+
+* MIDI controllers (e.g., keyboards) attached to the computer via USB should now be made available to ALSA MIDI supporting applications automatically
+
 ## 0.7.0
 
 ![](https://github.com/helloSystem/hello/blob/master/screenshots/20211219-desktop-0.7.png)
