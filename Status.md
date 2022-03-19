@@ -14,7 +14,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 * Increased contrast of the startup screen
 * Filer now shows application icons for **AppImage** files, thanks __clefebvre__
-* Menu now shows **AppImage** files
+* Menu now shows **AppImage** files (inculding thumbnails for icons if they exist)
 
 ### Applications
 
