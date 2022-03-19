@@ -27,6 +27,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Improved reliability and performance of mounted archives (e.g., `.zip`) by using `fuse-archive` instead of `archivemount`
 * Increased robustness of removing directories for mountpoints, thanks __@vermaden__
 * Do not automount EFI System Partitions (ESP), thanks __@vermaden__
+* Bootloader no longer very slow on some Mac models
 
 ### TODO
 
