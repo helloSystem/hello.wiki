@@ -25,6 +25,7 @@ Some technologies are not wanted in this project because they are too complex or
 * **Configuration files, IP addresses**: The user should not have to configure anything. --> Use Zeroconf to find devices and services on the network throughout the whole system
 * **D-Bus**: IPC, but complicated. Why do we need XML schema files, why is there sometimes `/` notation and sometimes `.`, and so on. IPC is a good thing, but this implementation is too complicated!
 * **Security that restricts what the user or applications can do**: If you need this, this is not the system for you. Trying to build in "security" only makes the system much, much more complex, cumbersome, and less fun to use, while the benefit is questionable in many cases. --> Run as root the whole time; or, at the bare minimum, have root-equal rights for the user. __Clarification:__ This is NOT to say that Security in general is not important. It is to say that it needs to be implemented in a way that it doesn't restrict the legitimate user (owner) of the device from truly "owning" the device
+* **SELinux**: Can be traced back to the NSA and makes life more complicated
 * **polkit**: Similar to `sudo` but much more complicated
 * **Caps Lock** key: Has been annoying us for way too long (should be disabled by default but possible to re-enable)
 * **URIs for local files**: That is what paths are for. We don't need `file:///` outside of web browsers, and most applications don't understand it anyway
