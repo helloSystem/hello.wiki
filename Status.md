@@ -9,6 +9,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * helloSystem is now based on **FreeBSD 13.1**
 * Updated `initgfx`, added support for GeForce RTX 3070 GPU
 * Initial support for launching **AppImage** files using the `launch` command (requires the Debian Runtime to be installed)
+* Using `drm-510-kmod` to support recent Intel GPUs like https://github.com/helloSystem/drm-510-kmod-FreeBSD-13/
 
 ### User Interface
 
@@ -34,6 +35,10 @@ Experimental and release builds of the Live ISO are available at https://github.
 * **Verify that Intel, AMD, Nvidia GPU drivers are still working. Apparently 13.1 has caused breakage (again!)**
 * **MIDI controllers** (e.g., keyboards) attached to the computer via USB should now be made available to ALSA MIDI supporting applications automatically
 * Fix __Network.app__, https://github.com/helloSystem/ISO/issues/378
+
+### Known Issues
+
+* Uses `drm-510-kmod` from https://github.com/helloSystem/drm-510-kmod-FreeBSD-13/ rather than from FreeBSD packages since it is not available there yet
 
 ## 0.7.0
 
