@@ -6,7 +6,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ### Core system
 
-* helloSystem is now based on **FreeBSD 13.1**
+* helloSystem is now based on **FreeBSD 13.1-RELEASE**
 * Updated `initgfx`, added support for GeForce RTX 3070 GPU
 * Initial support for launching **AppImage** files using the `launch` command (requires the Debian Runtime to be installed)
 * Using `drm-510-kmod` to support recent Intel GPUs like Intel TigerLake-LP GT2 [Iris Xe Graphics] (as found in the [Framework](http://frame.work) Laptop with 11th Gen Intel® Core™) __NOTE:__ Does not work yet on the [Framework](http://frame.work) Mainboard with a HDMI display attached over a USB-3 hub (that supports DP altmode)
