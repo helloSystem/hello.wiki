@@ -41,7 +41,7 @@ helloSystem was partly inspired by my [six-part series about #LinuxUsability](ht
 
 ## Technology
 
-* FreeBSD based (not Debian or Ubuntu because the "Linux Desktop" is a mess beyond repair)
+* FreeBSD based (not Debian or Ubuntu because the "Linux Desktop" is a mess beyond repair) (Update 2022: http://hackerpublicradio.org/eps.php?id=3705 explains how to use FreeBSD on the desktop)
 * Or [Haiku](https://www.haiku-os.org/)? Is Haiku actually "hello" done consequently (whole stack)?
 * The operating system is contained inside a single read-only image that the user cannot mess with (think of it as the "System" file in Macintosh System 1). This is booted using SystemImageKit
 * AppImages are used for the applications
