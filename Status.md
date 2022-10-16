@@ -17,6 +17,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Filer now shows application icons for **AppImage** files, thanks __clefebvre__
 * Menu now shows **AppImage** files (inculding thumbnails for icons if they exist)
 * Search in Menu now also works for submenus, thanks __jsm222__
+* Menu search results are now shown in a QMenu including icons, thanks __jsm222__
 
 ### Applications
 
@@ -30,6 +31,8 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Increased robustness of removing directories for mountpoints, thanks __@vermaden__
 * Do not automount EFI System Partitions (ESP), thanks __@vermaden__
 * Bootloader no longer very slow on some Mac models
+* Menu no longer steals focus from applications, thanks __jsm222__
+* Menu can be invoked with Command+Space more reliably, thanks __jsm222__
 
 ### TODO
 
