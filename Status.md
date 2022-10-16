@@ -18,6 +18,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Menu now shows **AppImage** files (inculding thumbnails for icons if they exist)
 * Search in Menu now also works for submenus, thanks __jsm222__
 * Menu search results are now shown in a QMenu including icons, thanks __jsm222__
+* The System menu now has __Force Quit Application__ 
 
 ### Applications
 
