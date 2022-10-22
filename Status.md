@@ -34,6 +34,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Bootloader no longer very slow on some Mac models
 * Menu no longer steals focus from applications, thanks __@jsm222__
 * Menu can be invoked with Command+Space more reliably, thanks __@jsm222__
+* Shortcuts can be used while a menu is open, thanks __@jsm222__
 
 ### TODO
 
