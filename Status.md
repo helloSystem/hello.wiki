@@ -15,10 +15,11 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 * Increased contrast of the startup screen
 * Filer now shows application icons for **AppImage** files, thanks __@clefebvre__
-* Menu now shows **AppImage** files (inculding thumbnails for icons if they exist)
+* Menu now shows **AppImage** files (including thumbnails for icons if they exist)
 * Search in Menu now also works for submenus, thanks __@jsm222__
 * Menu search results are now shown with icons and shortcuts, thanks __@jsm222__
 * The System menu now has __Force Quit Application__
+* Menu now searches the local filesystem (if indexed by the baloo search engine)
 
 ### Applications
 
