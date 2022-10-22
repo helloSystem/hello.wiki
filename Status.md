@@ -20,6 +20,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Menu search results are now shown with icons and shortcuts, thanks __@jsm222__
 * The System menu now has __Force Quit Application__
 * Menu now searches the local filesystem (if indexed by the baloo search engine)
+* Filer now shows thumbnails for mp3 files
 
 ### Applications
 
