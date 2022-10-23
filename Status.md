@@ -19,7 +19,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Search in Menu now also works for submenus, thanks __@jsm222__
 * Menu search results are now shown with icons and shortcuts, thanks __@jsm222__
 * The System menu now has __Force Quit Application__
-* Menu now searches the local filesystem (if indexed by the Baloo engine, thanks __@vHanda__)
+* Menu now searches the local filesystem (if indexed by the Baloo engine, thanks __@vHanda__). Shift-click on search results to show them in Filer instead of opening them
 * Filer now shows thumbnails for mp3 files, thanks __@Marco98__
 
 ### Applications
@@ -37,6 +37,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Menu no longer steals focus from applications, thanks __@jsm222__
 * Menu can be invoked with Command+Space more reliably, thanks __@jsm222__
 * Shortcuts can be used while a menu is open, thanks __@jsm222__
+* Filer now raises the window to the front when "Show in Filer" is used (e.g., when Shift-clicking on a filesystem search result in the Search menu)
 
 ### TODO
 
