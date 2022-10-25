@@ -22,6 +22,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Menu now searches the local filesystem (if indexed by the Baloo engine, thanks __@vHanda__). Shift-click on search results to show them in Filer instead of opening them
 * Filer now shows thumbnails for mp3 files, thanks __@Marco98__
 * Menu now shows the name of applications while they are being launched (for applications launched through the `launch` command)
+* Filer now shows EPUB e-book files with their cover image, thanks __@marianosimone__
 
 ### Applications
 
