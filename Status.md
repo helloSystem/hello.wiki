@@ -21,6 +21,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * The System menu now has __Force Quit Application__
 * Menu now searches the local filesystem (if indexed by the Baloo engine, thanks __@vHanda__). Shift-click on search results to show them in Filer instead of opening them
 * Filer now shows thumbnails for mp3 files, thanks __@Marco98__
+* Menu now shows the name of applications while they are being launched (for applications launched through the `launch` command)
 
 ### Applications
 
@@ -37,7 +38,8 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Menu no longer steals focus from applications, thanks __@jsm222__
 * Menu can be invoked with Command+Space more reliably, thanks __@jsm222__
 * Shortcuts can be used while a menu is open, thanks __@jsm222__
-* Filer now raises the window to the front when "Show in Filer" is used (e.g., when Shift-clicking on a filesystem search result in the Search menu)
+* Filer now raises the window to the foreground when "Show in Filer" is used (e.g., when Shift-clicking on a filesystem search result in the Search menu) and when one clicks, e.g., on the "Home" icon in the Dock while an application is in the foreground
+* Applications launched through `app-placeholder` are not wrapped in 2 layers of `launch` anymore
 
 ### TODO
 
