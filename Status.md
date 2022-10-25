@@ -40,6 +40,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Shortcuts can be used while a menu is open, thanks __@jsm222__
 * Filer now raises the window to the foreground when "Show in Filer" is used (e.g., when Shift-clicking on a filesystem search result in the Search menu) and when one clicks, e.g., on the "Home" icon in the Dock while an application is in the foreground
 * Applications launched through `app-placeholder` are not wrapped in 2 layers of `launch` anymore
+* The 'Delete' key now works in `zsh`
 
 ### TODO
 
