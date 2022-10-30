@@ -22,7 +22,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Menu now searches the local filesystem (if indexed by the Baloo engine, thanks __@vHanda__). Shift-click on search results to show them in Filer instead of opening them
 * Filer now shows thumbnails for mp3 files, thanks __@Marco98__
 * Menu now shows the name of applications while they are being launched (for applications launched through the `launch` command)
-* Menu now shows the icon of the active application on the right-hand side and allows switching between applications from there (removes the need for a Dock)
+* Menu now shows the icon of the active application on the right-hand side and allows switching between applications from there (removes the need for a Dock). As a bonus, if a modifier key (like Command) is held down while selecting a window from that menu, all other windows are minimized
 * Filer now shows EPUB e-book files with their cover image, thanks __@marianosimone__
 
 ### Applications
