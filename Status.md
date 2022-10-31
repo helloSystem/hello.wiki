@@ -23,6 +23,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Filer now shows thumbnails for mp3 files, thanks __@Marco98__
 * Menu now shows the name of applications while they are being launched (for applications launched through the `launch` command)
 * Menu now shows the icon of the active application on the right-hand side and allows switching between applications from there (removes the need for a Dock). Shift-click when selecting a window from that menu to minimize all other windows
+* Dock is no longer automatically started (you can still start it manually or add a symlink to it in `/Applications/Autostart`)
 * Filer now shows EPUB e-book files with their cover image, thanks __@marianosimone__
 
 ### Applications
