@@ -10,6 +10,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Updated `initgfx`, added support for GeForce RTX 3070 GPU
 * Initial support for launching **AppImage** files using the `launch` command (requires the Debian Runtime to be installed)
 * Using `drm-510-kmod` to support recent Intel GPUs like Intel TigerLake-LP GT2 [Iris Xe Graphics] (as found in the [Framework](http://frame.work) Laptop with 11th Gen Intel® Core™) __NOTE:__ Does not work yet on the [Framework](http://frame.work) Mainboard with a HDMI display attached over a USB-3 hub (that supports DP altmode)
+* The `launch` command, which is used troughout the system to launch applications, now uses a database of application bundles on the system (`launch.db`)
 
 ### User Interface
 
@@ -25,6 +26,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Menu now shows the icon of the active application on the right-hand side and allows switching between applications from there (removes the need for a Dock). Shift-click when selecting a window from that menu to minimize all other windows
 * Dock is no longer automatically started (you can still start it manually or add a symlink to it in `/Applications/Autostart`)
 * Filer now shows EPUB e-book files with their cover image, thanks __@marianosimone__
+* Launching an already-running application now brings all windows of that application to the front instead of starting another process
 
 ### Applications
 
