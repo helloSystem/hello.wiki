@@ -364,22 +364,3 @@ Using `quarterly` packages is not ideal because unlike the name suggests, they c
 * Printing to IPP printers on the local network with zero need for configuration
 * Tapping and two-finger scrolling on Synaptics and Elan touchpads
 * Search in the menu using Alt+Space, cancel the search using the Esc key
-
-# What does not work yet (priorities)
-
-Any help appreciated.
-
-* Contents of `computer:///` on the desktop
-* Error messages in the GUI in the case of errors while running plain executables (need to find a way to also run them via the `launch` command)
-* Launching an application using the `launch` command should put its icon bouncing in the Dock, so that the user knows the application is being launched
-* Setting sound in global menu
-
-# What does not look correct yet
-
-* Qt5 style is lacking design fine-tuning
-* UI fonts are ~2 pixels too high; can one adjust the baseline globally?
-* Icons in the Dock, especially for `.AppDir` directories and and `.app` bundles
-
-# What is not optimized yet
-
-* Space. Way to many Kf5 dependencies are currently shipped due to `gmenudbusmenuproxy`
