@@ -117,3 +117,47 @@ The system (also) sees
 
 * By default, documents should be opened with the Creator
 * Individual documents (not all document that happen to be in the same format) may need to be associated to different applications (or even application versions)
+
+## Brainstorming
+
+__As of November 2022, this section reflects an ongoing thought process.__
+
+### Philosophy
+* KISS
+* Unix philosophy
+* Usable with existing POSIX/BSD/Xorg/... mechansims if possible
+* Manipulate logical objects directly
+* No separate databases or data directories to be taken care of, information should be kept on the logical objects themselves wherever possible
+
+### Desktop Metaphor
+* Everything is an object that can and should be directly manipulated in the file manager (if it is on the filesystem) or in the menu (if it is a running application)
+* Each object should be represented by exactly one file or directory in the filesystem si that it can be easily managed using the file manager
+* Each object is shown in the GUI in one place, not multiple places (ideally)
+* Drag-and-drop. E.g., documents can be dropped on applications to open them (if the application supports the MIME type)
+
+### Logical Objects
+* Application at rest (on the filesystem). Should be trivial and fast to get its icon, name, supported MIME types, version, etc (e.g., using xattrs). When an application at rest is launched, the information regarding it is automatically mirrored to its unning application, identified by PID (e.g., using environment variables) and all of its running application windows identified by WId (e.g., using X11 atoms) to allow for trivially easy and blazing fast access
+* Running application, identified by PID.  Should be trivial and fast to get the above (e.g., using environment variables)
+* Running application window, identified by WId. Should be trivial to get its PID and the above (e.g., using X11 atoms)
+* Document (non-executable file) at rest (on the filesystem). Should be trivial and fast to get the application it should be opened with.
+* Executable (executable file) at rest (on the filesystem). Should be trivial and fast to get the application it belongs to.
+* A database that holds all applications known to the system. Possibly just the paths to the applications at rest. The database would be updated whenever an Application at rest would be encountered (e.g., file manager looks at an application, or the search indexer comes across one, or a thumbnailer encounters one; to be defined)
+* A database that holds for each MIME type and for each URL scheme the preferred (default) application. How can this be made robust enough to allow for moving applications in the filesystem, while allowing for version changes? (E.g., open first tries to launch the application from its absolute path and if that fails, search the database that holds all applications known to the system for an application with the same name and the highest version? What is the proper thing to do here?)
+
+### Verbs
+
+Verbs should be implemented as command line tools. Unix philosophy.
+* `launch`
+* `open`
+
+### Storing data on the logical objects themselves
+
+* Keep metadata and state on the objects themselves, not in some obscure proxy location that also needs to be taken care of and can get out of sync (such as: thumbnails, .desktop files, .icon files outside of the application bundle, etc.)
+
+* For files and directories, including non-running applications: Use extattr to store as much information about applications and files directly there as possible. Don't litter around icon files, desktop files, and whatnot in the filesystem. Don't construct cryptic paths like `/home/user/.cache/thumbnails/normal/3c35889566ef588c871c4e1f324fa37a.png` which are overcomplicated and error-prone
+
+* For windows and running applications: Use X11 atoms to store as much information about applications and files directly there as possible. Only if it is missing, request it using `procinfo -e` and similar means.
+
+## Simplicity
+
+* No indirections like g_filename_to_uri which only add complicatons. Just use Unix
