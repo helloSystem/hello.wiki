@@ -82,8 +82,6 @@ Observations
 
 ## First Principles
 
-###
-
 ### Objects
 
 User sees
@@ -161,3 +159,29 @@ Verbs should be implemented as command line tools. Unix philosophy.
 ### Simplicity
 
 * No indirections like g_filename_to_uri which only add complicatons. Just use Unix
+
+## Implementation
+
+__As of November 2022, this section reflects an ongoing thought process and describes ongoing implementation in helloSystem. The implementation currently is experimental in nature, and is subject to change at any time without prior notice.__
+
+### launch.db
+
+### Information stored on windows
+
+Example:
+
+```
+FreeBSD% xprop | grep -i Terminal
+_EXECUTABLE_PATH(STRING) = "/Applications/Utilities/QTerminal.app/Resources/qterminal"
+_ENV_LAUNCHED_BUNDLE(STRING) = "/Applications/Utilities/QTerminal.app"
+WM_CLASS(STRING) = "qterminal", "qterminal"
+```
+
+* `_EXECUTABLE_PATH`: The path of the executable which has started the process which has created this window
+* `_ENV_LAUNCHED_BUNDLE`: The content of the `LAUNCHED_BUNDLE` environment variable of the process which has created this window. The `_ENV` prefix indicates that this comes from an environment variable
+
+### Information stored on running processes
+
+### Information stored on applications (at rest)
+
+### Information stored on documents (at rest)
