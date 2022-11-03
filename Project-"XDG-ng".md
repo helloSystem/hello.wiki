@@ -166,6 +166,18 @@ __As of November 2022, this section reflects an ongoing thought process and desc
 
 ### launch.db
 
+SQLite database used by the system to keep track of where applications are. Table `applications` has only one column that looks like this:
+
+```
+/usr/home/user/Applications/TextEdit.app
+/usr/home/user/Applications/Twinkle.app
+/usr/home/user/Applications/UBports Installer.app
+/Applications/3D Printing/FreeCAD.app
+/Applications/3D Printing/PrusaSlicer.app
+/Applications/3D Printing/Ultimaker Cura.app
+...
+```
+
 ### Information stored on windows
 
 Currently implemented:
