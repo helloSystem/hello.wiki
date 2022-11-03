@@ -186,6 +186,10 @@ SQLite database used by the system to keep track of where applications are. Tabl
 /usr/local/share/applications/goland.desktop
 ```
 
+* Whenever the system "encounters" an application, it adds it to `launch.db`. "Encounters" can mean that the file manager requests a thumbnail for it, the `launch` command launches it, possibly the filesystem indexer sees it, etc.
+* Whenever `launch` tries to launch an entry in `launch.db` that doesn't exist on the filesystem, it removes the entry. Periodically all entries in `launch.db` may be checked to see whether they are orphaned
+* Debatable: How to handle removable disks
+
 ### Information stored on windows
 
 Currently implemented:
