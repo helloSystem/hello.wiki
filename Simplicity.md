@@ -8,8 +8,6 @@ On this page we collect some examples of what we mean by that.
 
 ## Example: Keeping a user process running all the time
 
-Use Case: I want to have `baloo_file` run all the time as a user process, and have it restarted if it crashes.
-
 ### The complicated solution
 
 ```
