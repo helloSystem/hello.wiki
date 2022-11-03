@@ -37,6 +37,7 @@ User sees
 * Documents
 * Folders
 * Windows
+* Icons
 
 The system (also) sees
 * Processes
@@ -50,8 +51,12 @@ The system (also) sees
 
 ### Relationships
 
-* Each application has a version. Multiple versions of the same applications can coexist on the system.
+* Each application has a version
+* Different versions of the same application can coexist on the system
 * Each document has been created by a particular application (the __Creator__)
 * Each document has a certain format (the __MIME Type__ which describes the format of the content)
 * By default, documents should be opened with the Creator
 * Individual documents (not all document that happen to be in the same format) may need to be associated to different applications (or even application versions)
+* Applications have icons; different versions of the same application can have different icons
+* Documents have icons; these describe the Creator and/or the format (a "GIMP PNG" may have a different icon than a "Krita PNG"
+* Applications and Documents can be freely moved around in the file system using the file manager; they cannot be assumed to be at fixed locations in the filesystem
