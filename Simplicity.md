@@ -92,3 +92,30 @@ call 'org.freedesktop.FileManager1.ShowItems' '/usr'
 ```
 
 (As maybe one time in the distant future seen in helloSystem)
+
+## Example: Autostarting an application
+
+```
+[Desktop Entry]
+Version=1.0
+Exec=/System/Dock.AppDir/AppRun
+Terminal=false
+Type=Application
+X-GNOME-Autostart-...=...
+X-KDE-autostart-...=...
+```
+1. Learn about all the fields and what they mean
+1. Write something like the above
+1. Find out how to name this file
+1. Find out where to put this file and save it there
+
+(As seen in xdg)
+
+
+### The simple but powerful solution
+
+```
+ln -s /System/Dock.AppDir /Applications/Autostart
+```
+
+(As seen in helloSystem)
