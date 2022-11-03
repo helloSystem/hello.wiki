@@ -1,4 +1,4 @@
-helloSystem wants to create a simple yet powerful desktop experience.
+helloSystem wants to create a "simple, yet powerful" desktop experience.
 
 * Simplicity wins
 * Less, but better
