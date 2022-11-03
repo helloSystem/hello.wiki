@@ -6,6 +6,20 @@
 * Remove reliance on GLib
 * Make debugging and development faster, simpler, and more fun
 
+## Potentially of interest to
+
+* Haiku
+* SerenityOS
+* Fyne
+* Draco Desktop Environment (**@rodlie**)
+* GNUstep
+* ravynOS
+
+Basically all desktop environments that are not firmly rooted in XDG land.
+
+* Likely not interested: Red Hat, Fedora, GNOME, Gtk, Flatpak, Wayland (firmly in XDG land)
+* Possibly not interested: KDE? (currently in XDG land)
+
 ## Prior Art
 
 ### XDG
