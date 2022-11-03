@@ -34,7 +34,8 @@ helloSystem was partly inspired by my [six-part series about #LinuxUsability](ht
 ## Design principles
 
 * Simplicity wins
-* Make it no more complicated than Macintosh System 1
+* Direct modification of objects (e.g., each object in the filesystem is shown in one place only and has its properties like icons etc. on itself, not in some other files)
+* Make it no more complicated to use than Macintosh System Software 1.x
 * https://github.com/AppImage/AppImageKit/wiki/Design-principles
 * The system = one file
 * Each application = one file
