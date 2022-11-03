@@ -170,12 +170,20 @@ SQLite database used by the system to keep track of where applications are. Tabl
 
 ```
 /usr/home/user/Applications/TextEdit.app
-/usr/home/user/Applications/Twinkle.app
 /usr/home/user/Applications/UBports Installer.app
-/Applications/3D Printing/FreeCAD.app
-/Applications/3D Printing/PrusaSlicer.app
 /Applications/3D Printing/Ultimaker Cura.app
 ...
+/usr/home/user/Downloads/Olive-cbfe4240-Linux-x86_64.AppImage
+/usr/home/user/Downloads/Viper_Browser-1-x86_64.AppImage
+/usr/home/user/Downloads/PhotoTeleport_0.13-0.AppImage
+...
+/usr/home/user/Applications/Linuxulator/Akira.AppDir
+/usr/home/user/Applications/Linuxulator/Brave.AppDir
+/usr/home/user/Applications/Linuxulator/IrScrutinizer.AppDir
+...
+# Debatable, for legacy XDG support
+/usr/local/share/applications/gimp.desktop
+/usr/local/share/applications/goland.desktop
 ```
 
 ### Information stored on windows
