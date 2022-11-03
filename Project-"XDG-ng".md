@@ -168,7 +168,7 @@ __As of November 2022, this section reflects an ongoing thought process and desc
 
 ### Information stored on windows
 
-Example:
+Currently implemented:
 
 ```
 FreeBSD% xprop | grep -i Terminal
@@ -182,6 +182,33 @@ WM_CLASS(STRING) = "qterminal", "qterminal"
 
 ### Information stored on running processes
 
+When an application is launched by the `launch` command, the following environment variables are set:
+* `LAUNCHED_EXECUTABLE`
+* `LAUNCHED_BUNDLE`
+
 ### Information stored on applications (at rest)
 
+Not implemented yet:
+* `version` extattr
+* `can-open` MIME types extattr
+
 ### Information stored on documents (at rest)
+
+Not implemented yet:
+* Colors/emblems extattrs
+* `open-with` extattr
+
+### Information stored on all kinds of files and directories (at rest)
+
+Not implemented yet:
+* Thumbnails as extattrs
+* User-pasted icon as extattr
+* Window and icon positions as extattrs
+* `is-bundle extattr. Speed up Filer. Whenever encountered, try to set `bundle-path`, `bundle-exec`, `bundle-icon`...
+
+### Fallback files for use with extattrs
+
+Needed because not all file systems support extattrs, and we can't write on all volumes (e.g, read only, network shares,...)
+
+Partly implemented:
+* Fallback files that mirror the filesystem hierarchy, on a local filesystem that supports extattrs, like Filer is using for storing window sizes
