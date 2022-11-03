@@ -66,3 +66,25 @@ No one really knows whether `file:///home/user/Music/Herbert Gr\xC3\xB6nemeyer -
 Read the `thumbnail` xattr on `/home/user/Music/Herbert Grönemeyer - Bochum (Remastered 2016)/01 - Bochum (Remastered 2016).mp3`
 
 (As soon seen in helloSystem)
+
+Example: Send a message to a running process
+
+### The complicated solution
+
+```
+$ gdbus call --system \
+    --dest org.freedesktop.FileManager1 \
+    --object-path /org/freedesktop/FileManager1 \ 
+    --method org.freedesktop.FileManager1.ShowItems \ 
+     '["file:///usr"]' "" 
+```
+
+(As seen in D-Bus)
+
+### The simple but powerful solution
+
+```
+call 'org.freedesktop.FileManager1.ShowItems' '/usr'
+```
+
+(As maybe one time in the distant future seen in helloSystem)
