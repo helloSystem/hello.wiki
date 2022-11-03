@@ -37,6 +37,32 @@ WantedBy=multi-user.target
 1. Activate this file using a command that needs to be found out
 1. Start this service using a command that needs to be found out
 
+(As seen in systemd)
+
 ### The simple but powerful solution
 
 `daemon -r baloo_file`
+
+(As seen in FreeBSD)
+
+## Example: Get the thumbnail for a file
+
+### The complicated solution
+
+1. Take the path
+1. Convert it to an URI
+1. Hash the URI with md5
+1. Find out in which multiple locations of indefinitely many possible locations thumbnails are stored
+1. Check each of those locations for potentially matching files
+1. Have an elaborated system in place that changes the thumbnail if the file contents change
+1. Have an elaborated system in place that cleans up thumbnails of deleted files
+
+No one really knows whether `file:///home/user/Music/Herbert Gr\xC3\xB6nemeyer - Bochum (Remastered 2016)/01 - Bochum (Remastered 2016).mp3` is correct, or `c18a5600cbfbe514a6291ad8d28f106e` for that matter.
+
+(As seen in XDG)
+
+### The simple but powerful solution
+
+Read the `thumbnail` xattr on `/home/user/Music/Herbert Grönemeyer - Bochum (Remastered 2016)/01 - Bochum (Remastered 2016).mp3`
+
+(As soon seen in helloSystem)
