@@ -1,7 +1,6 @@
 helloSystem wants to create a simple yet powerful desktop experience.
 
-* It should be no more complex than needed
-* Simple is better than complicated
+* Simplicity wins
 * Less, but better
 * Small tools that each do one job well
 
