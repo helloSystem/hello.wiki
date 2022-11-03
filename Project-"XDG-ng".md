@@ -1,3 +1,5 @@
+__PLEASE NOTE:__ This is work in progress. The project working title "XDG-ng" will change. This set of ideas and the potentially evolving set of specifications is intended to be a simpler but more powerful alternative to the XDG specifications. Implementations may opt to also implement a minimal amount XDG fallbacks for legacy support, although this is not mandatory.
+
 ## Purpose of project "XDG-ng"
 
 * Improve the usability of desktop environments for end users
