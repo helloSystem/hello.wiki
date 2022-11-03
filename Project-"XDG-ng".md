@@ -8,14 +8,14 @@
 
 ## Key realization
 
-freedesktop.org (formerly known as X Desktop Group, hence XDG) standards used to be useful but are technical debt nowadays
+freedesktop.org (formerly known as X Desktop Group, hence XDG) specifications
 
 * Define how most desktop environments currently work under the hood
-* Have specs that address most areas needed to put together desktop environments
+* Address most areas needed to put together desktop environments
 * Are decades old and do not make best use of contemporary technology, e.g., extended attributes
 * Lack concepts integral to the desktop user experience, e.g., application bundles and global menus
 * Make things that should be simple complicated or impossible
-* Seem to be retrofitted to explain how Glib works
+* Seem to be retrofitted to explain how Glib works, are not designed in the Unix philosophy
 
 ## Approach
 
