@@ -158,6 +158,6 @@ Verbs should be implemented as command line tools. Unix philosophy.
 
 * For windows and running applications: Use X11 atoms to store as much information about applications and files directly there as possible. Only if it is missing, request it using `procinfo -e` and similar means.
 
-## Simplicity
+### Simplicity
 
 * No indirections like g_filename_to_uri which only add complicatons. Just use Unix
