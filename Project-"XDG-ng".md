@@ -8,7 +8,7 @@
 
 ## Prior Art
 
-## XDG
+### XDG
 
 freedesktop.org (formerly known as X Desktop Group, hence XDG) specifications
 
@@ -18,6 +18,14 @@ freedesktop.org (formerly known as X Desktop Group, hence XDG) specifications
 * Lack concepts integral to the desktop user experience, e.g., application bundles and global menus
 * Make things that should be simple complicated or impossible
 * Seem to be retrofitted to explain how Glib works, are not designed in the Unix philosophy
+
+### Haiku (inspired by BeOS)
+
+To be written; see https://medium.com/@probonopd/my-sixth-day-with-haiku-under-the-hood-of-resources-icons-and-packages-abec8d0e4ec6
+
+### GNUstep (inspired by NeXTSTEP, OPENSETP, and Mac OS X)
+
+To be written; see https://medium.com/@probonopd/my-sixth-day-with-haiku-under-the-hood-of-resources-icons-and-packages-abec8d0e4ec6
 
 ## Approach
 
