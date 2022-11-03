@@ -10,17 +10,25 @@ __PLEASE NOTE:__ This is work in progress. The project working title "XDG-ng" wi
 
 ## Potentially of interest to
 
-* Haiku
-* SerenityOS
-* Fyne
+* SerenityOS (**@awesomekling**)
+* FyneDesk (**@andydotxyz**)
 * Draco Desktop Environment (**@rodlie**)
-* GNUstep
-* ravynOS
+* Redox OS? (**@jackpot51**)
+* ...
 
 Basically all desktop environments that are not firmly rooted in XDG land.
 
-* Likely not interested: Red Hat, Fedora, GNOME, Gtk, Flatpak, Wayland (firmly in XDG land)
-* Possibly not interested: KDE? (currently in XDG land)
+Might be good to get input from
+* Haiku
+* GNUstep
+* ravynOS (**@mszoek**)
+* ...
+
+Basically all desktop environments that have overcome some or all of the issues of XDG.
+
+Likely not interested
+* Red Hat, Fedora, GNOME, Gtk, Flatpak, Wayland (firmly in XDG land)
+* Unsure: KDE? (currently in XDG land)
 
 ## Prior Art
 
