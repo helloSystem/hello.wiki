@@ -33,13 +33,45 @@ freedesktop.org (formerly known as X Desktop Group, hence XDG) specifications
 * Make things that should be simple complicated or impossible
 * Seem to be retrofitted to explain how Glib works, are not designed in the Unix philosophy
 
+Observations
+* Can't easily have correct app icons for different app versions
+* Can't easily drag a document onto an application to open it
+* Can't easily assign two files of the same MIME type to be opened with two different applications
+* Can't easily handle application bundles (like `.app`, `.AppDir`, `.AppImage`, etc.)
+* Can't easily handle applications that move around in the filesystem
+* Can't easily handle applications that come and go on removable disks
+* Lacks the concept of creator codes, telling the system which application a document was created with
+* Logical objects (such as applications) scattered across different locations in the filesystem (e.g., desktop files, icons, etc.), making it hard to manage logical objects in the file manager
+* Therefore essentially relies on package managers to be viable; not desktop-like at all
+* Depends on legacy formats (`.ini`, `.xml`)
+* Depends on overly complex and not thoroughly undocumented software (e.g., D-Bus)
+* Is centered around how GLib works, but that is not how desktops in general should work
+* Is centered around Linux rather than all Unix-like systems
+* No concept of resources embedded into logical objects (e.g., icon embedded into ELF or icon inside an application bundle)
+* Because the core concepts of how the logical objects that make up a desktop are not working properly, a lot of infrastructure has been built up around XDG, thus making it harded than needed for both developers and users
+
 ### Haiku (inspired by BeOS)
 
 To be written; see https://medium.com/@probonopd/my-sixth-day-with-haiku-under-the-hood-of-resources-icons-and-packages-abec8d0e4ec6
 
-### GNUstep (inspired by NeXTSTEP, OPENSETP, and Mac OS X)
+Observations
+* Concept of resources embedded into files
+* Using extattr for caching information onto files and directories for fast and easy access
+
+### ravynOS/GNUstep (inspired by NeXTSTEP, OPENSETP, and Mac OS X)
 
 To be written; see https://medium.com/@probonopd/my-sixth-day-with-haiku-under-the-hood-of-resources-icons-and-packages-abec8d0e4ec6
+
+Observations
+* Works seamlessly
+* Mechanisms partly undocumented, but can look at how GNUStep and ravynOS do things
+* LaunchServices has an internal database which may be hard to keep in sync with reality; hence can we do better and keep most information on the locical objects themselves?
+* Uses UTIs (Uniform Type Identifier); can be simpler and achieve the same just using MIME types?
+
+### ReactOS (inspired by Windows)
+
+Observations
+* Works more seamlessly than XDG
 
 ## Approach
 
