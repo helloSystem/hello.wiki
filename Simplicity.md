@@ -81,7 +81,7 @@ $ gdbus call --system \
      '["file:///usr"]' "" 
 ```
 
-Note that the exact same combination of `org', 'freedesktop', 'FileManager1` has to be used no less than three(!) times in different(!) notiations.
+Note that the exact same combination of `org`, `freedesktop`, and `FileManager1` has to be used no less than three(!) times in different(!) notiations.
 
 (As seen in D-Bus)
 
