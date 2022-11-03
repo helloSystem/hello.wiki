@@ -65,7 +65,7 @@ Read the `thumbnail` xattr on `/home/user/Music/Herbert Grönemeyer - Bochum (Re
 
 (As soon seen in helloSystem)
 
-## Example: Telling the file manager to show a folder
+## Example: Telling the file manager to open a folder
 
 ### The complicated solution
 
