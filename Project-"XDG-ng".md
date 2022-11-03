@@ -6,7 +6,9 @@
 * Remove reliance on GLib
 * Make debugging and development faster, simpler, and more fun
 
-## Key realization
+## Prior Art
+
+## XDG
 
 freedesktop.org (formerly known as X Desktop Group, hence XDG) specifications
 
@@ -23,3 +25,33 @@ freedesktop.org (formerly known as X Desktop Group, hence XDG) specifications
 * Think entirely independently of any particular existing desktop environment
 * Propose simpler, more robust, more contemporary solutions for each of the XDG specifications, ideally in less than 10% of the length and complexity of the corresponding XDG specification
 * Propose solutions for areas the XDG specifications fail to address
+
+## First Principles
+
+###
+
+### Objects
+
+User sees
+* Applications
+* Documents
+* Folders
+* Windows
+
+The system (also) sees
+* Processes
+* Files
+* Directories
+
+### Verbs
+
+* **Launch** an application
+* **Open** a document (with an application)
+
+### Relationships
+
+* Each application has a version. Multiple versions of the same applications can coexist on the system.
+* Each document has been created by a particular application (the __Creator__)
+* Each document has a certain format (the __MIME Type__ which describes the format of the content)
+* By default, documents should be opened with the Creator
+* Individual documents (not all document that happen to be in the same format) may need to be associated to different applications (or even application versions)
