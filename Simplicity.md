@@ -1,8 +1,8 @@
 helloSystem wants to create a "simple, yet powerful" desktop experience.
 
+* Design is how it works, not just how it looks
 * Simplicity wins
 * Less, but better
-* Small tools that each do one job well
 
 On this page we collect some examples of what we mean by that.
 
