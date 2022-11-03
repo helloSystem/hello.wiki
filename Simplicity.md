@@ -1,6 +1,9 @@
 helloSystem wants to create a simple yet powerful desktop experience.
 
-It should be no more complex than needed. Simple is better than complicated. Less is more.
+* It should be no more complex than needed
+* Simple is better than complicated
+* Less, but better
+* Small tools that each do one job well
 
 On this page we collect some examples of what we mean by that.
 
