@@ -67,9 +67,13 @@ Read the `thumbnail` xattr on `/home/user/Music/Herbert Grönemeyer - Bochum (Re
 
 (As soon seen in helloSystem)
 
-Example: Send a message to a running process
+## Example: Send a message to a running process
 
 ### The complicated solution
+
+1. Understand the concepts of interfaces, paths, objects, methods, and whatnot
+2. Write an XML file
+3. Execute
 
 ```
 $ gdbus call --system \
