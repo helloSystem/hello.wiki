@@ -6,7 +6,7 @@ helloSystem wants to create a simple yet powerful desktop experience.
 
 On this page we collect some examples of what we mean by that.
 
-## Example: Keep a user process running all the time
+## Example: Keeping a user process running all the time
 
 Use Case: I want to have `baloo_file` run all the time as a user process, and have it restarted if it crashes.
 
@@ -45,7 +45,7 @@ WantedBy=multi-user.target
 
 (As seen in FreeBSD)
 
-## Example: Get the thumbnail for a file
+## Example: Getting the thumbnail for a file
 
 ### The complicated solution
 
@@ -67,7 +67,7 @@ Read the `thumbnail` xattr on `/home/user/Music/Herbert Grönemeyer - Bochum (Re
 
 (As soon seen in helloSystem)
 
-## Example: Send a message to a running process
+## Example: Telling the file manager to show a folder
 
 ### The complicated solution
 
