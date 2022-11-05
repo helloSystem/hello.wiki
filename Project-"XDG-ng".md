@@ -222,17 +222,21 @@ When an application is launched by the `launch` command, the following environme
 
 ### Information stored on applications (at rest)
 
-Not implemented yet:
-* `version` extattr
+Implemented in `open`:
 * `can-open` extattr with `;` separated list of MIME types (mirrored to `.app/Resources/can-open` fallback file for robustness)
 
-If the extattrs don't exist, the system sets them based on the information contained in the fallback text file.
+Not implemented yet:
+* `version` extattr
+
+If the extattrs don't exist, the system shall set them based on the information contained in the fallback text file whenever it encounters an application in `launch.db` that doesn't have them set already.
 
 ### Information stored on documents (at rest)
 
+Implemented in `open`:
+* `open-with` extattr
+
 Not implemented yet:
 * Colors/emblems extattrs
-* `open-with` extattr
 
 ### Information stored on all kinds of files and directories (at rest)
 
@@ -240,7 +244,7 @@ Not implemented yet:
 * Thumbnails as extattrs
 * User-pasted icon as extattr
 * Window and icon positions as extattrs
-* `is-bundle extattr. Speed up Filer. Whenever encountered, try to set `bundle-path`, `bundle-exec`, `bundle-icon`...
+* `is-bundle extattr`. Speed up Filer. Whenever encountered, try to set `bundle-path`, `bundle-exec`, `bundle-icon`...
 
 ### Fallback files for use with extattrs
 
