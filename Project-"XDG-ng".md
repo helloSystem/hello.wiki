@@ -43,6 +43,8 @@ freedesktop.org (formerly known as X Desktop Group, hence XDG) specifications
 * Make things that should be simple complicated or impossible
 * Seem to be retrofitted to explain how Glib works, are not designed in the Unix philosophy
 
+There is a [wiki page](https://www.freedesktop.org/wiki/CommonExtendedAttributes/) which talks about `user.creator` extattr, but it doesn't seem it has become part of any XDG specification.
+
 Observations
 * Can't easily have correct app icons for different app versions
 * Can't easily drag a document onto an application to open it
