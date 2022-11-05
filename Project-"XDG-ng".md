@@ -245,8 +245,11 @@ Not implemented yet:
 Not implemented yet:
 * Thumbnails as extattrs
 * User-pasted icon as extattr
+* User entered comment as extattr (`user.xdg.comment` has been _proposed_ - by whom?)
+* Download URL location as extattr (`user.xdg.origin.url` has been _proposed_ - by whom?)
 * Window and icon positions as extattrs
 * `is-bundle extattr`. Speed up Filer. Whenever encountered, try to set `bundle-path`, `bundle-exec`, `bundle-icon`...
+* Name(!) of the creating application (`user.xdg.publisher` has been _proposed_ - by whom?)
 
 ### Fallback files for use with extattrs
 
