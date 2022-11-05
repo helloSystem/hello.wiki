@@ -40,6 +40,7 @@ In preparation of moving away from XDG specifications, [new infrastructure](http
 ### Applications
 
 * Now comes with the __Trojitá__ e-mail application in the menu (needs to be downloaded prior to first use)
+* GPU acceleration is now enabled for WebEngine based browsers such as __Falkon__, thanks __@jsm222__
 
 ### Bugfixes
 
@@ -55,6 +56,10 @@ In preparation of moving away from XDG specifications, [new infrastructure](http
 * Filer now raises the window to the foreground when "Show in Filer" is used (e.g., when Shift-clicking on a filesystem search result in the Search menu) and when one clicks, e.g., on the "Home" icon in the Dock while an application is in the foreground
 * Applications launched through `app-placeholder` are not wrapped in 2 layers of `launch` anymore
 * The 'Delete' key now works in `zsh`
+
+### Infrastructure
+
+* Cross-platform buildability can now be tested easily on FreeBSD in lightweight [Alpine Linux chroot](https://hellosystem.github.io/docs/developer/linux) using the Linuxulator
 
 ### TODO
 
