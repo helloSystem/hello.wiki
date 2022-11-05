@@ -228,7 +228,7 @@ Implemented in `open`:
 Not implemented yet:
 * `version` extattr
 
-If the extattrs don't exist, the system shall set them based on the information contained in the fallback text file whenever it encounters an application in `launch.db` that doesn't have them set already.
+Whenever the system encounters an application in `launch.db` that doesn't have these extattrs set already, it shall set them based on the information contained in the fallback text file(s).
 
 ### Information stored on documents (at rest)
 
