@@ -224,7 +224,9 @@ When an application is launched by the `launch` command, the following environme
 
 Not implemented yet:
 * `version` extattr
-* `can-open` MIME types extattr
+* `can-open` extattr with `;` separated list of MIME types (mirrored to `.app/Resources/can-open` fallback file for robustness)
+
+If the extattrs don't exist, the system sets them based on the information contained in the fallback text file.
 
 ### Information stored on documents (at rest)
 
