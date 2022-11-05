@@ -27,6 +27,15 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Dock is no longer automatically started (you can still start it manually or add a symlink to it in `/Applications/Autostart`)
 * Filer now shows EPUB e-book files with their cover image, thanks __@marianosimone__
 * Launching an already-running application now brings all windows of that application to the front instead of starting another process
+* Clicking on the time in the Menu shows detailed date including weekday and time including time zone
+
+### Desktop infrastructure
+
+In preparation of moving away from XDG specifications, [new infrastructure](https://github.com/helloSystem/hello/wiki/Project-%22XDG-ng%22) is being developed. This is highly experimental and subject to frequent change at the moment.
+* `launch.db` keeps track of all applications the system encounters
+* `launch` uses `launch.db` to find an application that can be launched when a full path is not supplied
+* `open` uses `launch.db` to find an application to open a document with
+* `bundle-thumbnailer` adds applications to `launch.db` whenever Filer encounters them  __XXXXX To be renamed? XXXXX__
 
 ### Applications
 
@@ -56,6 +65,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 ### Known Issues
 
 * Uses `drm-510-kmod` from https://github.com/helloSystem/drm-510-kmod-FreeBSD-13/ rather than from FreeBSD packages since it is not available there yet
+* mp3 thumbnailer does not size down the thumbnails, resulting in large file sizes
 
 ## 0.7.0
 
