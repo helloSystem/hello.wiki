@@ -56,6 +56,7 @@ In preparation of moving away from XDG specifications, [new infrastructure](http
 * Filer now raises the window to the foreground when "Show in Filer" is used (e.g., when Shift-clicking on a filesystem search result in the Search menu) and when one clicks, e.g., on the "Home" icon in the Dock while an application is in the foreground
 * Applications launched through `app-placeholder` are not wrapped in 2 layers of `launch` anymore
 * The 'Delete' key now works in `zsh`
+* Improved stability of the Live ISO by not using `unionfs -o below`, thanks __@michaeldexter__
 
 ### Infrastructure
 
