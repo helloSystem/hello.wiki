@@ -1,4 +1,6 @@
-macOS sets the EFI NVRAM variable `` to persist the keyboard layout across different boot volumes. In the interest of interoperability, other operating sysems may want use this information for preselecting a "best guess" xkbmap layout and locale.
+# `7c436110-ab2a-4bbb-a880-fe41995c9f82-prev-lang:kbd`
+
+macOS sets the EFI NVRAM variable `7c436110-ab2a-4bbb-a880-fe41995c9f82-prev-lang:kbd` to persist the keyboard layout across different boot volumes. In the interest of interoperability, other operating sysems may want use this information for preselecting a "best guess" xkbmap layout and locale.
 
 |EFI value|Nice Name|_Equivalent xkbmap layout_|_xkbmap model_|`country_LANG` _locale_|
 |---|---|---|---|---|
