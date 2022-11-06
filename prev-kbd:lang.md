@@ -44,7 +44,7 @@ macOS sets the EFI NVRAM variable `` to persist the keyboard layout across diffe
 |`en_CA:29`|Canadian||||
 |`da:9`|Danish||||
 |`nl:26`|Dutch||||
-|`fi:17`|Finnish||||
+|`fi:17`|Finnish|||fi|
 |`fr:60`|French-PC||||
 |`fr:1111`|French - numerical||||
 |`fr:1`|French|fr||fr_FR|
@@ -52,17 +52,17 @@ macOS sets the EFI NVRAM variable `` to persist the keyboard layout across diffe
 |`en:50`|Irish||||
 |`it:223`|Italian - Pro||||
 |`it:4`|Italian|it||it_IT|
-|`nb:12`|Norwegian||||
-|`pt_PT:10`|Portuguese||||
+|`nb:12`|Norwegian|||nb|
+|`pt_PT:10`|Portuguese|||pt_PT|
 |`es:87`|Spanish - ISO||||
-|`es:8`|Spanish||||
+|`es:8`|Spanish|||es|
 |`sv:7`|Swedish - Pro||||
-|`sv:224`|Swedish||||
-|`fr_CH:18`|Swiss French||||
-|`de_CH:19`|Swiss German||||
+|`sv:224`|Swedish|||se|
+|`fr_CH:18`|Swiss French|||fr_CH|
+|`de_CH:19`|Swiss German|||de_CH|
 |`to:88`|Tongan||||
-|`en_US:0`|U.S||||
-|`en_US:15000`|USInternational-PC||||
+|`en_US:0`|U.S|||en_US|
+|`en_US:15000`|USInternational-PC|||en_US|
 |`ko:-17409`|2SetHangul||||
 |`fa:-2902`|Afghan Dari||||
 |`ps:-2904`|Afghan Pashto||||
