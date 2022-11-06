@@ -4,6 +4,8 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ## Pre-0.8.0
 
+![image](https://user-images.githubusercontent.com/2480569/200164591-313eb25d-f5f8-4d15-a222-61d7d0caf498.png)
+
 ### Core system
 
 * helloSystem is now based on **FreeBSD 13.1-RELEASE**
