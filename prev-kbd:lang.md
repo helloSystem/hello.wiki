@@ -37,9 +37,9 @@ macOS sets the EFI NVRAM variable `` to persist the keyboard layout across diffe
 |`nl_BE:6`|Belgian||||
 |`pt_BR:128`|Brazilian-ABNT2||||
 |`pt_BR:72`|Brazilian - Pro||||
-|`pt_BR:71`|Brazilian||||
+|`pt_BR:71`|Brazilian|||pt_BR|
 |`en_GB:250`|British-PC||||
-|`en_GB:2`|British||||
+|`en_GB:2`|British|||en_GB|
 |`fr_CA:80`|Canadian - CSA||||
 |`en_CA:29`|Canadian||||
 |`da:9`|Danish||||
