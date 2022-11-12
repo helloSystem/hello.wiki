@@ -40,6 +40,7 @@ In preparation of moving away from XDG specifications, [new infrastructure](http
 * `open` uses `launch.db` to find an application to open a document with
 * `bundle-thumbnailer` adds applications to `launch.db` whenever Filer encounters them  __XXXXX To be renamed? XXXXX__
 * Filer does not use `network:///` anymore. Instead, it uses `launch Zeroconf`
+* Filer does not use `computer:///` anymore. Instead, it opens a window at `/`
 * Zeroconf.app now can use `sshfs` to connect to network shares via sftp
 
 ### Applications
