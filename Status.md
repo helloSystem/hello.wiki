@@ -39,6 +39,8 @@ In preparation of moving away from XDG specifications, [new infrastructure](http
 * `launch` uses `launch.db` to find an application that can be launched when a full path is not supplied
 * `open` uses `launch.db` to find an application to open a document with
 * `bundle-thumbnailer` adds applications to `launch.db` whenever Filer encounters them  __XXXXX To be renamed? XXXXX__
+* Filer does not use `network:///` anymore. Instead, it uses `launch Zeroconf`
+* Zeroconf.app now can use `sshfs` to connect to network shares via sftp
 
 ### Applications
 
@@ -60,6 +62,7 @@ In preparation of moving away from XDG specifications, [new infrastructure](http
 * Applications launched through `app-placeholder` are not wrapped in 2 layers of `launch` anymore
 * The 'Delete' key now works in `zsh`
 * Improved stability of the Live ISO by not using `unionfs -o below`, thanks __@michaeldexter__
+* Menu performance has been significantly improved by importing the menus coming from applications via D-Bus directly into the global menu, thanks __@jsm222__
 
 ### Infrastructure
 
