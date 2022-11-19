@@ -103,7 +103,7 @@ NeXTSTEP 1.0 filesystem in Terminal vs. Directory Browser GUI
 
 #### GNUstep
 
-[GNUstep](http://www.gnustep.org/) is a ramework for GUI desktop applications and server applications that closely follows Apple's Cocoa APIs and is portable to a variety of platforms and architectures. According to its homepage, "the completion of a desktop environment is done by other projects like the The GNUstep Application Project or Etoile".
+[GNUstep](http://www.gnustep.org/) is a framework for GUI desktop applications and server applications that closely follows Apple's Cocoa APIs and is portable to a variety of platforms and architectures. According to its homepage, "the completion of a desktop environment is done by other projects like the The GNUstep Application Project or Etoile".
 
 #### Mac OS X
 
