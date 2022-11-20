@@ -38,7 +38,7 @@ In preparation of moving away from XDG specifications, [new infrastructure](http
 * `launch.db` keeps track of all applications the system encounters
 * `launch` uses `launch.db` to find an application that can be launched when a full path is not supplied
 * `open` uses `launch.db` to find an application to open a document with
-* `bundle-thumbnailer` adds applications to `launch.db` whenever Filer encounters them  __XXXXX To be renamed? XXXXX__
+* Applications are added to `launch.db` whenever Filer encounters them (implementation details might still change)
 * Filer does not use `network://` anymore. Instead, it uses `launch Zeroconf`
 * Filer does not use `computer://` anymore. Instead, it opens a window at `/`
 * Filer does not use `trash://` anymore. Instead, it opens a window at the actual location of the Trash
