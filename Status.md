@@ -50,6 +50,7 @@ In preparation of moving away from XDG specifications, [new infrastructure](http
 
 * Now comes with the __Trojitá__ e-mail application in the menu (needs to be downloaded prior to first use)
 * GPU acceleration is now enabled for WebEngine based browsers such as __Falkon__, thanks __@jsm222__
+* When documents are double-clicked for which an application can be downloaded (e.g., `.docx`, `.stl`,..., offer to download the application
 
 ### Bugfixes
 
