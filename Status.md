@@ -37,7 +37,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ### Desktop infrastructure
 
-In preparation of moving away from XDG specifications, [new infrastructure](https://github.com/helloSystem/hello/wiki/Project-%22XDG-ng%22) is being developed. This is highly experimental and subject to frequent change at the moment.
+In preparation of supporting XDG specifications only as a fallback, [new infrastructure](https://github.com/helloSystem/hello/wiki/Project-%22XDG-ng%22) for launching applications and opening files is being introduced. This is currently subject to frequent changes.
 * `launch.db` keeps track of all applications the system encounters
 * `launch` uses `launch.db` to find an application that can be launched when a full path is not supplied
 * `open` uses `launch.db` to find an application to open a document with
