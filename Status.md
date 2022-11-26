@@ -31,6 +31,9 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Filer now shows EPUB e-book files with their cover image, thanks __@marianosimone__
 * Launching an already-running application now brings all windows of that application to the front instead of starting another process
 * Clicking on the time in the Menu shows detailed date including weekday and time including time zone
+* Filer can now copy files to disk by dragging them to the disk on the desktop
+* Filer can now put items into the Trash by dragging them to the Trash
+* Filer can now eject disks by dragging them to the Trash
 
 ### Desktop infrastructure
 
@@ -43,7 +46,6 @@ In preparation of moving away from XDG specifications, [new infrastructure](http
 * Filer does not use `computer://` anymore. Instead, it opens a window at `/`
 * Filer does not use `trash://` anymore. Instead, it opens a window at the actual location of the Trash
 * Filer does not rely on gvfs anymore. As a result, helloDesktop now needs far fewer processes running
-* Filer can now copy files to disk by dragging them to the disk on the desktop
 * Zeroconf.app now can use `sshfs` to connect to network shares via sftp
 
 ### Applications
