@@ -71,6 +71,7 @@ In preparation of supporting XDG specifications only as a fallback, [new infrast
 * The 'Delete' key now works in `zsh`
 * Improved stability of the Live ISO by not using `unionfs -o below`, thanks __@michaeldexter__
 * Menu performance has been significantly improved by importing the menus coming from applications via D-Bus directly into the global menu, thanks __@jsm222__
+* Installing the GIMP application no longer stalls at 100%
 
 ### Infrastructure
 
