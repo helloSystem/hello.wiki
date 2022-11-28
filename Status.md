@@ -35,6 +35,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Filer can now put items into the Trash by dragging them to the Trash
 * Filer can now eject disks by dragging them to the Trash
 * Documents can now be opened by drag-and-drop on applications (or symlinks of applications) in Filer
+* Menu now provides default File and Edit menus in case the application does not provide any menus
 
 ### Desktop infrastructure
 
