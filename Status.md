@@ -52,6 +52,7 @@ In preparation of supporting XDG specifications only as a fallback, [new infrast
 * Filer does not use `trash://` anymore. Instead, it opens a window at the actual location of the Trash
 * Filer does not rely on gvfs anymore. As a result, helloDesktop now needs far fewer processes running
 * Zeroconf.app now can use `sshfs` to connect to network shares via sftp
+* Filer now creates shortcuts when URLs are dropped onto the desktop or onto the white area in a folder window
 
 ### Applications
 
