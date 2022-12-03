@@ -14,6 +14,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Using `drm-510-kmod` to support recent Intel GPUs like Intel TigerLake-LP GT2 [Iris Xe Graphics] (as found in the [Framework](http://frame.work) Laptop with 11th Gen Intel® Core™) __NOTE:__ Does not work yet on the [Framework](http://frame.work) Mainboard with a HDMI display attached over a USB-3 hub (that supports DP altmode)
 * The `launch` command, which is used troughout the system to launch applications, now uses a database of application bundles on the system (`launch.db`)
 * __VirtualBox Guest Additions__ are preinstalled and enabled, providing for seamless resizing of the screen, copy & paste, etc. when running in VirtualBox
+* If the language cannot be inferred from the `prev-lang:kbd` EFI variable (which is set by Mac OS X) or from an attached [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) (which communicates its language to the system), then the user is asked to select a system language
 
 ### User Interface
 
