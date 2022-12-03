@@ -15,7 +15,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * The `launch` command, which is used troughout the system to launch applications, now uses a database of application bundles on the system (`launch.db`)
 * __VirtualBox Guest Additions__ are preinstalled and enabled, providing for seamless resizing of the screen, copy & paste, etc. when running in VirtualBox
 * If the language cannot be inferred from the `prev-lang:kbd` EFI variable (which is set by Mac OS X) or from an attached [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) (which communicates its language to the system), then the user is asked to select a system language
-* The Keyboard preferences application writes the selected keyboard layout to the EFI NVRAM variable `7c436110-ab2a-4bbb-a880-fe41995c9f82-prev-lang:kbd`
+* The Keyboard preferences application writes the selected keyboard layout to the EFI NVRAM variable `7c436110-ab2a-4bbb-a880-fe41995c9f82-prev-lang:kbd` (where it persists across reboots and some operating systems)
 
 ### User Interface
 
