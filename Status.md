@@ -16,6 +16,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * __VirtualBox Guest Additions__ are preinstalled and enabled, providing for seamless resizing of the screen, copy & paste, etc. when running in VirtualBox
 * If the language cannot be inferred from the `prev-lang:kbd` EFI variable (which is set by Mac OS X) or from an attached [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) (which communicates its language to the system, as all keyboards should do but don't), then the user is asked to select a system language
 * The Keyboard preferences application writes the selected keyboard layout to the EFI NVRAM variable `prev-lang:kbd` (where it persists across reboots and some operating systems)
+* **MIDI controllers** (e.g., keyboards) attached to the computer via USB should now be made available to ALSA MIDI supporting applications automatically, thanks __@hselasky__ for `alsa-seq-server`
 
 ### User Interface
 
@@ -39,6 +40,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Documents can now be opened by drag-and-drop on applications (or symlinks of applications) in Filer
 * Menu now provides default File and Edit menus in case the application does not provide any menus
 * Filer now has __spring-loaded folders__: Drag an object over a folder, wait for a short while, and the folder will open automatically
+* Filer now shows emblems on folders that are under git version control
 
 ### Desktop infrastructure
 
@@ -84,15 +86,10 @@ In preparation of supporting XDG specifications only as a fallback, [new infrast
 
 * Cross-platform buildability can now be tested easily on FreeBSD in lightweight [Alpine Linux chroot](https://hellosystem.github.io/docs/developer/linux) using the Linuxulator
 
-### TODO
-
-* **Verify that Intel, AMD, Nvidia GPU drivers are still working. Apparently 13.1 has caused breakage (again!)**
-* **MIDI controllers** (e.g., keyboards) attached to the computer via USB should now be made available to ALSA MIDI supporting applications automatically
-* Fix __Network.app__, https://github.com/helloSystem/ISO/issues/378
-* Filer now shows emblems on folders that are under git version control **TODO**: Ship icon and retest on ISO
-
 ### Known Issues
 
+* The user interface may occasionally become unresponsive for up to one minute, https://github.com/helloSystem/Menu/issues/123
+* __Network.app__ may fail to show wireless networks, https://github.com/helloSystem/ISO/issues/378
 * Uses `drm-510-kmod` from https://github.com/helloSystem/drm-510-kmod-FreeBSD-13/ rather than from FreeBSD packages since it is not available there yet
 * mp3 thumbnailer does not size down the thumbnails, resulting in large file sizes
 
