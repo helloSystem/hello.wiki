@@ -93,6 +93,7 @@ In preparation of supporting XDG specifications only as a fallback, [new infrast
 * Uses `drm-510-kmod` from https://github.com/helloSystem/drm-510-kmod-FreeBSD-13/ rather than from FreeBSD packages since it is not available there yet
 * mp3 thumbnailer does not size down the thumbnails, resulting in large file sizes
 * Command+Shift+3 does not make a screenshot
+* USB SD card readers can make the system unbootable or can reboot a running system
 
 ## 0.7.0
 
