@@ -90,6 +90,7 @@ In preparation of supporting XDG specifications only as a fallback, [new infrast
 * __Network.app__ may fail to show wireless networks, https://github.com/helloSystem/ISO/issues/378
 * Uses `drm-510-kmod` from https://github.com/helloSystem/drm-510-kmod-FreeBSD-13/ rather than from FreeBSD packages since it is not available there yet
 * mp3 thumbnailer does not size down the thumbnails, resulting in large file sizes
+* Command+Shift+3 does not make a screenshot
 
 ## 0.7.0
 
