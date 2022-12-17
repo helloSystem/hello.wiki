@@ -35,7 +35,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Filer can now copy files to disk by dragging them to the disk on the desktop
 * Filer can now put items into the Trash by dragging them to the Trash
 * Filer can now eject disks by dragging them to the Trash
-* Documents can now be opened by drag-and-drop on applications (or symlinks of applications) in Filer
+* Documents can now be opened by __drag-and-drop on applications__ (or symlinks of applications) in Filer
 * Menu now provides default File and Edit menus in case the application does not provide any menus
 * Filer now has __spring-loaded folders__: Drag an object over a folder, wait for a short while, and the folder will open automatically
 * Filer now shows emblems on folders that are under git version control
