@@ -4,7 +4,8 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ## 0.8.0
 
-Showstoppers
+### Showstoppers
+
 * Keyboard autodetection fails https://github.com/helloSystem/ISO/issues/445
 * 1Q2023 packages, some Intel GPUs: Crash, Freeze in OpenGL initialization detected https://github.com/helloSystem/ISO/issues/444
 
