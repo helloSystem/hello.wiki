@@ -7,8 +7,9 @@ Experimental and release builds of the Live ISO are available at https://github.
 ### Showstoppers
 
 * Keyboard autodetection fails https://github.com/helloSystem/ISO/issues/445
-* 1Q2023 packages, some Intel GPUs: Crash, Freeze in OpenGL initialization detected https://github.com/helloSystem/ISO/issues/444
+* 2023Q1 packages, some Intel GPUs: Crash, Freeze in OpenGL initialization detected https://github.com/helloSystem/ISO/issues/444
 * Volume keys don't work
+* Need to recheck Zeroconf.app
 
 ![image](https://user-images.githubusercontent.com/2480569/208246912-c82e007b-b7c3-49e4-97b8-fd68395298ab.png)
 
