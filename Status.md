@@ -4,12 +4,6 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ## 0.8.0
 
-### Showstoppers
-
-* Keyboard autodetection fails https://github.com/helloSystem/ISO/issues/445
-* Volume keys don't work
-* Need to recheck Zeroconf.app
-
 ![image](https://user-images.githubusercontent.com/2480569/208246912-c82e007b-b7c3-49e4-97b8-fd68395298ab.png)
 
 ### Core system
@@ -94,9 +88,7 @@ In preparation of supporting XDG specifications only as a fallback, [new infrast
 
 ### Known Issues
 
-* The user interface may occasionally become unresponsive for up to one minute, https://github.com/helloSystem/Menu/issues/123
-* __Network.app__ may fail to show wireless networks, https://github.com/helloSystem/ISO/issues/378
-* Uses `drm-510-kmod` from https://github.com/helloSystem/drm-510-kmod-FreeBSD-13/ rather than from FreeBSD packages since it is not available there yet
+* Volume keys and brightness keys don't work
 * mp3 thumbnailer does not size down the thumbnails, resulting in large file sizes
 * Command+Shift+3 does not make a screenshot
 * USB SD card readers can make the system unbootable or can reboot a running system
