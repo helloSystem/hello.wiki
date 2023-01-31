@@ -2,6 +2,16 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 # Changelog
 
+## pre-0.9.0
+
+### Core system
+
+* USB tethering of Android phones to use their WLAN and cellular connectivity with helloSystem now "just works"
+
+### User Interface
+
+* USB sound devices are now shown with their vendor and model in the Volume menu
+
 ## 0.8.0
 
 ![image](https://user-images.githubusercontent.com/2480569/213884846-9bbe1384-61e5-45c5-a628-92a7be5ddb43.png)
