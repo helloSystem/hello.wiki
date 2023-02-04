@@ -7,6 +7,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 ### Core system
 
 * USB tethering of Android phones to use their WLAN and cellular connectivity with helloSystem now "just works"
+* 5.1 audio systems, e.g., BOSE Companion 5 (USB) now work out of the box
 
 ### User Interface
 
