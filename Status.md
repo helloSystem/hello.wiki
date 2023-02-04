@@ -13,6 +13,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 * USB sound devices are now shown with their vendor and model in the Volume menu
 * Handle already-running installations more gracefully when trying to install applications, thanks __@CocoCR300__
+* Improved "About This Computer" dialog, thanks __@CocoCR300__
 
 ## 0.8.0
 
