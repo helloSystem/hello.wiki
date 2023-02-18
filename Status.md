@@ -2,7 +2,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 # Changelog
 
-## pre-0.9.0
+## pre-0.8.1
 
 ### Core system
 
@@ -15,6 +15,10 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Handle already-running installations more gracefully when trying to install applications, thanks __@CocoCR300__
 * Improved "About This Computer" dialog, thanks __@CocoCR300__
 * "About This Computer" now also shows information about the Xorg GPU driver being used
+
+### Bugfixes
+
+* Hardware Probe now succeeds when the `LANG` environment variable is set to `en`, as is the default when the keyboard language was not autodetected
 
 ## 0.8.0
 
