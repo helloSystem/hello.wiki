@@ -45,6 +45,7 @@ Overall, helloSystem should be looked at from the perspective of a long-time Mac
 ### Address [Bryan Lunduke review](https://www.youtube.com/watch?v=3hm9oEFkbxE)
 
 - [ ] Appeal visually more to System 7 (as opposed to Mac OS X) switchers. As Tog pointed out back in 2000, Mac OS X never quite managed to be entirely "Mac-like". We have already started down this path, by retiring the Dock in favor of the right-hand appliations menu, and by switching to Spatial Filer by default (although its implementation is not complete yet)
+- [ ] "Sound was a nightmare" (possibly follow up with Bryan Lunduke on his particular sound hardware)
 
 ## pre-0.8.1
 
