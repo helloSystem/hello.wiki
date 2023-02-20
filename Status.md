@@ -2,6 +2,46 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 # Changelog
 
+## pre-0.9.0
+
+Address [DistroWatch review of helloSystem 0.8.0](https://distrowatch.com/weekly.php?issue=20230220) issues
+
+- [ ] Rename "Install FreeBSD" to "Install helloSystem"
+- [ ] Put a link to "Install helloSystem" onto desktop
+- [ ] Do not ask for the language again following installation (it needs to be carried over)
+- [ ] Mention in language selector screen that this is shown only because [the EFI NVRAM variable](https://github.com/helloSystem/hello/wiki/EFI-NVRAM) is missing and no [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) was found (which allows language autodetection)
+- [ ] Remove virtualization warning for VirtualBox
+- [ ] Enable swap upon installation
+- [ ] Test restarting the computer
+- [ ] Test installing and running GIMP (does it show "perl failed"?)
+- [ ] "display configuration module opens a window which simply displays a Python trackback error" (cannot reproduce) ([Source](https://distrowatch.com/weekly.php?issue=20230220))
+- [ ] Password dialog should never say "Enter password to run Password command."
+- [ ] Password dialog should work correctly when the user cancels it
+- [ ] Password dialog should show clear error when the user enters wrong password
+- [ ] tet `top` command (Does it say "invalid locale" when no [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) is attached and [the EFI NVRAM variable](https://github.com/helloSystem/hello/wiki/EFI-NVRAM) is not set?
+- [ ] Find a solution to make Ctrl-C and Ctrl-Z work in QTerminal even though Ctrl and Alt are swapped system-wide (currently, you have to press Shift in addition which is not discoverable)
+- [ ] Find a way to bring up the FreeBSD bootloader (with the possibility to select Boot Environments) only if a key is pressed during boot (because normally we strive for a zero-text boot experience)
+- [ ] Consider moving QTerminal to Developer
+- [ ] Show overall CPU and memory consumption statistics for the whole system are not shown in the process monitor
+- [ ] Check that if SSH login was not selected during installation, it is not running and enabled in the installed system
+
+Why did KWin and Menu crash in the DistroWatch review? Maybe we should not allow software installations in Live system mode?
+
+What will not change
+
+The [DistroWatch review of helloSystem 0.8.0](https://distrowatch.com/weekly.php?issue=20230220) makes some points which already work as designed.
+
+* The menu is called a "panel". Whenever someone talks about a "panel" instead of "the menu", you know they have not grown up using a Macintosh.
+* "The default file manager, Filer, is quite simple. Its window is plain and mostly empty, simply showing a list (or grid) of files and folders in a directory." What else should a file manager show if an empty folder is opened than a blank window? Like a text editor shows a blank window when you open a text file with nothing in it.
+* "Default virtual terminal displays a blinding white background with white text, which isn't particularly pleasant to use". This was the breakthrough of the Macintosh: Black text on white background, like on paper. A true revelation coming from amber or green MS-DOS PC screens. 
+* "I was unable to right-click on launchers in the System menu to add them to the desktop." What is a "launcher"?  helloSystem only knows symlinks to applications. Which can easily be created by dragging and dropping an application from its folder to the dektop.
+* The Dock will not come back by default. It is still available in /System for those who need it. It never was part of the original Macintosh, and was only later bolted on top of the experience. helloSystem allows to switch between applications like on System 7, saving precious screen real estate at the bottom of the screen
+* "no unified settings panel". helloSystem has /Applications/Preferences, each is its own little application. Much simpler, and more like control panels in System 7.
+* "the window control buttons don't imitate macOS". helloSystem is not there to "imitate" anything. It is there to provide an environment in which switchers from the Mac (who are alienated by today's "Big Brother" Apple) can feel instantly at home, but without doing anything 1:1 the same way.
+* "software centre". Never trust centralized app stores! In the 80s, 90s, early 2000s "sideloade
+
+Overall, helloSystem should be looked at from the perspective of a long-time Mac user (going back to the System 7 days) who wants an easy launcher for the open source replacements for Photoshop, InDesign, Illustrator, Premiere, etc.
+
 ## pre-0.8.1
 
 ### Core system
