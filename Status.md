@@ -24,6 +24,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 - [ ] Consider moving QTerminal to Developer
 - [ ] Show overall CPU and memory consumption statistics for the whole system are not shown in the process monitor
 - [ ] Check that if SSH login was not selected during installation, it is not running and enabled in the installed system
+- [ ] Similar to the virtualization warning, bring up a warning if GPU acceleration is not available
 
 Why did KWin and Menu crash in the DistroWatch review? Maybe we should not allow software installations in Live system mode?
 
