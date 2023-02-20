@@ -11,7 +11,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 - [ ] [Do not ask for the language again](https://github.com/helloSystem/Utilities/issues/144) following installation (it needs to be carried over)
 - [x] Mention in language selector screen that this is shown only because [the EFI NVRAM variable](https://github.com/helloSystem/hello/wiki/EFI-NVRAM) is missing and no [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) was found (which allows language autodetection)
 - [ ] Remove virtualization warning for VirtualBox
-- [ ] Enable swap upon installation
+- [ ] [Enable swap](https://github.com/helloSystem/ISO/issues/109) upon installation
 - [ ] Test restarting the computer
 - [ ] Test installing and running GIMP (does it show "perl failed"?)
 - [ ] "display configuration module opens a window which simply displays a Python trackback error" (cannot reproduce) ([Source](https://distrowatch.com/weekly.php?issue=20230220))
