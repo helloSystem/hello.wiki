@@ -74,3 +74,6 @@ Basically any kind of "security" that takes away trust from the end user (the pe
 * Any kind of DRM (Digital Rights Management) scheme
 * Any kind of "device management"/"policies" scheme that gives central system administrators power over what the end user can or cannot do with his machine
 * Any "security" that makes it harder for the end user to see what data is sent and received (worst case: proprietary mobile OS apps where you can't easily inspect which data is flowing due to encryption, certificate pinning, and whatnot)
+* Any "security" that requires developers to identify themselves with the vendor of the operating system
+* Any "security" that requires the end user (the person sitting in front of the personal computer) to sign in with some online service
+* Any "security" that requires an online connection to use, reset, format, reinstall, restore the computer (worst case: computers that require "activation" or that cannot easily be wiped if found in waste for recycling)
