@@ -9,7 +9,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 - [ ] Rename "Install FreeBSD" to "Install helloSystem"
 - [ ] Put a link to "Install helloSystem" onto desktop
 - [ ] Do not ask for the language again following installation (it needs to be carried over)
-- [ ] Mention in language selector screen that this is shown only because [the EFI NVRAM variable](https://github.com/helloSystem/hello/wiki/EFI-NVRAM) is missing and no [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) was found (which allows language autodetection)
+- [x] Mention in language selector screen that this is shown only because [the EFI NVRAM variable](https://github.com/helloSystem/hello/wiki/EFI-NVRAM) is missing and no [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) was found (which allows language autodetection)
 - [ ] Remove virtualization warning for VirtualBox
 - [ ] Enable swap upon installation
 - [ ] Test restarting the computer
@@ -18,7 +18,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 - [ ] Password dialog should never say "Enter password to run Password command."
 - [ ] Password dialog should work correctly when the user cancels it
 - [ ] Password dialog should show clear error when the user enters wrong password
-- [ ] tet `top` command (Does it say "invalid locale" when no [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) is attached and [the EFI NVRAM variable](https://github.com/helloSystem/hello/wiki/EFI-NVRAM) is not set?
+- [ ] Test `top` command (Does it say "invalid locale" when no [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) is attached and [the EFI NVRAM variable](https://github.com/helloSystem/hello/wiki/EFI-NVRAM) is not set?
 - [ ] Find a solution to make Ctrl-C and Ctrl-Z work in QTerminal even though Ctrl and Alt are swapped system-wide (currently, you have to press Shift in addition which is not discoverable)
 - [ ] Find a way to bring up the FreeBSD bootloader (with the possibility to select Boot Environments) only if a key is pressed during boot (because normally we strive for a zero-text boot experience)
 - [ ] Consider moving QTerminal to Developer
