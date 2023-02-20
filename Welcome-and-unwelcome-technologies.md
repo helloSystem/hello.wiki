@@ -51,7 +51,7 @@ Also, any kind of technology that can be used to restrict the freedoms of the ow
 * Intel Software Guard Extensions (Intel SGX) [now defunct but still a pain]
 * Microsoft Pluton processor ("The security chip designed for the future of Windows PCs")
 
-## Welcome and unwelcome Security
+## Welcome and unwelcome security
 
 ### Welcome security
 
@@ -59,7 +59,7 @@ Basically any kind of "security" that works to the advantage of the end user (th
 
 * Anything that helps with "Datensparsamkeit" (data generation frugailty, with is actually German law); generating only as much metadata as absolutely needed
 * Anything that helps against mass surveillance, e.g., the kind that Snowden unveiled
-* Anything that helps against user tracking
+* Anything that helps against tracking users
 
 ### Unwelcome "security"
 
