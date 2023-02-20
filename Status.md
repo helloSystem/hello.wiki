@@ -8,7 +8,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 - [ ] Rename "Install FreeBSD" to "Install helloSystem"
 - [ ] Put a link to "Install helloSystem" onto desktop
-- [ ] Do not ask for the language again following installation (it needs to be carried over)
+- [ ] [Do not ask for the language again](https://github.com/helloSystem/Utilities/issues/144) following installation (it needs to be carried over)
 - [x] Mention in language selector screen that this is shown only because [the EFI NVRAM variable](https://github.com/helloSystem/hello/wiki/EFI-NVRAM) is missing and no [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) was found (which allows language autodetection)
 - [ ] Remove virtualization warning for VirtualBox
 - [ ] Enable swap upon installation
