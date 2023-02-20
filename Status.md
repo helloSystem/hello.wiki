@@ -39,7 +39,6 @@ The [DistroWatch review of helloSystem 0.8.0](https://distrowatch.com/weekly.php
 * The Dock will not come back by default. It is still available in /System for those who need it. It never was part of the original Macintosh, and was only later bolted on top of the experience. helloSystem allows to switch between applications like on System 7, saving precious screen real estate at the bottom of the screen
 * "no unified settings panel". helloSystem has /Applications/Preferences, each is its own little application. Much simpler, and more like control panels in System 7.
 * "the window control buttons don't imitate macOS". helloSystem is not there to "imitate" anything. It is there to provide an environment in which switchers from the Mac (who are alienated by today's "Big Brother" Apple) can feel instantly at home, but without doing anything 1:1 the same way.
-* "software centre". Never trust centralized app stores! In the 80s, 90s, early 2000s "sideloade
 
 Overall, helloSystem should be looked at from the perspective of a long-time Mac user (going back to the System 7 days) who wants an easy launcher for the open source replacements for Photoshop, InDesign, Illustrator, Premiere, etc.
 
