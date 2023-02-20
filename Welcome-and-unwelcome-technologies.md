@@ -50,3 +50,26 @@ Also, any kind of technology that can be used to restrict the freedoms of the ow
 * ARM TrustZone
 * Intel Software Guard Extensions (Intel SGX) [now defunct but still a pain]
 * Microsoft Pluton processor ("The security chip designed for the future of Windows PCs")
+
+## Welcome and unwelcome Security
+
+### Welcome security
+
+Basically any kind of "security" that works to the advantage of the end user (the person sitting in front of the computer)
+
+* Anything that helps with "Datensparsamkeit" (data generation frugailty, with is actually German law); generating only as much metadata as absolutely needed
+* Anything that helps against mass surveillance, e.g., the kind that Snowden unveiled
+* Anything that helps against user tracking
+
+### Unwelcome "security"
+
+Basically any kind of "security" that takes away trust from the end user (the person sitting in front of the computer)
+
+* Any "security" that is closed source or based on obscurity, be it in hardware or software
+* Any "security" that helps to track/identify individual users
+* Any "telemetry" scheme that is not opt-in
+* Any "security" that restricts what the end user (the person sitting in front of the personal computer) to do whatever he wants with the computer
+* Any "security" that makes it harder for the end user (the person sitting in front of the personal computer) to do whatever the person wants to run random operating systems, including from USB and network booting
+* Any "security" that makes it harder for the end user (the person physically possessing the personal computer) to refurbish or repair it
+* Any kind of DRM (Digital Rights Management) scheme
+* Any kind of "device management"/"policies" scheme that gives central system administrators power over what the end user can or cannot do with his machine
