@@ -63,7 +63,7 @@ Basically any kind of "security" that works to the advantage of the end user (th
 
 ### Unwelcome "security"
 
-Basically any kind of "security" that takes away trust from the end user (the person sitting in front of the computer)
+Basically any kind of "security" that takes away trust from the end user (the person sitting in front of the computer) and essentially works "against", not for, the end user
 
 * Any "security" that is closed source or based on obscurity, be it in hardware or software
 * Any "security" that helps to track/identify individual users
