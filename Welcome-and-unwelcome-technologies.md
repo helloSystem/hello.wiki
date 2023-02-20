@@ -69,7 +69,7 @@ Basically any kind of "security" that takes away trust from the end user (the pe
 * Any "security" that helps to track/identify individual users
 * Any "telemetry" scheme that is not opt-in
 * Any "security" that restricts what the end user (the person sitting in front of the personal computer) to do whatever he wants with the computer
-* Any "security" that makes it harder for the end user (the person sitting in front of the personal computer) to do whatever the person wants to run random operating systems, including from USB and network booting
+* Any "security" that makes it harder for the end user (the person sitting in front of the personal computer) to run random operating systems, including from USB and network booting (why shouldn't I be able to run another OS on a school-configured computer in my free time?)
 * Any "security" that makes it harder for the end user (the person physically possessing the personal computer) to refurbish or repair it
 * Any kind of DRM (Digital Rights Management) scheme
 * Any kind of "device management"/"policies" scheme that gives central system administrators power over what the end user can or cannot do with his machine
