@@ -22,7 +22,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 - [ ] Find a solution to make Ctrl-C and Ctrl-Z work in QTerminal even though Ctrl and Alt are swapped system-wide (currently, you have to press Shift in addition which is not discoverable)
 - [ ] Find a way to bring up the FreeBSD bootloader (with the possibility to select Boot Environments) only if a key is pressed during boot (because normally we strive for a zero-text boot experience)
 - [ ] Consider moving QTerminal to Developer
-- [ ] Show overall CPU and memory consumption statistics for the whole system are not shown in the process monitor
+- [x] Show overall CPU and memory consumption statistics for the whole system are not shown in the process monitor
 - [ ] Check that if SSH login was not selected during installation, it is not running and enabled in the installed system
 - [ ] Similar to the virtualization warning, bring up a warning if GPU acceleration is not available
 
