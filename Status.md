@@ -7,10 +7,10 @@ Experimental and release builds of the Live ISO are available at https://github.
 ### Address [DistroWatch review of helloSystem 0.8.0](https://distrowatch.com/weekly.php?issue=20230220) issues
 
 - [x] Rename "Install FreeBSD" to "Install helloSystem"
-- [ ] Put a link to "Install helloSystem" onto desktop
+- [x] Put a link to "Install helloSystem" onto desktop
 - [ ] [Do not ask for the language again](https://github.com/helloSystem/Utilities/issues/144) following installation (it needs to be carried over)
 - [x] Mention in language selector screen that this is shown only because [the EFI NVRAM variable](https://github.com/helloSystem/hello/wiki/EFI-NVRAM) is missing and no [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) was found (which allows language autodetection)
-- [ ] Remove virtualization warning for VirtualBox
+- [x] Remove virtualization warning for VirtualBox
 - [x] [Enable swap](https://github.com/helloSystem/ISO/issues/109) upon installation
 - [ ] Test restarting the computer
 - [ ] Test installing and running GIMP (does it show "perl failed"?)
@@ -63,12 +63,14 @@ Overall, helloSystem should be looked at from the perspective of a long-time Mac
 * "About This Computer" now also shows information about the Xorg GPU driver being used
 * The "Install FreeBSD" utility is now called "Install helloSystem"
 * The "Processes" utility now shows the total CPU and memory usage, uses application bundle names and icons
+* On the Live system, there is now a link to the __Install helloSystem__ utility on the desktop
 
 ### Bugfixes
 
 * Hardware Probe now succeeds when the `LANG` environment variable is set to `en`, as is the default when the keyboard language was not autodetected
 * The list of sound devices is now updated when right-clicking the volume menu ([e46cf70](https://github.com/helloSystem/Utilities/commit/e46cf70055e16726bc4c125df99ee7418171862b))
 * The dialog to enter a password now shows the correct text following the `SUDO_ASKPASS_TEXT` conventions
+* If the system is running on VirtualBox, do not show a message about virtualization
 
 ## 0.8.0
 
