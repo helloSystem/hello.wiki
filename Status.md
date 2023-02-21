@@ -15,7 +15,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 - [ ] Test restarting the computer
 - [ ] Test installing and running GIMP (does it show "perl failed"?)
 - [ ] "display configuration module opens a window which simply displays a Python trackback error" (cannot reproduce) ([Source](https://distrowatch.com/weekly.php?issue=20230220))
-- [ ] Password dialog should never say "Enter password to run Password command."
+- [x] Password dialog should never say "Enter password to run Password command."
 - [ ] Password dialog should work correctly when the user cancels it
 - [ ] Password dialog should show clear error when the user enters wrong password
 - [ ] Test `top` command (Does it say "invalid locale" when no [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) is attached and [the EFI NVRAM variable](https://github.com/helloSystem/hello/wiki/EFI-NVRAM) is not set?
@@ -68,6 +68,7 @@ Overall, helloSystem should be looked at from the perspective of a long-time Mac
 
 * Hardware Probe now succeeds when the `LANG` environment variable is set to `en`, as is the default when the keyboard language was not autodetected
 * The list of sound devices is now updated when right-clicking the volume menu ([e46cf70](https://github.com/helloSystem/Utilities/commit/e46cf70055e16726bc4c125df99ee7418171862b))
+* The dialog to enter a password now shows the correct text following the `SUDO_ASKPASS_TEXT` conventions
 
 ## 0.8.0
 
