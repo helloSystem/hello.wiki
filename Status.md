@@ -64,6 +64,7 @@ Overall, helloSystem should be looked at from the perspective of a long-time Mac
 ### Bugfixes
 
 * Hardware Probe now succeeds when the `LANG` environment variable is set to `en`, as is the default when the keyboard language was not autodetected
+* The list of sound devices is now updated when right-clicking the volume menu ([e46cf70](https://github.com/helloSystem/Utilities/commit/e46cf70055e16726bc4c125df99ee7418171862b))
 
 ## 0.8.0
 
