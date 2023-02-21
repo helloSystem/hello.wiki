@@ -62,6 +62,7 @@ Overall, helloSystem should be looked at from the perspective of a long-time Mac
 * Improved "About This Computer" dialog, thanks __@CocoCR300__
 * "About This Computer" now also shows information about the Xorg GPU driver being used
 * The "Install FreeBSD" utility is now called "Install helloSystem"
+* The "Processes" utility now shows the total CPU and memory usage, uses application bundle names and icons
 
 ### Bugfixes
 
