@@ -64,6 +64,7 @@ Overall, helloSystem should be looked at from the perspective of a long-time Mac
 * The "Install FreeBSD" utility is now called "Install helloSystem"
 * The "Processes" utility now shows the total CPU and memory usage, uses application bundle names and icons
 * On the Live system, there is now a link to the __Install helloSystem__ utility on the desktop
+* On the Live system, advise the user to install the system before downloading applications
 
 ### Bugfixes
 
