@@ -6,12 +6,12 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ### Address [DistroWatch review of helloSystem 0.8.0](https://distrowatch.com/weekly.php?issue=20230220) issues
 
-- [ ] Rename "Install FreeBSD" to "Install helloSystem"
+- [x] Rename "Install FreeBSD" to "Install helloSystem"
 - [ ] Put a link to "Install helloSystem" onto desktop
 - [ ] [Do not ask for the language again](https://github.com/helloSystem/Utilities/issues/144) following installation (it needs to be carried over)
 - [x] Mention in language selector screen that this is shown only because [the EFI NVRAM variable](https://github.com/helloSystem/hello/wiki/EFI-NVRAM) is missing and no [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) was found (which allows language autodetection)
 - [ ] Remove virtualization warning for VirtualBox
-- [ ] [Enable swap](https://github.com/helloSystem/ISO/issues/109) upon installation
+- [x] [Enable swap](https://github.com/helloSystem/ISO/issues/109) upon installation
 - [ ] Test restarting the computer
 - [ ] Test installing and running GIMP (does it show "perl failed"?)
 - [ ] "display configuration module opens a window which simply displays a Python trackback error" (cannot reproduce) ([Source](https://distrowatch.com/weekly.php?issue=20230220))
@@ -53,6 +53,7 @@ Overall, helloSystem should be looked at from the perspective of a long-time Mac
 
 * USB tethering of Android phones to use their WLAN and cellular connectivity with helloSystem now "just works"
 * 5.1 audio systems, e.g., BOSE Companion 5 (USB) now work out of the box
+* Swap is enabled by default (can be disabled in the installer)
 
 ### User Interface
 
@@ -60,6 +61,7 @@ Overall, helloSystem should be looked at from the perspective of a long-time Mac
 * Handle already-running installations more gracefully when trying to install applications, thanks __@CocoCR300__
 * Improved "About This Computer" dialog, thanks __@CocoCR300__
 * "About This Computer" now also shows information about the Xorg GPU driver being used
+* The "Install FreeBSD" utility is now called "Install helloSystem"
 
 ### Bugfixes
 
