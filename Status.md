@@ -75,6 +75,7 @@ Maybe we should write a "Reviewer's Guide" so that the things that make helloSys
 * The "Processes" utility now shows the total CPU and memory usage, uses application bundle names and icons
 * On the Live system, there is now a link to the __Install helloSystem__ utility on the desktop
 * On the Live system, advise the user to install the system before downloading applications
+* Menu now autocompletes paths beginning with `~` and `/`, thanks __@jsm222__
 
 ### Applications
 
