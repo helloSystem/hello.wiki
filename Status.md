@@ -25,7 +25,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 - [x] Show overall CPU and memory consumption statistics for the whole system are not shown in the process monitor
 - [x] If SSH login was not selected during installation, disable `sshd` on the installed system
 - [ ] Similar to the virtualization warning, bring up a warning if GPU acceleration is not available
-- [ ] Add a way to delete users
+- [x] Add a way to delete users
 
 Why did KWin and Menu crash in the DistroWatch review? Maybe we should not allow software installations in Live system mode?
 
@@ -66,6 +66,10 @@ Overall, helloSystem should be looked at from the perspective of a long-time Mac
 * The "Processes" utility now shows the total CPU and memory usage, uses application bundle names and icons
 * On the Live system, there is now a link to the __Install helloSystem__ utility on the desktop
 * On the Live system, advise the user to install the system before downloading applications
+
+### Applications
+
+* Users can now also be removed using the __Users__ preferences application
 
 ### Bugfixes
 
