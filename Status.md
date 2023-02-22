@@ -53,7 +53,7 @@ Overall, helloSystem should be looked at from the perspective of a long-time Mac
 
 * USB tethering of Android phones to use their WLAN and cellular connectivity with helloSystem now "just works"
 * 5.1 audio systems, e.g., BOSE Companion 5 (USB) now work out of the box
-* Swap is enabled by default (can be disabled in the installer)
+* Swap is enabled by default on disks larger than 80 GB (can be disabled in the installer)
 
 ### User Interface
 
