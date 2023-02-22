@@ -18,7 +18,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 - [x] Password dialog should never say "Enter password to run Password command."
 - [ ] Password dialog should work correctly when the user cancels it - _not doable with the `SUDO_ASKPASS_TEXT` conventions?_`
 - [ ] Password dialog should show clear error when the user enters wrong password - _not doable with the `SUDO_ASKPASS_TEXT` conventions?_`
-- [ ] Test `top` command (Does it say "invalid locale" when no [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) is attached and [the EFI NVRAM variable](https://github.com/helloSystem/hello/wiki/EFI-NVRAM) is not set?
+- [x] Test `top` command (Does it say "invalid locale" when no [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) is attached and [the EFI NVRAM variable](https://github.com/helloSystem/hello/wiki/EFI-NVRAM) is not set? Yes, [fixed](https://github.com/helloSystem/Utilities/commit/21a07a61d8243ce955ef72828b9406b16b23e476)
 - [ ] Find a solution to make Ctrl-C and Ctrl-Z work in QTerminal even though Ctrl and Alt are swapped system-wide (currently, you have to press Shift in addition which is not discoverable)
 - [ ] Find a way to bring up the FreeBSD bootloader (with the possibility to select Boot Environments) only if a key is pressed during boot (because normally we strive for a zero-text boot experience)
 - [ ] Consider moving QTerminal to Developer
@@ -85,7 +85,7 @@ Maybe we should write a "Reviewer's Guide" so that the things that make helloSys
 
 ### Bugfixes
 
-* Hardware Probe now succeeds when the `LANG` environment variable is set to `en`, as is the default when the keyboard language was not autodetected
+* Hardware Probe now succeeds uploading ([fix](https://github.com/helloSystem/Utilities/commit/21a07a61d8243ce955ef72828b9406b16b23e476))
 * The list of sound devices is now updated when right-clicking the volume menu ([e46cf70](https://github.com/helloSystem/Utilities/commit/e46cf70055e16726bc4c125df99ee7418171862b))
 * The dialog to enter a password now shows the correct text following the `SUDO_ASKPASS_TEXT` conventions
 * If the system is running on VirtualBox, do not show a message about virtualization
