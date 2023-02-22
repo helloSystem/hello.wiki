@@ -43,6 +43,15 @@ The [DistroWatch review of helloSystem 0.8.0](https://distrowatch.com/weekly.php
 
 Overall, helloSystem should be looked at from the perspective of a long-time Mac user (going back to the System 7 days) who wants an easy launcher for the open source replacements for Photoshop, InDesign, Illustrator, Premiere, etc.
 
+Maybe we should write a "Reviewer's Guide" so that the things that make helloSystem are not forgotten:
+* Menu search and launcher functionality (including menu item search, file search, command launching, etc.)
+* Application bundle structure
+* `launch` command, using a database instead of XDG desktop files
+* Source code editability for many of our Utilities
+* The stuff in "Under Construction" is looking for contributors to lovingly adopt it
+* Create Live Media tool
+* ...
+
 ### Address [Bryan Lunduke review](https://www.youtube.com/watch?v=3hm9oEFkbxE)
 
 - [ ] Appeal visually more to System 7 (as opposed to Mac OS X) switchers. As Tog pointed out back in 2000, Mac OS X never quite managed to be entirely "Mac-like". We have already started down this path, by the alignment of the window controls, retiring the Dock in favor of the right-hand appliations menu, and by switching to Spatial Filer by default (although its implementation is not complete yet)
