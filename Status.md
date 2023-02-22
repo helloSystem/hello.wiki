@@ -44,6 +44,8 @@ The [DistroWatch review of helloSystem 0.8.0](https://distrowatch.com/weekly.php
 Overall, helloSystem should be looked at from the perspective of a long-time Mac user (going back to the System 7 days) who wants an easy launcher for the open source replacements for Photoshop, InDesign, Illustrator, Premiere, etc.
 
 Maybe we should write a "Reviewer's Guide" so that the things that make helloSystem are not forgotten:
+* Command key being left to the spacebar
+* Keyboard layout and language autodetection on Macs and when using the [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/)
 * Menu search and launcher functionality (including menu item search, file search, command launching, etc.)
 * Application bundle structure
 * `launch` command, using a database instead of XDG desktop files
