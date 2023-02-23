@@ -11,6 +11,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 - [x] [Do not ask for the language again](https://github.com/helloSystem/Utilities/issues/144) following installation (it needs to be carried over) ([fix](https://github.com/helloSystem/Utilities/commit/266bf2db10d22c863ee3c43f9114f4379a68bee7) for EFI based systems)
 - [x] Mention in language selector screen that this is shown only because [the EFI NVRAM variable](https://github.com/helloSystem/hello/wiki/EFI-NVRAM) is missing and no [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) was found (which allows language autodetection)
 - [x] Remove virtualization warning for VirtualBox
+- [ ] Add warning when not running in EFI mode in a virtual machine
 - [x] [Enable swap](https://github.com/helloSystem/ISO/issues/109) upon installation
 - [ ] Test restarting the computer
 - [x] Test installing and running GIMP (does it show "perl failed"?) ([fix](https://github.com/helloSystem/Utilities/commit/21a07a61d8243ce955ef72828b9406b16b23e476))
@@ -42,6 +43,7 @@ Why did KWin and Menu crash in the DistroWatch review? Maybe we should not allow
 * USB tethering of Android phones to use their WLAN and cellular connectivity with helloSystem now "just works"
 * 5.1 audio systems, e.g., BOSE Companion 5 (USB) now work out of the box
 * Swap is enabled by default on disks larger than 80 GB (can be disabled in the installer)
+* Keyboard and Language choice are now persisted in UEFI NVRAM ([fix](https://github.com/helloSystem/Utilities/commit/266bf2db10d22c863ee3c43f9114f4379a68bee7) for EFI based systems)
 
 ### User Interface
 
