@@ -67,7 +67,7 @@ Why did KWin and Menu crash in the DistroWatch review? Maybe we should not allow
 
 ### Applications
 
-* Users can now also be removed using the __Users__ preferences application
+* The __Users__ preferences application can now also create users without administrative rights, delete users, and enable and disable automatic login
 * Improved usability of __Create Live Media__ utility
 
 ### Bugfixes
