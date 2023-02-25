@@ -44,6 +44,15 @@ Why did KWin and Menu crash in the DistroWatch review? Maybe we should not allow
 * Swap is enabled by default on disks larger than 80 GB (can be disabled in the installer)
 * Keyboard and Language choice are now persisted in UEFI NVRAM ([fix](https://github.com/helloSystem/Utilities/commit/266bf2db10d22c863ee3c43f9114f4379a68bee7) for EFI based systems)
 
+
+### Bootloader
+
+* Load the kernel and modules without showing text on screen
+* Boot in verbose mode if the `V` key is pressed
+* Boot in single user mode if the `S` key is pressed
+* Show the FreeBSD bootloader menu if backspace is pressed
+* Adjust colors for verbose and single user boot
+
 ### User Interface
 
 * USB sound devices are now shown with their vendor and model in the Volume menu
