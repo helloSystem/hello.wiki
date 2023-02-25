@@ -26,6 +26,9 @@ Experimental and release builds of the Live ISO are available at https://github.
 - [x] If SSH login was not selected during installation, disable `sshd` on the installed system
 - [ ] Similar to the virtualization warning, bring up a warning if GPU acceleration is not available
 - [x] Add a way to delete users
+- [x] Add a way to create users without administrative permissions
+- [x] Add a way to disable and enable automatic login
+- [x] When a second user is created, disable automatic login (with the option to re-enable it)
 - [x] Write a [Reviewer Guide](https://hellosystem.github.io/docs/reviewer/guide)
 
 Why did KWin and Menu crash in the DistroWatch review? Maybe we should not allow software installations in Live system mode?
