@@ -20,7 +20,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 - [ ] Password dialog should show clear error when the user enters wrong password - _not doable with the `SUDO_ASKPASS_TEXT` conventions?_`
 - [x] Test `top` command (Does it say "invalid locale" when no [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) is attached and [the EFI NVRAM variable](https://github.com/helloSystem/hello/wiki/EFI-NVRAM) is not set? ([fix](https://github.com/helloSystem/Utilities/commit/21a07a61d8243ce955ef72828b9406b16b23e476))
 - [ ] Find a solution to make Ctrl-C and Ctrl-Z work in QTerminal even though Ctrl and Alt are swapped system-wide (currently, you have to press Shift in addition which is not discoverable)
-- [ ] Find a way to bring up the FreeBSD bootloader (with the possibility to select Boot Environments) only if a key is pressed during boot (because normally we strive for a zero-text boot experience)
+- [x] Find a way to bring up the FreeBSD bootloader (with the possibility to select Boot Environments) only if a key is pressed during boot (because normally we strive for a zero-text boot experience)
 - [ ] Consider moving QTerminal to Developer
 - [x] Show overall CPU and memory consumption statistics for the whole system are not shown in the process monitor
 - [x] If SSH login was not selected during installation, disable `sshd` on the installed system
@@ -50,7 +50,7 @@ Why did KWin and Menu crash in the DistroWatch review? Maybe we should not allow
 * Load the kernel and modules without showing text on screen
 * Boot in verbose mode if the `V` key is pressed
 * Boot in single user mode if the `S` key is pressed
-* Show the FreeBSD bootloader menu if backspace is pressed
+* Show the FreeBSD bootloader menu if backspace is pressed (which allows to easily select Boot Environments)
 * Adjust colors for verbose and single user boot
 
 ### User Interface
