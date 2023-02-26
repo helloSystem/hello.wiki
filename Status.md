@@ -71,6 +71,7 @@ Why did KWin and Menu crash in the DistroWatch review? Maybe we should not allow
 
 * The __Users__ preferences application can now also create users without administrative rights, delete users, and enable and disable automatic login
 * Improved usability of __Create Live Media__ utility
+* Under Construction: Started work on a __Backup__ utility that uses ZFS send/receive to backup `zpool/usr/home`
 
 ### Bugfixes
 
