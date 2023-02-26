@@ -12,7 +12,6 @@ Experimental and release builds of the Live ISO are available at https://github.
 - [x] Mention in language selector screen that this is shown only because [the EFI NVRAM variable](https://github.com/helloSystem/hello/wiki/EFI-NVRAM) is missing and no [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) was found (which allows language autodetection)
 - [x] Add warning when not running in EFI mode in a virtual machine
 - [x] [Enable swap](https://github.com/helloSystem/ISO/issues/109) upon installation
-- [ ] Test restarting the computer
 - [x] Test installing and running GIMP (does it show "perl failed"?) ([fix](https://github.com/helloSystem/Utilities/commit/21a07a61d8243ce955ef72828b9406b16b23e476))
 - [ ] "display configuration module opens a window which simply displays a Python trackback error" (cannot reproduce) ([Source](https://distrowatch.com/weekly.php?issue=20230220))
 - [x] Password dialog should never say "Enter password to run Password command."
@@ -21,15 +20,15 @@ Experimental and release builds of the Live ISO are available at https://github.
 - [x] Test `top` command (Does it say "invalid locale" when no [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) is attached and [the EFI NVRAM variable](https://github.com/helloSystem/hello/wiki/EFI-NVRAM) is not set? ([fix](https://github.com/helloSystem/Utilities/commit/21a07a61d8243ce955ef72828b9406b16b23e476))
 - [ ] Find a solution to make Ctrl-C and Ctrl-Z work in QTerminal even though Ctrl and Alt are swapped system-wide (currently, you have to press Shift in addition which is not discoverable)
 - [x] Find a way to bring up the FreeBSD bootloader (with the possibility to select Boot Environments) only if a key is pressed during boot (because normally we strive for a zero-text boot experience)
-- [ ] Consider moving QTerminal to Developer
 - [x] Show overall CPU and memory consumption statistics for the whole system are not shown in the process monitor
 - [x] If SSH login was not selected during installation, disable `sshd` on the installed system
-- [ ] Similar to the virtualization warning, bring up a warning if GPU acceleration is not available
 - [x] Add a way to delete users
 - [x] Add a way to create users without administrative permissions
 - [x] Add a way to disable and enable automatic login
 - [x] When a second user is created, disable automatic login (with the option to re-enable it)
 - [x] Write a [Reviewer Guide](https://hellosystem.github.io/docs/reviewer/guide)
+- [ ] Consider moving QTerminal to Developer
+- [ ] Similar to the virtualization warning, bring up a warning if GPU acceleration is not available
 
 Why did KWin and Menu crash in the DistroWatch review? Maybe we should not allow software installations in Live system mode?
 
