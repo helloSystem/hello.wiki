@@ -1,6 +1,6 @@
 We are not building a "Linux distribution". In fact, we are building the opposite of a "Linux distribution". We are building "it just works!" end-user appliances (initially for the desktop, later possibly also for media consumption devices and other form factors). In fact, we are not even using Linux but FreeBSD. Which is not only a kernel but a complete operating system - big difference!
 
-Some technologies are wanted in this project because they make life easy and elegant. 
+Some technologies and concepts are wanted in this project because they make life easy and elegant. 
 
 * **Qt**: May not be perfect (C++!) but as long as GNUstep is not in the mainstream for cross-platform application development (yet)?, Qt is probably the most pragmatic cross-platform GUI toolkit available right now
 * **mDNSResponder**: https://cmcenroe.me/2017/01/08/freebsd-macos-file-sharing.html. Unfortunately many packages have dependencies on Avahi instead.
@@ -9,6 +9,7 @@ Some technologies are wanted in this project because they make life easy and ele
 * **Go (Golang)** for daemons and more complex "business logic". Compiles down to static binaries without dependencies, can easily be cross-compiled. Code written by others is easy to read (once you know basic Go), allowing for long-term maintainability of code by teams with members changing over time. Sharing a lot of the same heritage, Go is how C would look if it was invented today
 * **ALSA**: More complicated than the native FreeBSD sound system but seemingly needed to get, e.g., LMMS to work properly with MIDI keyboards (using the `alsa_seq_server` daemon and ALSA support compiled into applications). So we may have to use it
 * **WYSIWYG**: What you see is what you get (on-screen display looks like a printed page)
+* **Spatial Filer**: Every object in the file system has one place on screen (at defined coordinates), and one place only
 
 Some technologies are not wanted in this project because they are too complex or deemed aesthetically unpleasant. __This does NOT mean that they are generally "bad", they just are not a good match with the design intentions of this project.__
 
