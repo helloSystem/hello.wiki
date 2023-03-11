@@ -39,6 +39,8 @@ Why did KWin and Menu crash in the DistroWatch review? Maybe we should not allow
 
 ## 0.8.2
 
+### Core system
+
 * The `launch` and `open` commands now use a "desktop database" consisting of symlinks rather than a SQLite database. This is more in line with the "everything is a file" philosophy and allows for easy inspection of what is going on. The "desktop database" is held at `~/.local/share/launch`
 * The `open` command now allows to set a default application to open all files of a certain MIME type
 * The `open` command now allows to set an override application to open a certain file, no matter what application is set to open files of that MIME type. This allows one to open, e.g, all PNG files with GIMP but a particular PNG file with Scribus
