@@ -77,7 +77,7 @@ To be written; see https://medium.com/@probonopd/my-sixth-day-with-haiku-under-t
 Observations
 * Works seamlessly
 * Mechanisms partly undocumented, but can look at how GNUStep and ravynOS do things
-* LaunchServices has an internal database which may be hard to keep in sync with reality; hence can we do better and keep most information on the locical objects themselves?
+* LaunchServices has an internal database which may be hard to keep in sync with reality; hence can we do better and keep most information on the locical objects themselves? Right now we are using auto-generated symlinks in `~/.local/share/launch`
 * Uses UTIs (Uniform Type Identifier); can be simpler and achieve the same just using MIME types?
 
 ### ReactOS (inspired by Windows)
@@ -137,7 +137,7 @@ __As of November 2022, this section reflects an ongoing thought process.__
 * Unix philosophy
 * Usable with existing POSIX/BSD/Xorg/... mechansims if possible
 * Manipulate logical objects directly
-* No separate databases or data directories to be taken care of, information should be kept on the logical objects themselves wherever possible
+* No separate databases or data directories to be taken care of, information should be kept on the logical objects themselves wherever possible (exception: auto-generated symlinks in `~/.local/share/launch`)
 
 ### Desktop Metaphor
 * Everything is an object that can and should be directly manipulated in the file manager (if it is on the filesystem) or in the menu (if it is a running application)
@@ -151,8 +151,8 @@ __As of November 2022, this section reflects an ongoing thought process.__
 * Running application window, identified by WId. Should be trivial to get its PID and the above (e.g., using X11 atoms)
 * Document (non-executable file) at rest (on the filesystem). Should be trivial and fast to get the application it should be opened with.
 * Executable (executable file) at rest (on the filesystem). Should be trivial and fast to get the application it belongs to.
-* A database that holds all applications known to the system. Possibly just the paths to the applications at rest. The database would be updated whenever an Application at rest would be encountered (e.g., file manager looks at an application, or the search indexer comes across one, or a thumbnailer encounters one; to be defined)
-* A database that holds for each MIME type and for each URL scheme the preferred (default) application. How can this be made robust enough to allow for moving applications in the filesystem, while allowing for version changes? (E.g., open first tries to launch the application from its absolute path and if that fails, search the database that holds all applications known to the system for an application with the same name and the highest version? What is the proper thing to do here?)
+* Auto-generated symlinks in `~/.local/share/launch/Applications` that hold all applications known to the system. Updated whenever an Application at rest would be encountered (e.g., file manager looks at an application, or the search indexer comes across one, or a thumbnailer encounters one; etc.)
+* Auto-generated symlinks in `~/.local/share/launch/MIME` for each MIME type and for each URL scheme that hold the preferred (`Default`) application (and possibly all applications that can open the given MIME type). How can this be made robust enough to allow for moving applications in the filesystem, while allowing for version changes? (E.g., open first tries to launch the application from its absolute path and if that fails, search the database that holds all applications known to the system for an application with the same name and the highest version? What is the proper thing to do here?)
 
 ### Verbs
 
@@ -174,32 +174,10 @@ Verbs should be implemented as command line tools. Unix philosophy.
 
 ## Implementation
 
-__As of November 2022, this section reflects an ongoing thought process and describes ongoing implementation in helloSystem. The implementation currently is experimental in nature, and is subject to change at any time without prior notice.__
+__As of March 2023, this section reflects an ongoing thought process and describes ongoing implementation in helloSystem. The implementation currently is experimental in nature, and is subject to change at any time without prior notice.__
 
-### launch.db
-
-SQLite database used by the system to keep track of where applications are. Table `applications` has only one column that looks like this:
-
-```
-/usr/home/user/Applications/TextEdit.app
-/usr/home/user/Applications/UBports Installer.app
-/Applications/3D Printing/Ultimaker Cura.app
-...
-/usr/home/user/Downloads/Olive-cbfe4240-Linux-x86_64.AppImage
-/usr/home/user/Downloads/Viper_Browser-1-x86_64.AppImage
-/usr/home/user/Downloads/PhotoTeleport_0.13-0.AppImage
-...
-/usr/home/user/Applications/Linuxulator/Akira.AppDir
-/usr/home/user/Applications/Linuxulator/Brave.AppDir
-/usr/home/user/Applications/Linuxulator/IrScrutinizer.AppDir
-...
-# Debatable, for legacy XDG support
-/usr/local/share/applications/gimp.desktop
-/usr/local/share/applications/goland.desktop
-```
-
-* Whenever the system "encounters" an application, it adds it to `launch.db`. "Encounters" can mean that the file manager requests a thumbnail for it, the `launch` command launches it, possibly the filesystem indexer sees it, etc.
-* Whenever `launch` tries to launch an entry in `launch.db` that doesn't exist on the filesystem, it removes the entry. Periodically all entries in `launch.db` may be checked to see whether they are orphaned
+* Whenever the system "encounters" an application, it adds it to `~/.local/share/launch/Applications` and `~/.local/share/launch/MIME`. "Encounters" can mean that the file manager requests a thumbnail for it, the `launch` command launches it, possibly the filesystem indexer sees it, etc.
+* Whenever `launch` tries to launch an entry that doesn't exist on the filesystem, it removes the entry. Periodically all entries in `~/.local/share/launch/` may be checked and orpanhed ones removed (or handled more intelligently)
 * Debatable: How to handle removable disks
 
 ### Information stored on windows
