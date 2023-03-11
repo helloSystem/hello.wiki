@@ -37,6 +37,12 @@ Why did KWin and Menu crash in the DistroWatch review? Maybe we should not allow
 - [ ] Appeal visually more to System 7 (as opposed to Mac OS X) switchers. As Tog pointed out back in 2000, Mac OS X never quite managed to be entirely "Mac-like". We have already started down this path, by the alignment of the window controls, retiring the Dock in favor of the right-hand appliations menu, and by switching to Spatial Filer by default (although its implementation is not complete yet)
 - [ ] "Sound was a nightmare" (possibly follow up with Bryan Lunduke on his particular sound hardware)
 
+## 0.8.2
+
+* The `launch` and `open` commands now use a "desktop database" consisting of symlinks rather than a SQLite database. This is more in line with the "everything is a file" philosophy and allows for easy inspection of what is going on. The "desktop database" is held at `~/.local/share/launch`
+* The `open` command now allows to set a default application to open all files of a certain MIME type
+* The `open` command now allows to set an override application to open a certain file, no matter what application is set to open files of that MIME type. This allows one to open, e.g, all PNG files with GIMP but a particular PNG file with Scribus
+
 ## 0.8.1
 
 ### Core system
