@@ -47,6 +47,7 @@ Why did KWin and Menu crash in the DistroWatch review? Maybe we should not allow
 
 ### User Interface
 
+* You can now use the search box in the Menu as a calculator by typing, e.g., `2+2` or `sqrt(2)`, thanks __@jsm222__
 * Clicking a Magnet URI (e.g., to download helloSystem ISOs from [FOSS Torrents](https://fosstorrents.com/distributions/hello/)) will prompt the user to download Transmission
 
 ### Bugfixes
