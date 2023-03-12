@@ -45,6 +45,14 @@ Why did KWin and Menu crash in the DistroWatch review? Maybe we should not allow
 * The `open` command now allows to set a default application to open all files of a certain MIME type
 * The `open` command now allows to set an override application to open a certain file, no matter what application is set to open files of that MIME type. This allows one to open, e.g, all PNG files with GIMP but a particular PNG file with Scribus
 
+### User Interface
+
+* Clicking a Magnet URI (e.g., to download helloSystem ISOs from [FOSS Torrents](https://fosstorrents.com/distributions/hello/)) will prompt the user to download Transmission
+
+### Bugfixes
+
+* The `open` command now handles URLs without `:/` correctly, e.g., Magnet URIs that have `:?`
+
 ## 0.8.1
 
 ### Core system
@@ -53,7 +61,6 @@ Why did KWin and Menu crash in the DistroWatch review? Maybe we should not allow
 * 5.1 audio systems, e.g., BOSE Companion 5 (USB) now work out of the box
 * Swap is enabled by default on disks larger than 80 GB (can be disabled in the installer)
 * Keyboard and Language choice are now persisted in UEFI NVRAM ([fix](https://github.com/helloSystem/Utilities/commit/266bf2db10d22c863ee3c43f9114f4379a68bee7) for EFI based systems)
-
 
 ### Bootloader
 
