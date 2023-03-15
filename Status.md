@@ -52,6 +52,7 @@ Why did KWin and Menu crash in the DistroWatch review? Maybe we should not allow
 
 ### Bugfixes
 
+* Prevent the system from rebooting during startup on some systems ([details](https://github.com/helloSystem/ISO/issues/455))
 * The `open` command now handles URLs without `:/` correctly, e.g., Magnet URIs that have `:?`
 
 ## 0.8.1
