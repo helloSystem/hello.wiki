@@ -11,7 +11,9 @@ Some technologies and concepts are wanted in this project because they make life
 * **WYSIWYG**: What you see is what you get (on-screen display looks like a printed page)
 * **Spatial Filer**: Every object in the file system has one place on screen (at defined coordinates), and one place only
 
-Some technologies are not wanted in this project because they are too complex or deemed aesthetically unpleasant. __This does NOT mean that they are generally "bad", they just are not a good match with the design intentions of this project.__
+Some technologies are not wanted in this project because they are too complex or deemed aesthetically unpleasant. __This does NOT mean that they are generally "bad", they just are not a good match with the design intent of this project.__
+
+Keep in mind that the design intent of this project is to loosely follow the concepts from the [Macintosh Human Interface Guidelines](https://dl.acm.org/doi/book/10.5555/573097) from the early 90s, and to provide an environment for people in which users of those systems can feel right at home today.
 
 * **Touch**: The desktop system will be a workstation for productive work, and be entirely mouse-centric. Touch interfaces are for light media consumption, not for productive work
 * **btrfs**: Has eaten my data once as my disk approached 100% fill level (as it always does)
