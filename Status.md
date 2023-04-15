@@ -4,6 +4,10 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ## pre-0.9.0
 
+### User Interface
+
+* Initial __Date and Time__ preferences application (should normally not be needed since helloSystem gets its date and time from the network by default)
+
 ### Address [DistroWatch review of helloSystem 0.8.0](https://distrowatch.com/weekly.php?issue=20230220) issues
 
 - [x] Rename "Install FreeBSD" to "Install helloSystem"
