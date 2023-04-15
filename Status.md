@@ -4,6 +4,10 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ## pre-0.9.0
 
+### Core system
+
+* [Allow users access to serial ports](https://github.com/helloSystem/ISO/commit/9bafb53cf9edc86cbd73926a624e0dbe61b27d6c)
+
 ### User Interface
 
 * Initial __Date and Time__ preferences application (should normally not be needed since helloSystem gets its date and time from the network by default)
