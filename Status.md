@@ -13,6 +13,11 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 * Initial __Date and Time__ preferences application (should normally not be needed since helloSystem gets its date and time from the network by default)
 
+### Bugfixes
+
+* Filer windows now get refreshed when renaming documents or folders
+* Filer now keeps track of open windows more accurately (using `_FILER_PATH` X11 atoms; to ensure that there is exactly one window per folder)
+
 ### Address [DistroWatch review of helloSystem 0.8.0](https://distrowatch.com/weekly.php?issue=20230220) issues
 
 - [x] Rename "Install FreeBSD" to "Install helloSystem"
