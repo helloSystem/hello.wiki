@@ -19,6 +19,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * __Filer__ now keeps track of open windows more accurately (using `_FILER_PATH` X11 atoms; to ensure that there is exactly one window per folder)
 * Fix handling of `ssh` and `sftp` in __Zeroconf.app__
 * Prevent smartd errors from appearing in syslog by shipping an empty `/usr/local/etc/smartd.conf` file
+* Drag-and-drop from Filer now gives Unix paths, not `file://` URIs
 
 ### Address [DistroWatch review of helloSystem 0.8.0](https://distrowatch.com/weekly.php?issue=20230220) issues
 
