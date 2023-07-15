@@ -17,7 +17,6 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 * __Filer__ windows now get refreshed when renaming documents or folders
 * __Filer__ now keeps track of open windows more accurately (using `_FILER_PATH` X11 atoms; to ensure that there is exactly one window per folder)
-* __Drag-and-drop__ from __Filer__ now gives Unix paths, not `file://` URIs
 * Handling of `ssh` and `sftp` in __Zeroconf.app__ is fixed
 * smartd errors in syslog reduced by shipping an empty `/usr/local/etc/smartd.conf` file
 
