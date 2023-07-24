@@ -8,6 +8,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 * helloSystem is now based on FreeBSD 13.2-RELEASE
 * [Allow users access to serial ports](https://github.com/helloSystem/ISO/commit/9bafb53cf9edc86cbd73926a624e0dbe61b27d6c)
+* System language is persisted on systems which are not using UEFI, too
 
 ### User Interface
 
