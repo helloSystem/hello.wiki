@@ -13,6 +13,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 ### User Interface
 
 * Initial __Date and Time__ preferences application (should normally not be needed since helloSystem gets its date and time from the network by default)
+* __Open With__ dialog now lets the user choose applications from arbitrary locations that are not yet known to the system
 
 ### Bugfixes
 
