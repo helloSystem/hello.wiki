@@ -12,6 +12,7 @@ Some technologies and concepts are wanted in this project because they make life
 * **ALSA**: More complicated than the native FreeBSD sound system but seemingly needed to get, e.g., LMMS to work properly with MIDI keyboards (using the `alsa_seq_server` daemon and ALSA support compiled into applications). So we may have to use it
 * **WYSIWYG**: What you see is what you get (on-screen display looks like a printed page)
 * **Spatial Filer**: Every object in the file system has one place on screen (at defined coordinates), and one place only
+* **Repairable hardware** using exchangeable standard parts (e.g., Framework Laptop)
 
 ## Unwelcome
 
@@ -43,6 +44,7 @@ Keep in mind that the design intent of this project is to loosely follow the con
 * **JACK**: It never works without configuration, and only its developers know how to configure it. For example, you need to [know](https://github.com/BlokasLabs/patchbox-os-docs/issues/4) arcane technical details like the sampling rate, buffer size, and  period for each sound card to get it to work at all. It never works in a plug-and-play fashion. You always have to configure somehing, and most of the time it doesn't even start. No straightforward documentation. Been that way for [over a decade](https://forums.freebsd.org/threads/alsa-midi-is-the-key-to-serious-musicproduction.22722/#post-158077). Not usable for "mere mortals".
 * **"Natural" scrolling**: It is the wrong way around. Made by people who don't understand scroll bars. Why would one want to turn the wheel downwards to go up?!
 * **Dark Mode**: What a relief it was to finally have black text on white backgrounds and WYSIWYG on the Mac in 1984 after those green-on-black and amber-on-black screens of the MS-DOS times
+* **Unfixable hardware** using soldered in proprietary parts (e.g., T2 chip, custom NAND; [details](https://www.youtube.com/watch?v=RYG4VMqatEY))
 
 What many of the unwelcome technologies have in common is that they originated in Linux distributions, and are not really optimized for BSD. They may run, but it is still obvious that the original authors were not embracing the Unix philosophy nor BSD. Examples:
 
