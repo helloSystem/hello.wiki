@@ -33,7 +33,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 - [x] Test installing and running GIMP (does it show "perl failed"?) ([fix](https://github.com/helloSystem/Utilities/commit/21a07a61d8243ce955ef72828b9406b16b23e476))
 - [ ] "display configuration module opens a window which simply displays a Python trackback error" (cannot reproduce) ([Source](https://distrowatch.com/weekly.php?issue=20230220))
 - [x] Password dialog should never say "Enter password to run Password command."
-- [ ] Password dialog should work correctly when the user cancels it - _not doable with the `SUDO_ASKPASS_TEXT` conventions?_`
+- [ ] Password dialog should work correctly when the user cancels it - _not doable with the `SUDO_ASKPASS_TEXT` conventions?_
 - [ ] Password dialog should show clear error when the user enters wrong password - _not doable with the `SUDO_ASKPASS_TEXT` conventions?_`
 - [x] Test `top` command (Does it say "invalid locale" when no [Raspberry Pi Keyboard and Hub](https://www.raspberrypi.com/products/raspberry-pi-keyboard-and-hub/) is attached and [the EFI NVRAM variable](https://github.com/helloSystem/hello/wiki/EFI-NVRAM) is not set? ([fix](https://github.com/helloSystem/Utilities/commit/21a07a61d8243ce955ef72828b9406b16b23e476))
 - [ ] Find a solution to make Ctrl-C and Ctrl-Z work in QTerminal even though Ctrl and Alt are swapped system-wide (currently, you have to press Shift in addition which is not discoverable)
