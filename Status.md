@@ -25,7 +25,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ### Preview
 
-* A [completely rewritten __Filer__](https://github.com/probonopd/Filer/) is shipped in "Under Development". All future development of the Filer will happen there from now on. To use it, rename the Filer in /System, and place a symlink to the one from "Under Construction" there. Then, Select System -> Force Quit Application and click on the desktop background. The new Filer should be started after a few moments
+* A [completely rewritten __Filer__](https://github.com/probonopd/Filer/) is shipped in "Under Development". All future development of the Filer will happen there from now on. To test it, boot the system in verbose mode by pressing the "V" key on the keyboard immediately when the screen turns gray
 
 ### Address [DistroWatch review of helloSystem 0.8.0](https://distrowatch.com/weekly.php?issue=20230220) issues
 
