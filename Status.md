@@ -9,6 +9,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * helloSystem is now based on FreeBSD 13.2-RELEASE
 * [Allow users access to serial ports](https://github.com/helloSystem/ISO/commit/9bafb53cf9edc86cbd73926a624e0dbe61b27d6c)
 * System language is persisted on systems which are not using UEFI, too
+* __Network.app__ for selecting wireless networks is now launched by default (in the upper-right corner of the menu)
 
 ### User Interface
 
@@ -21,6 +22,10 @@ Experimental and release builds of the Live ISO are available at https://github.
 * __Filer__ now keeps track of open windows more accurately (using `_FILER_PATH` X11 atoms; to ensure that there is exactly one window per folder)
 * Handling of `ssh` and `sftp` in __Zeroconf.app__ is fixed
 * smartd errors in syslog reduced by shipping an empty `/usr/local/etc/smartd.conf` file
+
+### Preview
+
+* A completely rewritten __Filer__ is shipped in "Under Development". To use it, rename the Filer in /System, and place a symlink to the one from "Under Construction" there. Then, Select System -> Force Quit Application and click on the desktop background. The new Filer should be started after a few moments
 
 ### Address [DistroWatch review of helloSystem 0.8.0](https://distrowatch.com/weekly.php?issue=20230220) issues
 
