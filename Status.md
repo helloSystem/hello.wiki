@@ -22,6 +22,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * __Filer__ now keeps track of open windows more accurately (using `_FILER_PATH` X11 atoms; to ensure that there is exactly one window per folder)
 * Handling of `ssh` and `sftp` in __Zeroconf.app__ is fixed
 * smartd errors in syslog reduced by shipping an empty `/usr/local/etc/smartd.conf` file
+* More reliable mounting and unmounting, __thanks @vermaden__
 
 ### Preview
 
