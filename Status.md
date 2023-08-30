@@ -15,6 +15,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 * Initial __Date and Time__ preferences application (should normally not be needed since helloSystem gets its date and time from the network by default)
 * __Open With__ dialog now lets the user choose applications from arbitrary locations that are not yet known to the system
+* Dock is no longer shipped; the menu in the upper-right hand corner of the screen replaces it
 
 ### Bugfixes
 
@@ -23,6 +24,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Handling of `ssh` and `sftp` in __Zeroconf.app__ is fixed
 * smartd errors in syslog reduced by shipping an empty `/usr/local/etc/smartd.conf` file
 * More reliable mounting and unmounting, __thanks @vermaden__
+* Many more bugfixes
 
 ### Preview
 
