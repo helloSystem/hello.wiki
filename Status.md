@@ -16,6 +16,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * Initial __Date and Time__ preferences application (should normally not be needed since helloSystem gets its date and time from the network by default)
 * __Open With__ dialog now lets the user choose applications from arbitrary locations that are not yet known to the system
 * Dock is no longer shipped; the menu in the upper-right hand corner of the screen replaces it
+* The __Hardware Probe__ utility now shows the hardware information in a graphical user interface
 
 ### Bugfixes
 
