@@ -26,6 +26,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 * smartd errors in syslog reduced by shipping an empty `/usr/local/etc/smartd.conf` file
 * More reliable mounting and unmounting, __thanks @vermaden__
 * Fix Kernel panic during boot from live media on MacBook when SD slot is empty [#505](https://github.com/helloSystem/ISO/issues/505), thanks __@u20230812 __
+* exfat volumes are now mounted correctly, thanks __@vermaden__
 * Many more bugfixes
 
 ### Preview
