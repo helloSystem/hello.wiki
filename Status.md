@@ -6,7 +6,7 @@ Experimental and release builds of the Live ISO are available at https://github.
 
 ### Core system
 
-* helloSystem is now based on FreeBSD 13.2-RELEASE
+* helloSystem is now based on FreeBSD 13.2-RELEASE and Q4/2023 packages
 * [Allow users access to serial ports](https://github.com/helloSystem/ISO/commit/9bafb53cf9edc86cbd73926a624e0dbe61b27d6c)
 * System language is persisted on systems which are not using UEFI, too
 * __Network.app__ for selecting wireless networks is now launched by default (in the upper-right corner of the menu)
