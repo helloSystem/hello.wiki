@@ -41,6 +41,7 @@ Keep in mind that the design intent of this project is to loosely follow the con
 * **polkit**: Similar to `sudo` but much more complicated
 * **Caps Lock** key: Has been annoying us for way too long (should be disabled by default but possible to re-enable)
 * **URIs for local files**: That is what paths are for. We don't need `file:///` outside of web browsers, and most applications don't understand it anyway
+* **Nouveau drivers**: Stuttering performance even with the simplest animations, whereas the proprietary Nvidia driver runs nicely
 * **JACK**: It never works without configuration, and only its developers know how to configure it. For example, you need to [know](https://github.com/BlokasLabs/patchbox-os-docs/issues/4) arcane technical details like the sampling rate, buffer size, and  period for each sound card to get it to work at all. It never works in a plug-and-play fashion. You always have to configure somehing, and most of the time it doesn't even start. No straightforward documentation. Been that way for [over a decade](https://forums.freebsd.org/threads/alsa-midi-is-the-key-to-serious-musicproduction.22722/#post-158077). Not usable for "mere mortals".
 * **"Natural" scrolling**: It is the wrong way around. Made by people who don't understand scroll bars. Why would one want to turn the wheel downwards to go up?!
 * **Flat Design**: We want e.g., buttons look like three-dimensional objects so that it is obvious that they are clickable.
