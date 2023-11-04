@@ -45,7 +45,7 @@ Keep in mind that the design intent of this project is to loosely follow the con
 * **"Natural" scrolling**: It is the wrong way around. Made by people who don't understand scroll bars. Why would one want to turn the wheel downwards to go up?!
 * **Flat Design**: We want e.g., buttons look like three-dimensional objects so that it is obvious that they are clickable.
 * **Dark Mode**: What a relief it was to finally have black text on white backgrounds and WYSIWYG on the Mac in 1984 after those green-on-black and amber-on-black screens of the MS-DOS times
-* **Single click to open**: Double clicking shall open folders. Single clickig shall select them. Been that way since 1984
+* **Single click to open**: Double clicking shall open folders. Single clickig shall select them. Been that way since 1984. (Single click is an abdomination spilling over from mobile devices. We don't want to water down the desktop experience with mobile phone UX)
 * **Unfixable hardware** using soldered in proprietary parts (e.g., T2 chip, custom NAND; [details](https://www.youtube.com/watch?v=RYG4VMqatEY))
 
 What many of the unwelcome technologies have in common is that they originated in Linux distributions, and are not really optimized for BSD. They may run, but it is still obvious that the original authors were not embracing the Unix philosophy nor BSD. Examples:
