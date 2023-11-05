@@ -20,15 +20,12 @@ Some technologies are not wanted in this project because they are too complex or
 
 Keep in mind that the design intent of this project is to loosely follow the concepts from the [Macintosh Human Interface Guidelines](https://dl.acm.org/doi/book/10.5555/573097) from the early 90s, and to provide an environment for people in which users of those systems can feel right at home today.
 
-* **Touch**: The desktop system will be a workstation for productive work, and be entirely mouse-centric. Touch interfaces are for light media consumption, not for productive work
 * **btrfs**: Has eaten my data once as my disk approached 100% fill level (as it always does)
 * **OSTree**: Makes the filesystem unmanageable by hand because it names files in ways that make no sense to humans 
 * **Gnome**: While nicely designed on the surface, it is too complex technologically and seems to follow a design philosophy different from the original Macintosh desktop. KDE: Can do many things, but everything can (and needs to) be configured, while we want to keep configurability at the bare minimum. --> Use something much simpler instead, e.g., a tiny Qt-based desktop environment
 * **Gtk:** Not really focused on cross-platform, code increasingly entangled with the Gnome ecosystem. Code-wise, very complicated to do even the simplest things (for example, instead of doing a `replace()` on a string you have to deal with [buffers, buffer arrays, pointers, character arrays, manual memory allocation, null terminators](https://www.youtube.com/watch?v=QeEnlL-gYZA); this is not how my brain works) --> Use Qt instead
 * **Gtk newer than Gtk2**: If you must use Gtk, stay at least away from versions newer than 2. More information: https://igurublog.wordpress.com/2012/11/05/gnome-et-al-rotting-in-threes/ ("GTK3 isn’t a reliable API. Maybe it should be called libgnome instead") --> Use Qt instead; if you cannot, use Gtk 2
 * **Gio** is a high-level file I/O library in Gtk/Gnome used to handle file and application I/O operations, such as reading and writing files, monitoring file changes, and managing file metadata. --> Use QIODevice instead
-* **Client side window decorations:** Lead to inconsistencies as to how windows look and work. Every window ought to have a title bar that is exactly the same across all windows. The title bar of the window is supposed to say the name of the application or document. Icons (other than close, minimize, maximize) belong below the window's title bar, not inside it.
-* **Menus hidden behind Hamburger icons:** Quantitative usability testing shows that hidden menus (such as hamburger icons) hurt UX metrics:  https://www.nngroup.com/articles/hamburger-menus/ --> Use a global menu bar instead.
 * **Wayland:** Under development since a long time, it offers no clear advantage over Xorg while it makes things more complicated (e.g, breaks screen recording) --> Use Xorg instead, or (maybe even better) no X server at all but pure framebuffer (like *ELEC does for media centers). Also see https://gist.github.com/probonopd/9feb7c20257af5dd915e3a9f2d1f2277
 * **Pipewire:** Solution in search of a problem you don't have without Wayland? (Disputed. If it is really "like Jack if it could configure itself" and has "the ease of use of CoreAudio" then it might well be worth it?)
 * **XDG Desktop spec:** Does not take into account the dynamic nature of applications being able to come and go on removable media, is clearly inferior to LaunchServices on the Mac --> Develop AppImage/appimaged into something that can match Mac System 1 and/or Mac LaunchServices functionality
@@ -43,10 +40,19 @@ Keep in mind that the design intent of this project is to loosely follow the con
 * **URIs for local files**: That is what paths are for. We don't need `file:///` outside of web browsers, and most applications don't understand it anyway
 * **Nouveau drivers**: Stuttering performance even with the simplest animations, whereas the proprietary Nvidia driver runs nicely
 * **JACK**: It never works without configuration, and only its developers know how to configure it. For example, you need to [know](https://github.com/BlokasLabs/patchbox-os-docs/issues/4) arcane technical details like the sampling rate, buffer size, and  period for each sound card to get it to work at all. It never works in a plug-and-play fashion. You always have to configure somehing, and most of the time it doesn't even start. No straightforward documentation. Been that way for [over a decade](https://forums.freebsd.org/threads/alsa-midi-is-the-key-to-serious-musicproduction.22722/#post-158077). Not usable for "mere mortals".
+
+UX
+
 * **"Natural" scrolling**: It is the wrong way around. Made by people who don't understand scroll bars. Why would one want to turn the wheel downwards to go up?!
+* **Touch**: The desktop system will be a workstation for productive work, and be entirely mouse-centric. Touch interfaces are for light media consumption, not for productive work
+* **Client side window decorations:** Lead to inconsistencies as to how windows look and work. Every window ought to have a title bar that is exactly the same across all windows. The title bar of the window is supposed to say the name of the application or document. Icons (other than close, minimize, maximize) belong below the window's title bar, not inside it.
+* **Menus hidden behind Hamburger icons:** Quantitative usability testing shows that hidden menus (such as hamburger icons) hurt UX metrics:  https://www.nngroup.com/articles/hamburger-menus/ --> Use a global menu bar instead.
 * **Flat Design**: We want e.g., buttons look like three-dimensional objects so that it is obvious that they are clickable.
 * **Dark Mode**: What a relief it was to finally have black text on white backgrounds and WYSIWYG on the Mac in 1984 after those green-on-black and amber-on-black screens of the MS-DOS times
 * **Single click to open**: Double clicking shall open folders. Single clickig shall select them. Been that way since 1984. (Single click is an abdomination spilling over from mobile devices. We don't want to water down the desktop experience with mobile phone UX)
+
+Hardware
+
 * **Unfixable hardware** using soldered in proprietary parts (e.g., T2 chip, custom NAND; [details](https://www.youtube.com/watch?v=RYG4VMqatEY))
 
 What many of the unwelcome technologies have in common is that they originated in Linux distributions, and are not really optimized for BSD. They may run, but it is still obvious that the original authors were not embracing the Unix philosophy nor BSD. Examples:
