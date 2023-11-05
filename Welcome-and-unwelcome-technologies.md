@@ -64,6 +64,8 @@ So in general we should try to stay away from stack elements that were made by L
 
 ## Welcome and unwelcome security
 
+What people often don't realize is that "security", when used by large corporations and vendors, often includes _security from (against) the user_. Have you ever wondered why it is so complicated to install another operating system image on your phone, or even get an mp3 file off an iPhone, let alone to boot a locked Apple device found in the recycle bin?
+
 ### Welcome security
 
 Basically any kind of "security" that works to the advantage of the end user (the person sitting in front of the computer)
