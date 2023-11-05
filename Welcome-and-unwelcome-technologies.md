@@ -4,6 +4,7 @@ We are not building a "Linux distribution". In fact, we are building the opposit
 
 Some technologies and concepts are wanted in this project because they make life easy and elegant. 
 
+* Offline-first design (assuming that being online is the exception rather than the rule)
 * **Qt**: May not be perfect (C++!) but as long as GNUstep is not in the mainstream for cross-platform application development (yet)?, Qt is probably the most pragmatic cross-platform GUI toolkit available right now
 * **mDNSResponder**: https://cmcenroe.me/2017/01/08/freebsd-macos-file-sharing.html. Unfortunately many packages have dependencies on Avahi instead.
 * **Disk images**: Can be mounted and used instantly without having to unpack the contents to disk first. Especially compressed filesystem images like `uzip` with Zstandard compression should be used in place of `.tar.gz`, `.zip`, and similar formats where possible
@@ -43,6 +44,7 @@ Keep in mind that the design intent of this project is to loosely follow the con
 
 UX
 
+* Online-first design (assuming that being online is the rule)
 * **"Natural" scrolling**: It is the wrong way around. Made by people who don't understand scroll bars. Why would one want to turn the wheel downwards to go up?!
 * **Touch**: The desktop system will be a workstation for productive work, and be entirely mouse-centric. Touch interfaces are for light media consumption, not for productive work
 * **Client side window decorations:** Lead to inconsistencies as to how windows look and work. Every window ought to have a title bar that is exactly the same across all windows. The title bar of the window is supposed to say the name of the application or document. Icons (other than close, minimize, maximize) belong below the window's title bar, not inside it.
@@ -61,6 +63,11 @@ What many of the unwelcome technologies have in common is that they originated i
 * When you run ALSA on FreeBSD, it says `caps.c: Normally all extra capabilities would be dropped now, but that's impossible because PulseAudio was built without capabilities support.`
 
 So in general we should try to stay away from stack elements that were made by Linux distributions for use in (certain) Linux distributions first and foremost. While running them on FreeBSD may work (and may even be needed for legacy compatiblity reasons), their widespead use should be avoided.
+
+Business models 
+
+* Subscriptions (rather than one-off purchases)
+* Software as a service (continuously changing software rather than clear versions)
 
 ## Welcome and unwelcome security
 
