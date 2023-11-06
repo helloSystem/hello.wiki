@@ -42,6 +42,8 @@ Keep in mind that the design intent of this project is to loosely follow the con
 * **Nouveau drivers**: Stuttering performance even with the simplest animations, whereas the proprietary Nvidia driver runs nicely
 * **JACK**: It never works without configuration, and only its developers know how to configure it. For example, you need to [know](https://github.com/BlokasLabs/patchbox-os-docs/issues/4) arcane technical details like the sampling rate, buffer size, and  period for each sound card to get it to work at all. It never works in a plug-and-play fashion. You always have to configure somehing, and most of the time it doesn't even start. No straightforward documentation. Been that way for [over a decade](https://forums.freebsd.org/threads/alsa-midi-is-the-key-to-serious-musicproduction.22722/#post-158077). Not usable for "mere mortals".
 
+In general we should try to stay away from stack elements that were made by Linux distributions for use in (certain) Linux distributions first and foremost. While running them on FreeBSD may work (and may even be needed for legacy compatiblity reasons), their widespead use should be avoided.
+
 UX
 
 * Online-first design (assuming that being online is the rule)
@@ -61,8 +63,6 @@ What many of the unwelcome technologies have in common is that they originated i
 
 * When you run D-Bus on BSD, there is allegedly degraded security (TODO: Find details)
 * When you run ALSA on FreeBSD, it says `caps.c: Normally all extra capabilities would be dropped now, but that's impossible because PulseAudio was built without capabilities support.`
-
-So in general we should try to stay away from stack elements that were made by Linux distributions for use in (certain) Linux distributions first and foremost. While running them on FreeBSD may work (and may even be needed for legacy compatiblity reasons), their widespead use should be avoided.
 
 Business models 
 
