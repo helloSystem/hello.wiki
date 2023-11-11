@@ -14,6 +14,7 @@ Some technologies and concepts are wanted in this project because they make life
 * **WYSIWYG**: What you see is what you get (on-screen display looks like a printed page)
 * **Spatial Filer**: Every object in the file system has one place on screen (at defined coordinates), and one place only
 * **Repairable hardware** using exchangeable standard parts (e.g., Framework Laptop)
+* **Application bundles** that are relocatable in the filesystem (can run from any location) and don't require package managers to be "managed"
 
 ## Unwelcome
 
@@ -37,10 +38,11 @@ Keep in mind that the design intent of this project is to loosely follow the con
 * **Security that restricts what the user or applications can do**: If you need this, this is not the system for you. Trying to build in "security" only makes the system much, much more complex, cumbersome, and less fun to use, while the benefit is questionable in many cases. --> Run as root the whole time; or, at the bare minimum, have root-equal rights for the user. __Clarification:__ This is NOT to say that Security in general is not important. It is to say that it needs to be implemented in a way that it doesn't restrict the legitimate user (owner) of the device from truly "owning" the device
 * **SELinux**: Can be traced back to the NSA and makes life more complicated
 * **polkit**: Similar to `sudo` but much more complicated
-* **Caps Lock** key: Has been annoying us for way too long (should be disabled by default but possible to re-enable)
 * **URIs for local files**: That is what paths are for. We don't need `file:///` outside of web browsers, and most applications don't understand it anyway
 * **Nouveau drivers**: Stuttering performance even with the simplest animations, whereas the proprietary Nvidia driver runs nicely
 * **JACK**: It never works without configuration, and only its developers know how to configure it. For example, you need to [know](https://github.com/BlokasLabs/patchbox-os-docs/issues/4) arcane technical details like the sampling rate, buffer size, and  period for each sound card to get it to work at all. It never works in a plug-and-play fashion. You always have to configure somehing, and most of the time it doesn't even start. No straightforward documentation. Been that way for [over a decade](https://forums.freebsd.org/threads/alsa-midi-is-the-key-to-serious-musicproduction.22722/#post-158077). Not usable for "mere mortals".
+* **Flatpak**: Not manageable by humans, only usable through app stores and package managers. Applications are not in bundles.
+* **Portals**: Useful in the context of sandboxed desktop applications, but if you trust the authors, you don't need sandboxes. We didn't need them the last 4 decades, so we don't need them now. Unnecessary complication.
 
 In general we should try to stay away from stack elements that were made by Linux distributions for use in (certain) Linux distributions first and foremost. While running them on FreeBSD may work (and may even be needed for legacy compatiblity reasons), their widespead use should be avoided.
 
@@ -54,6 +56,7 @@ UX
 * **Flat Design**: We want e.g., buttons look like three-dimensional objects so that it is obvious that they are clickable.
 * **Dark Mode**: What a relief it was to finally have black text on white backgrounds and WYSIWYG on the Mac in 1984 after those green-on-black and amber-on-black screens of the MS-DOS times
 * **Single click to open**: Double clicking shall open folders. Single clickig shall select them. Been that way since 1984. (Single click is an abdomination spilling over from mobile devices. We don't want to water down the desktop experience with mobile phone UX)
+* **Caps Lock** key: Has been annoying us for way too long (should be disabled by default but possible to re-enable)
 
 Hardware
 
