@@ -4,6 +4,7 @@ We are not building a "Linux distribution". In fact, we are building the opposit
 
 Some technologies and concepts are wanted in this project because they make life easy and elegant. 
 
+* Desktop metaphor (think 80s to early 2000s Macs)
 * Offline-first design (assuming that being online is the exception rather than the rule)
 * **Qt**: May not be perfect (C++!) but as long as GNUstep is not in the mainstream for cross-platform application development (yet)?, Qt is probably the most pragmatic cross-platform GUI toolkit available right now
 * **mDNSResponder**: https://cmcenroe.me/2017/01/08/freebsd-macos-file-sharing.html. Unfortunately many packages have dependencies on Avahi instead.
@@ -51,11 +52,13 @@ UX
 * Online-first design (assuming that being online is the rule)
 * **"Natural" scrolling**: It is the wrong way around. Made by people who don't understand scroll bars. Why would one want to turn the wheel downwards to go up?!
 * **Touch**: The desktop system will be a workstation for productive work, and be entirely mouse-centric. Touch interfaces are for light media consumption, not for productive work
+* **Gestures**: Not suitable for a mouse-centric desktop
 * **Client side window decorations:** Lead to inconsistencies as to how windows look and work. Every window ought to have a title bar that is exactly the same across all windows. The title bar of the window is supposed to say the name of the application or document. Icons (other than close, minimize, maximize) belong below the window's title bar, not inside it.
 * **Menus hidden behind Hamburger icons:** Quantitative usability testing shows that hidden menus (such as hamburger icons) hurt UX metrics:  https://www.nngroup.com/articles/hamburger-menus/ --> Use a global menu bar instead.
 * **Flat Design**: We want e.g., buttons look like three-dimensional objects so that it is obvious that they are clickable.
 * **Dark Mode**: What a relief it was to finally have black text on white backgrounds and WYSIWYG on the Mac in 1984 after those green-on-black and amber-on-black screens of the MS-DOS times
 * **Single click to open**: Double clicking shall open folders. Single clickig shall select them. Been that way since 1984. (Single click is an abdomination spilling over from mobile devices. We don't want to water down the desktop experience with mobile phone UX)
+* **Workspaces**: Cryptic and not part of the desktop metaphor. Multiple workspaces are confusing, because Windows can disappear entirely out of sight, to be seen again only when pressing hardly discoverable keys or buttons. (They should be offered as an opt-in feature for advanced power users at best.)
 * **Caps Lock** key: Has been annoying us for way too long (should be disabled by default but possible to re-enable)
 
 Hardware
