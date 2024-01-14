@@ -60,6 +60,7 @@ UX
 * **Single click to open**: Double clicking shall open folders. Single clickig shall select them. Been that way since 1984. (Single click is an abdomination spilling over from mobile devices. We don't want to water down the desktop experience with mobile phone UX)
 * **Workspaces**: Cryptic and not part of the desktop metaphor. Multiple workspaces are confusing, because Windows can disappear entirely out of sight, to be seen again only when pressing hardly discoverable keys or buttons. (They should be offered as an opt-in feature for advanced power users at best.)
 * **Caps Lock** key: Has been annoying us for way too long (should be disabled by default but possible to re-enable)
+* **Tiling window managers**: Contradicts spatial navigation and direct object manipulation principles. Use stacking window managers instead.
 
 Hardware
 
