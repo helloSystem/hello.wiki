@@ -116,3 +116,4 @@ Also, any kind of technology that can be used to restrict the freedoms of the ow
 * ARM TrustZone
 * Intel Software Guard Extensions (Intel SGX) [now defunct but still a pain]
 * Microsoft Pluton processor ("The security chip designed for the future of Windows PCs")
+* [HP printers with "Dynamic Security"](https://www.youtube.com/watch?v=7h6J1wI4GKU)
