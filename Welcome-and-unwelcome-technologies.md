@@ -16,6 +16,7 @@ Some technologies and concepts are wanted in this project because they make life
 * **Spatial Filer**: Every object in the file system has one place on screen (at defined coordinates), and one place only
 * **Repairable hardware** using exchangeable standard parts (e.g., Framework Laptop)
 * **Application bundles** that are relocatable in the filesystem (can run from any location) and don't require package managers to be "managed"
+* **Proper checkboxes** https://tonsky.me/blog/checkbox/
 
 ## Unwelcome
 
@@ -61,6 +62,7 @@ UX
 * **Workspaces**: Cryptic and not part of the desktop metaphor. Multiple workspaces are confusing, because Windows can disappear entirely out of sight, to be seen again only when pressing hardly discoverable keys or buttons. (They should be offered as an opt-in feature for advanced power users at best.)
 * **Caps Lock** key: Has been annoying us for way too long (should be disabled by default but possible to re-enable)
 * **Tiling window managers**: Contradicts spatial navigation and direct object manipulation principles. Use stacking window managers instead.
+* **On-off sliders** in place of proper checkboxes
 
 Hardware
 
