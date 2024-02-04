@@ -50,6 +50,7 @@ In general we should try to stay away from stack elements that were made by Linu
 
 UX
 
+* [Deceptive design patterns](https://www.deceptive.design/)
 * Online-first design (assuming that being online is the rule)
 * **"Natural" scrolling**: It is the wrong way around. Made by people who don't understand scroll bars. Why would one want to turn the wheel downwards to go up?!
 * **Touch**: The desktop system will be a workstation for productive work, and be entirely mouse-centric. Touch interfaces are for light media consumption, not for productive work
