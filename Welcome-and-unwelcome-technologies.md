@@ -26,6 +26,7 @@ Keep in mind that the design intent of this project is to loosely follow the con
 
 * **btrfs**: Has eaten my data once as my disk approached 100% fill level (as it always does)
 * **OSTree**: Makes the filesystem unmanageable by hand because it names files in ways that make no sense to humans 
+* **GLib**: If you want to use classes, then use C++ or Python rather than C. They are built for object oriented programming, whereas C is not.
 * **Gnome**: While nicely designed on the surface, it is too complex technologically and seems to follow a design philosophy different from the original Macintosh desktop. KDE: Can do many things, but everything can (and needs to) be configured, while we want to keep configurability at the bare minimum. --> Use something much simpler instead, e.g., a tiny Qt-based desktop environment
 * **Gtk:** Not really focused on cross-platform, code increasingly entangled with the Gnome ecosystem. Code-wise, very complicated to do even the simplest things (for example, instead of doing a `replace()` on a string you have to deal with [buffers, buffer arrays, pointers, character arrays, manual memory allocation, null terminators](https://www.youtube.com/watch?v=QeEnlL-gYZA); this is not how my brain works) --> Use Qt instead
 * **Gtk newer than Gtk2**: If you must use Gtk, stay at least away from versions newer than 2. More information: https://igurublog.wordpress.com/2012/11/05/gnome-et-al-rotting-in-threes/ ("GTK3 isn’t a reliable API. Maybe it should be called libgnome instead") --> Use Qt instead; if you cannot, use Gtk 2
