@@ -20,7 +20,7 @@ Some technologies and concepts are wanted in this project because they make life
 
 ## Unwelcome
 
-Some technologies are not wanted in this project because they are too complex or deemed aesthetically unpleasant. __This does NOT mean that they are generally "bad", they just are not a good match with the design intent of this project.__
+Some technologies are not wanted in this project because they are too complex or deemed aesthetically unpleasant, and hence are not deemed to be suitable given the objectives of this project.
 
 Keep in mind that the design intent of this project is to loosely follow the concepts from the [Macintosh Human Interface Guidelines](https://dl.acm.org/doi/book/10.5555/573097) from the early 90s, and to provide an environment for people in which users of those systems can feel right at home today.
 
