@@ -50,6 +50,7 @@ Keep in mind that the design intent of this project is to loosely follow the con
 * **libadwaita**: Worst practice UX in a library. [Applications using libadwaita do not work properly](https://www.youtube.com/watch?v=WFqJA1q-IKY) outside of the Gnome desktop. Use Qt instead.
 In general we should try to stay away from stack elements that were made by Linux distributions for use in (certain) Linux distributions first and foremost. While running them on FreeBSD may work (and may even be needed for legacy compatiblity reasons), their widespead use should be avoided.
 * **Pango**, **Cairo**, **PangoCairo**: MumboJumbo. Use Qt instead.
+* **"Reverse DNS" style identifiers**: This scheme disadvantages projects that don't have their own domain name, which is costly. Using something like `com.github.helloSystem.MyApplication` gives undue reference to the service that happens to host the code at the moment.
 
 UX
 
