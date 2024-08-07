@@ -5,6 +5,7 @@ We are not building a "Linux distribution". In fact, we are building the opposit
 Some technologies and concepts are wanted in this project because they make life easy and elegant. 
 
 * Desktop metaphor (think 80s to early 2000s Macs)
+* [Direct manipulation](https://en.wikipedia.org/wiki/Direct_manipulation_interface) (as coined by [Ben Shneiderman](https://en.wikipedia.org/wiki/Ben_Shneiderman))
 * Offline-first design (assuming that being online is the exception rather than the rule)
 * **Qt**: May not be perfect (C++!) but as long as GNUstep is not in the mainstream for cross-platform application development (yet)?, Qt is probably the most pragmatic cross-platform GUI toolkit available right now
 * **mDNSResponder**: https://cmcenroe.me/2017/01/08/freebsd-macos-file-sharing.html. Unfortunately many packages have dependencies on Avahi instead.
