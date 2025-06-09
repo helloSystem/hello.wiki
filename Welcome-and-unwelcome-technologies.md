@@ -76,6 +76,9 @@ UX
 * **Caps Lock** key: Has been annoying us for way too long (should be disabled by default but possible to re-enable)
 * **Tiling window managers**: Contradicts spatial navigation and direct object manipulation principles. Use stacking window managers instead.
 * **On-off sliders** in place of proper checkboxes
+* **Displaying text and graphics in an empty folder**, effectively making it no longer empty.
+
+![image](https://github.com/user-attachments/assets/4c0e5760-9af2-4ef5-95ba-d2904cf8b5bd)
 
 Hardware
 
