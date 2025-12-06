@@ -6,7 +6,7 @@ Some technologies and concepts are wanted in this project because they make life
 
 Concepts
 
-* **Desktop metaphor** (think 80s to early 2000s Macs)
+* **Desktop metaphor** (think 80s to early 2000s Macs) (but no later than 10.9; https://mavericksforever.com/)
 * [**Direct manipulation**](https://en.wikipedia.org/wiki/Direct_manipulation_interface) (as coined by [Ben Shneiderman](https://en.wikipedia.org/wiki/Ben_Shneiderman))
 * **Offline-first design** (assuming that being online is the exception rather than the rule)
 * **WYSIWYG**: What you see is what you get (on-screen display looks like a printed page)
