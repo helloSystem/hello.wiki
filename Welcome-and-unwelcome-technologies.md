@@ -10,6 +10,7 @@ Concepts
 * [**Direct manipulation**](https://en.wikipedia.org/wiki/Direct_manipulation_interface) (as coined by [Ben Shneiderman](https://en.wikipedia.org/wiki/Ben_Shneiderman))
 * **Offline-first design** (assuming that being online is the exception rather than the rule)
 * **WYSIWYG**: What you see is what you get (on-screen display looks like a printed page)
+* **Drag and drop**: Want to place an image in a document? Just drag and drop the image file from the file manager into the open document (see RISC OS)
 * **Spatial Filer**: Every object in the file system has one place on screen (at defined coordinates), and one place only
 * **Application bundles** that are relocatable in the filesystem (can run from any location) and don't require package managers to be "managed"
 * **Proper checkboxes** https://tonsky.me/blog/checkbox/
