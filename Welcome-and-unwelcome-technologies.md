@@ -62,6 +62,13 @@ In general we should try to stay away from stack elements that were made by Linu
 * **Pango**, **Cairo**, **PangoCairo**: MumboJumbo. Use Qt instead.
 * **"Reverse DNS" style identifiers**: This scheme disadvantages projects that don't have their own domain name, which is costly. Using something like `com.github.helloSystem.MyApplication` gives undue reference to the service that happens to host the code at the moment.
 * **NetworkManager**, **ModemManager**. Gnome in disguise: depends on GLib (a Gnome library). Need meson. Hosted on FreeDesktop.org but smells like Red Hat.
+* at-spi2. A Gnome related process running all the time, not needed by most users.
+* UDisks2: A Gnome related automounter, more complicated than needed. `udevil` can do the job on Linux, `automount` (by vermaden) on FreeBSD
+* DConf: A Gnome related settings daemon, more complicated than needed. Use plist, json, ini files instead.
+
+TBD
+
+* upowerd
 
 UX
 
