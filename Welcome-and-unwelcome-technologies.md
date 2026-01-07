@@ -79,6 +79,7 @@ UX
 * **Gestures**: Not suitable for a mouse-centric desktop
 * **Client side window decorations:** Lead to inconsistencies as to how windows look and work. Every window ought to have a title bar that is exactly the same across all windows. The title bar of the window is supposed to say the name of the application or document. Icons (other than close, minimize, maximize) belong below the window's title bar, not inside it.
 * **Menus hidden behind Hamburger icons:** Quantitative usability testing shows that hidden menus (such as hamburger icons) hurt UX metrics:  https://www.nngroup.com/articles/hamburger-menus/ --> Use a global menu bar instead.
+* Icons in every menu: https://9to5mac.com/2026/01/06/macos-tahoe-icons-do-exactly-what-apple-said-designers-should-never-do/
 * **Flat Design**: We want e.g., buttons look like three-dimensional objects so that it is obvious that they are clickable.
 * **Dark Mode**: What a relief it was to finally have black text on white backgrounds and WYSIWYG on the Mac in 1984 after those green-on-black and amber-on-black screens of the MS-DOS times
 * **Single click to open**: Double clicking shall open folders. Single clickig shall select them. Been that way since 1984. (Single click is an abdomination spilling over from mobile devices. We don't want to water down the desktop experience with mobile phone UX)
