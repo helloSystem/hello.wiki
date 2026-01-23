@@ -18,7 +18,7 @@ Concepts
 
 Technologies
 
-* **Qt**: May not be perfect (C++!) but as long as GNUstep is not in the mainstream for cross-platform application development (yet)?, Qt is probably the most pragmatic and widely used cross-platform GUI toolkit available right now... **GNUstep** might be a contender.
+* **Qt**, **GNUstep**
 * **mDNSResponder**: https://cmcenroe.me/2017/01/08/freebsd-macos-file-sharing.html. Unfortunately many packages have dependencies on Avahi instead.
 * **Disk images**: Can be mounted and used instantly without having to unpack the contents to disk first. Especially compressed filesystem images like `uzip` with Zstandard compression should be used in place of `.tar.gz`, `.zip`, and similar formats where possible
 * **Python** Some of the GUIs are written in Python with PyQt5 so that the source code is easily editable all the time. This is designed to invite (power) users to have a look at the code, start to experiment, and possibly eventually contribute. Especially when used in conjunction with the simplified `.app` bundle format and with an IDE with autocompletion, this makes for a _very_ accessible development environment with _very_ low barriers to entry. No source code to search and download, no compilers, just open the `.app` bundle and start hacking away. Tiny example applications like `Log.app` and `Calendar.app` are included that anyone should be able to understand in no time
