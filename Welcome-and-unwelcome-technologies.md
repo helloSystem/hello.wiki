@@ -88,11 +88,10 @@ UX
 * **Tiling window managers**: Contradicts spatial navigation and direct object manipulation principles. Negates the innovation of overlapping windows. Use stacking window managers instead.
 * **On-off sliders** in place of proper checkboxes
 * **Displaying text and graphics in an empty folder**, effectively making it no longer empty.
+  ![image](https://github.com/user-attachments/assets/4c0e5760-9af2-4ef5-95ba-d2904cf8b5bd)
 * **Excessive radii**
 * **Inconsistent and non-matching radii**
 * **Squircles**
-
-![image](https://github.com/user-attachments/assets/4c0e5760-9af2-4ef5-95ba-d2904cf8b5bd)
 
 Hardware
 
