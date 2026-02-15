@@ -66,6 +66,8 @@ In general we should try to stay away from stack elements that were made by Linu
 * UDisks2: A Gnome related automounter, more complicated than needed. `udevil` can do the job on Linux, `automount` (by vermaden) on FreeBSD
 * storaged: Red Hat centric, glib-based storage technologies, more complicated than needed.
 * DConf: A Gnome related settings daemon, more complicated than needed. Use plist, json, ini files instead.
+* Device Mapper: Linux-ism. ZFS can do much of this natively and cross platform.
+* dm-verity: End-user hostile technology that complicates things. Serves "them", not "us", makes rooting Android devices harder.
 
 TBD
 
