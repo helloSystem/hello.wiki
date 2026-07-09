@@ -68,6 +68,7 @@ In general we should try to stay away from stack elements that were made by Linu
 * DConf: A Gnome related settings daemon, more complicated than needed. Use plist, json, ini files instead.
 * Device Mapper: Linux-ism. ZFS can do much of this natively and cross platform.
 * dm-verity: End-user hostile technology that complicates things. Serves "them", not "us", makes rooting Android devices harder.
+* gstreamer: "g" = Gnome. Use ffmpeg or vlc instead.
 
 TBD
 
