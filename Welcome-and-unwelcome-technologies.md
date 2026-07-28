@@ -145,7 +145,7 @@ Basically any kind of "security" that takes away trust from the end user (the pe
 * Any "security" that requires an online connection to use, reset, format, reinstall, restore the computer (worst case: computers that require "activation" or that cannot easily be wiped if found in waste for recycling)
 
 Also, any kind of technology that can be used to restrict the freedoms of the owner of a device or the user sitting in front of it (e.g., by allowing only signed software to run), any kind of technology that claims "security" but does so in an undocumented, proprietary way, and any kind of technology that may be used to spy upon users, and any kind of technology that limits the repairability of devices or prevents the swapping of hardware components should be considered evil and be avoided.
-* Apple T2 chips (and similar proprietary "black boxes" in "Apple Silicon")
+* Apple T2 chips (and similar proprietary "black boxes" in "Apple Silicon") (even 10 years later, normal Linux kernels don't run on machines with T2 chips)
 * Microsoft Secure Boot 
 * Trusted Platform Module
 * Intel Management Engine 
