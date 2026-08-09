@@ -15,6 +15,7 @@ Concepts
 * **Application bundles** that are relocatable in the filesystem (can run from any location) and don't require package managers to be "managed"
 * **Proper checkboxes** https://tonsky.me/blog/checkbox/
 * **Repairable hardware** using exchangeable standard parts (e.g., Framework Laptop)
+* **Chrome** like visible scroll bars, toolbars, etc. that are easily discoverable (visible)
 
 Technologies
 
@@ -30,6 +31,19 @@ Technologies
 Some technologies are not wanted in this project because they are too complex or deemed aesthetically unpleasant, and hence are not deemed to be suitable given the objectives of this project.
 
 Keep in mind that the design intent of this project is to loosely follow the concepts from the [Macintosh Human Interface Guidelines](https://dl.acm.org/doi/book/10.5555/573097) from the early 90s, and to provide an environment for people in which users of those systems can feel right at home today.
+
+Concepts
+
+* Flat design
+* Icons that are all the same shape (rounded rects)
+* Mobile inspired concepts and designs
+* Touchpad
+* Gestures
+* Hiding where files are on disk
+* "Chromeless" (hiding/removing scroll bars, toolbars, etc.)
+* Services/subscriptions (better "Rip. Mix. Burn." Own!)
+
+Technologies
 
 * **btrfs**: Has eaten my data once as my disk approached 100% fill level (as it always does)
 * **OSTree**: Makes the filesystem unmanageable by hand because it names files in ways that make no sense to humans 
