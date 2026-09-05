@@ -45,6 +45,7 @@ Concepts
 
 Technologies
 
+* **Rust**: Still a moving target, huge toolchain, not available on all architectures, not mature tech. use C, C++, ObjC, golang instead
 * **btrfs**: Has eaten my data once as my disk approached 100% fill level (as it always does)
 * **OSTree**: Makes the filesystem unmanageable by hand because it names files in ways that make no sense to humans 
 * **GLib**: If you want to use classes, then use C++ or Python rather than C. They are built for object oriented programming, whereas C is not.
