@@ -87,6 +87,7 @@ In general we should try to stay away from stack elements that were made by Linu
 * colord: Requires GLib and D‑Bus. Use xcalib + lcms2 for direct, dependency‑free profile loading instead.
 * xiccd: Built on colord and GLib. Apply profiles manually via xcalib or direct Xrandr calls instead.
 * "Tray icons" using SNI  (Status Notifier Item; `org.kde.StatusNotifierWatcher`): Use XEmbed instead. It is the native X11 way, simpler, and doesn't need D-Bus.
+* glycin: A non-standard Gtk-ish way to do what .so otherwise does.
 
 TBD
 
