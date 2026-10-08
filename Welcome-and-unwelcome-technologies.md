@@ -104,7 +104,7 @@ UX
 * **Menus hidden behind Hamburger icons:** Quantitative usability testing shows that hidden menus (such as hamburger icons) hurt UX metrics:  https://www.nngroup.com/articles/hamburger-menus/ --> Use a global menu bar instead.
 * Icons in every menu: https://9to5mac.com/2026/01/06/macos-tahoe-icons-do-exactly-what-apple-said-designers-should-never-do/
 * **Flat Design**: We want e.g., buttons look like three-dimensional objects so that it is obvious that they are clickable.
-* **Dark Mode**: What a relief it was to finally have black text on white backgrounds and WYSIWYG on the Mac in 1984 after those green-on-black and amber-on-black screens of the MS-DOS times
+* **Dark Mode**: What a relief it was to finally have black text on white backgrounds and WYSIWYG on the Mac in 1984 after those green-on-black and amber-on-black screens of the MS-DOS times [See this book](https://x.com/Hashim__Butt/status/2107835852852470045/photo/1)
 * **Single click to open**: Double clicking shall open folders. Single clickig shall select them. Been that way since 1984. (Single click is an abdomination spilling over from mobile devices. We don't want to water down the desktop experience with mobile phone UX)
 * **Workspaces**: Cryptic and not part of the desktop metaphor. Multiple workspaces are confusing, because Windows can disappear entirely out of sight, to be seen again only when pressing hardly discoverable keys or buttons. (They should be offered as an opt-in feature for advanced power users at best.)
 * **Activities**. No one knows what they are, what they are supposed to do, and how they differ from, say, workspaces. They are not part of the 1984 desktop metaphor.
